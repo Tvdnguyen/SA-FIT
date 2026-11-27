@@ -1,0 +1,57 @@
+2025-08-14T19:56:23+00:00 replay lenet5 IS
+2025-08-14T20:02:12+00:00 done lenet5 IS exit=0
+2025-08-14T20:02:12+00:00 replay lenet5 OS
+2025-08-14T20:05:33+00:00 done lenet5 OS exit=0
+2025-08-14T20:05:33+00:00 replay lenet5 WS
+2025-08-14T20:10:53+00:00 done lenet5 WS exit=0
+2025-08-14T20:10:53+00:00 replay kws_cnn IS
+2025-08-14T20:33:56+00:00 done kws_cnn IS exit=0
+2025-08-14T20:33:56+00:00 replay kws_cnn OS
+2025-08-14T20:48:10+00:00 done kws_cnn OS exit=0
+2025-08-14T20:48:10+00:00 replay kws_cnn WS
+2025-08-14T21:11:45+00:00 done kws_cnn WS exit=0
+2025-08-14T21:11:45+00:00 replay traffic_sign_net IS
+2025-08-14T21:38:04+00:00 done traffic_sign_net IS exit=0
+2025-08-14T21:38:04+00:00 replay traffic_sign_net OS
+2025-08-14T21:57:20+00:00 done traffic_sign_net OS exit=0
+2025-08-14T21:57:20+00:00 replay traffic_sign_net WS
+2025-08-14T22:19:04+00:00 paired replay dropped; queue3 (SFI) starts
+2025-08-14T22:19:04+00:00 sfi lenet5 WS
+2025-08-14T22:39:31+00:00 queue4 (SFI, 32-bit and sized accumulator) starts
+2025-08-14T22:39:31+00:00 sfi lenet5 WS acc32
+2025-08-14T23:05:56+00:00 speed test: pass-only SFI, s/sample lenet5 0.18 kws 0.34 tsn 0.50 colt 2.77; queue4 restarts
+2025-08-14T23:05:57+00:00 queue4 (SFI, 32-bit and sized accumulator) starts
+2025-08-14T23:05:57+00:00 sfi lenet5 WS acc32
+2025-08-14T23:55:43+00:00 done sfi lenet5 WS acc32 exit=0
+2025-08-14T23:55:43+00:00 sfi lenet5 WS acc19
+2025-08-15T00:44:44+00:00 done sfi lenet5 WS acc19 exit=0
+2025-08-15T00:44:44+00:00 sfi kws_cnn OS acc32
+2025-08-15T02:17:51+00:00 done sfi kws_cnn OS acc32 exit=0
+2025-08-15T02:17:51+00:00 sfi kws_cnn OS acc22
+2025-08-15T03:49:15+00:00 done sfi kws_cnn OS acc22 exit=0
+2025-08-15T03:49:15+00:00 sfi traffic_sign_net IS acc32
+2025-08-15T04:50:40+00:00 queue4 stopped (pool of the first 1,000 images is class-biased for KWS)
+2025-08-15T04:50:44+00:00 clean classes lenet5
+2025-08-15T04:56:56+00:00 clean classes lenet5 exit=0
+2025-08-15T04:56:56+00:00 clean classes traffic_sign_net
+2025-08-15T05:06:15+00:00 queue5 (SFI, full image pool) starts
+2025-08-15T05:06:15+00:00 sfi kws_cnn OS acc32 pool all
+2025-08-15T06:31:54+00:00 clean classes traffic_sign_net exit=0
+2025-08-15T06:31:54+00:00 clean classes cifar_colt
+2025-08-15T06:44:40+00:00 done sfi kws_cnn OS acc32 pool all exit=0
+2025-08-15T06:44:40+00:00 sfi kws_cnn OS acc22 pool all
+2025-08-15T08:21:49+00:00 done sfi kws_cnn OS acc22 pool all exit=0
+2025-08-15T08:21:49+00:00 sfi traffic_sign_net IS acc32 pool all
+2025-08-15T10:43:18+00:00 done sfi traffic_sign_net IS acc32 pool all exit=0
+2025-08-15T10:43:18+00:00 sfi traffic_sign_net IS acc19 pool all
+2025-08-15T11:12:29+00:00 clean classes cifar_colt exit=0
+2025-08-15T13:02:29+00:00 done sfi traffic_sign_net IS acc19 pool all exit=0
+2025-08-15T13:02:29+00:00 sfi lenet5 WS acc32 pool all
+2025-08-15T13:51:23+00:00 done sfi lenet5 WS acc32 pool all exit=0
+2025-08-15T13:51:23+00:00 sfi lenet5 WS acc19 pool all
+2025-08-15T14:41:19+00:00 done sfi lenet5 WS acc19 pool all exit=0
+2025-08-15T14:41:19+00:00 sfi cifar_colt OS acc32 pool all
+2025-08-16T03:10:55+00:00 done sfi cifar_colt OS acc32 pool all exit=0
+2025-08-16T03:10:55+00:00 sfi cifar_colt OS acc22 pool all
+2025-08-16T15:41:39+00:00 done sfi cifar_colt OS acc22 pool all exit=0
+end queue5 2025-08-16T15:41:39+00:00

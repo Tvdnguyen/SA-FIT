@@ -1,0 +1,16 @@
+{
+ "df": "IS",
+ "pe": 8,
+ "pkg": "pkg/board_cifar_colt.npz",
+ "bit": "fv_is_acc19.bit",
+ "mode": "clean",
+ "backend": "board",
+ "pl_layers": "all",
+ "images": 3,
+ "activation_mismatches": 0,
+ "sum_mismatches": 0,
+ "sums_checked": 3,
+ "class_mismatches": 0,
+ "passes": 23136,
+ "seconds": 616.6426589488983
+}

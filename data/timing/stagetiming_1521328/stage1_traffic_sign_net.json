@@ -1,0 +1,91 @@
+{
+ "model": "traffic_sign_net",
+ "stages": {
+  "gate8": {
+   "job": "1521303",
+   "cpu_seconds": {
+    "IS": 119.0,
+    "OS": 142.0,
+    "WS": 161.0
+   },
+   "states": {
+    "COMPLETED": 3
+   },
+   "nodes": {
+    "speed-23": 1,
+    "speed-29": 1,
+    "speed-31": 1
+   }
+  },
+  "analytical": {
+   "job": "1521304",
+   "cpu_seconds": {
+    "IS": 398.0,
+    "OS": 277.0,
+    "WS": 439.0
+   },
+   "states": {
+    "COMPLETED": 15
+   },
+   "nodes": {
+    "speed-29": 3,
+    "speed-20": 2,
+    "speed-23": 2,
+    "speed-12": 1,
+    "speed-15": 1,
+    "speed-16": 1,
+    "speed-21": 1,
+    "speed-22": 1,
+    "speed-31": 1,
+    "speed-35": 1,
+    "speed-08": 1
+   }
+  },
+  "lib4": {
+   "job": "1521305",
+   "cpu_seconds": {
+    "IS": 64.0,
+    "OS": 60.0,
+    "WS": 64.0
+   },
+   "states": {
+    "COMPLETED": 15
+   },
+   "nodes": {
+    "speed-21": 4,
+    "speed-29": 3,
+    "speed-31": 2,
+    "speed-16": 2,
+    "speed-23": 2,
+    "speed-20": 1,
+    "speed-22": 1
+   }
+  },
+  "routing": {
+   "job": "1521306",
+   "cpu_seconds": {
+    "IS": 138.0,
+    "OS": 110.0,
+    "WS": 175.0
+   },
+   "states": {
+    "COMPLETED": 15
+   },
+   "nodes": {
+    "speed-21": 3,
+    "speed-23": 3,
+    "speed-29": 2,
+    "speed-31": 2,
+    "speed-16": 2,
+    "speed-15": 1,
+    "speed-20": 1,
+    "speed-22": 1
+   }
+  }
+ },
+ "per_dataflow": {
+  "IS": 719.0,
+  "OS": 589.0,
+  "WS": 839.0
+ }
+}

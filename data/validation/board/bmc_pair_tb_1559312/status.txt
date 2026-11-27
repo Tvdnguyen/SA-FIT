@@ -1,0 +1,1 @@
+lenet5_schedule1_1_4_1 exit=0

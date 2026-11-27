@@ -1,0 +1,41 @@
+{
+ "mode": "group",
+ "df": "WS",
+ "pe": 8,
+ "pkg": "pkg/board_kws_cnn.npz",
+ "bit": "fv_ws_acc19.bit",
+ "acc_bits": 19,
+ "schedule": "3:1,4:1",
+ "hset": "",
+ "seed": 101,
+ "n_target": 12000,
+ "passes": 1204,
+ "image_pool": 4365,
+ "space_bitcycles": 2293760,
+ "full_space_bitcycles": 136290560,
+ "rows_from": "",
+ "samples": 12000,
+ "failures": 19,
+ "changed": 1475,
+ "F": 3631.7866666666664,
+ "F_cp95": [
+  2187.1709062274476,
+  5668.962919334905
+ ],
+ "per_register": {
+  "input": {
+   "samples": 2709,
+   "failures": 1
+  },
+  "weight": {
+   "samples": 2736,
+   "failures": 1
+  },
+  "partial_sum": {
+   "samples": 6555,
+   "failures": 17
+  }
+ },
+ "board_passes": 12000,
+ "seconds": 448.30468916893005
+}

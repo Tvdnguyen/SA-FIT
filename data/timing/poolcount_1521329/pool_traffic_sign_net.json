@@ -1,0 +1,6 @@
+{
+ "model": "traffic_sign_net",
+ "test_images": 12630,
+ "pool_float_twin_correct": 11394,
+ "pool_int8_chain_correct": 11360
+}

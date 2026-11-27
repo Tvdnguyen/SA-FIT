@@ -1,0 +1,148 @@
+2025-08-14T19:56:23+00:00 replay lenet5 IS
+2025-08-14T20:02:12+00:00 done lenet5 IS exit=0
+2025-08-14T20:02:12+00:00 replay lenet5 OS
+2025-08-14T20:05:33+00:00 done lenet5 OS exit=0
+2025-08-14T20:05:33+00:00 replay lenet5 WS
+2025-08-14T20:10:53+00:00 done lenet5 WS exit=0
+2025-08-14T20:10:53+00:00 replay kws_cnn IS
+2025-08-14T20:33:56+00:00 done kws_cnn IS exit=0
+2025-08-14T20:33:56+00:00 replay kws_cnn OS
+2025-08-14T20:48:10+00:00 done kws_cnn OS exit=0
+2025-08-14T20:48:10+00:00 replay kws_cnn WS
+2025-08-14T21:11:45+00:00 done kws_cnn WS exit=0
+2025-08-14T21:11:45+00:00 replay traffic_sign_net IS
+2025-08-14T21:38:04+00:00 done traffic_sign_net IS exit=0
+2025-08-14T21:38:04+00:00 replay traffic_sign_net OS
+2025-08-14T21:57:20+00:00 done traffic_sign_net OS exit=0
+2025-08-14T21:57:20+00:00 replay traffic_sign_net WS
+2025-08-14T22:19:04+00:00 paired replay dropped; queue3 (SFI) starts
+2025-08-14T22:19:04+00:00 sfi lenet5 WS
+2025-08-14T22:39:31+00:00 queue4 (SFI, 32-bit and sized accumulator) starts
+2025-08-14T22:39:31+00:00 sfi lenet5 WS acc32
+2025-08-14T23:05:56+00:00 speed test: pass-only SFI, s/sample lenet5 0.18 kws 0.34 tsn 0.50 colt 2.77; queue4 restarts
+2025-08-14T23:05:57+00:00 queue4 (SFI, 32-bit and sized accumulator) starts
+2025-08-14T23:05:57+00:00 sfi lenet5 WS acc32
+2025-08-14T23:55:43+00:00 done sfi lenet5 WS acc32 exit=0
+2025-08-14T23:55:43+00:00 sfi lenet5 WS acc19
+2025-08-15T00:44:44+00:00 done sfi lenet5 WS acc19 exit=0
+2025-08-15T00:44:44+00:00 sfi kws_cnn OS acc32
+2025-08-15T02:17:51+00:00 done sfi kws_cnn OS acc32 exit=0
+2025-08-15T02:17:51+00:00 sfi kws_cnn OS acc22
+2025-08-15T03:49:15+00:00 done sfi kws_cnn OS acc22 exit=0
+2025-08-15T03:49:15+00:00 sfi traffic_sign_net IS acc32
+2025-08-15T04:50:40+00:00 queue4 stopped (pool of the first 1,000 images is class-biased for KWS)
+2025-08-15T04:50:44+00:00 clean classes lenet5
+2025-08-15T04:56:56+00:00 clean classes lenet5 exit=0
+2025-08-15T04:56:56+00:00 clean classes traffic_sign_net
+2025-08-15T05:06:15+00:00 queue5 (SFI, full image pool) starts
+2025-08-15T05:06:15+00:00 sfi kws_cnn OS acc32 pool all
+2025-08-15T06:31:54+00:00 clean classes traffic_sign_net exit=0
+2025-08-15T06:31:54+00:00 clean classes cifar_colt
+2025-08-15T06:44:40+00:00 done sfi kws_cnn OS acc32 pool all exit=0
+2025-08-15T06:44:40+00:00 sfi kws_cnn OS acc22 pool all
+2025-08-15T08:21:49+00:00 done sfi kws_cnn OS acc22 pool all exit=0
+2025-08-15T08:21:49+00:00 sfi traffic_sign_net IS acc32 pool all
+2025-08-15T10:43:18+00:00 done sfi traffic_sign_net IS acc32 pool all exit=0
+2025-08-15T10:43:18+00:00 sfi traffic_sign_net IS acc19 pool all
+2025-08-15T11:12:29+00:00 clean classes cifar_colt exit=0
+2025-08-15T13:02:29+00:00 done sfi traffic_sign_net IS acc19 pool all exit=0
+2025-08-15T13:02:29+00:00 sfi lenet5 WS acc32 pool all
+2025-08-15T13:51:23+00:00 done sfi lenet5 WS acc32 pool all exit=0
+2025-08-15T13:51:23+00:00 sfi lenet5 WS acc19 pool all
+2025-08-15T14:41:19+00:00 done sfi lenet5 WS acc19 pool all exit=0
+2025-08-15T14:41:19+00:00 sfi cifar_colt OS acc32 pool all
+2025-08-16T03:10:55+00:00 done sfi cifar_colt OS acc32 pool all exit=0
+2025-08-16T03:10:55+00:00 sfi cifar_colt OS acc22 pool all
+2025-08-16T15:41:39+00:00 done sfi cifar_colt OS acc22 pool all exit=0
+end queue5 2025-08-16T15:41:39+00:00
+2025-08-16T16:22:27+00:00 queue6 (SFI, selected configurations KWS WS19, COLT IS19) starts
+2025-08-16T16:22:42+00:00 clean kws_cnn WS acc19 exit=1
+2025-08-16T16:22:42+00:00 sfi kws_cnn WS acc19 pool all
+2025-08-16T16:22:55+00:00 done sfi kws_cnn WS acc19 pool all exit=1
+2025-08-16T16:23:11+00:00 clean cifar_colt IS acc19 exit=1
+2025-08-16T16:23:11+00:00 sfi cifar_colt IS acc19 pool all
+2025-08-16T16:23:30+00:00 done sfi cifar_colt IS acc19 pool all exit=1
+end queue6 2025-08-16T16:23:30+00:00
+2025-08-16T16:29:08+00:00 queue6 failed before (No Devices Found: no login shell); relaunched
+2025-08-16T16:29:08+00:00 queue6 (SFI, selected configurations KWS WS19, COLT IS19) starts
+2025-08-16T16:37:21+00:00 clean kws_cnn WS acc19 exit=0
+2025-08-16T16:37:21+00:00 sfi kws_cnn WS acc19 pool all
+2025-08-16T18:24:03+00:00 done sfi kws_cnn WS acc19 pool all exit=0
+2025-08-16T18:34:38+00:00 clean cifar_colt IS acc19 exit=0
+2025-08-16T18:34:38+00:00 sfi cifar_colt IS acc19 pool all
+2025-08-17T06:57:32+00:00 done sfi cifar_colt IS acc19 pool all exit=0
+end queue6 2025-08-17T06:57:32+00:00
+2025-08-17T06:58:26+00:00 queue7 (protections: group, sched, tmr, pair) starts
+2025-08-17T06:58:31+00:00 bmc lenet5_sched10_group
+2025-08-17T07:04:07+00:00 done bmc lenet5_sched10_group exit=0
+2025-08-17T07:04:07+00:00 bmc lenet5_sched25_group
+2025-08-17T07:22:11+00:00 done bmc lenet5_sched25_group exit=0
+2025-08-17T07:22:11+00:00 bmc lenet5_tmr5_group
+2025-08-17T07:35:00+00:00 done bmc lenet5_tmr5_group exit=0
+2025-08-17T07:35:00+00:00 bmc lenet5_sched10_prot
+2025-08-17T07:36:27+00:00 done bmc lenet5_sched10_prot exit=0
+2025-08-17T07:36:27+00:00 bmc lenet5_sched25_prot
+2025-08-17T07:40:07+00:00 done bmc lenet5_sched25_prot exit=0
+2025-08-17T07:40:07+00:00 bmc lenet5_sched10_pair
+2025-08-17T07:40:22+00:00 done bmc lenet5_sched10_pair exit=0
+2025-08-17T07:40:22+00:00 bmc lenet5_sched25_pair
+2025-08-17T07:40:38+00:00 done bmc lenet5_sched25_pair exit=0
+2025-08-17T07:43:00+00:00 clean fv_ws_acc19_tmr_lenet5 exit=0
+2025-08-17T07:43:00+00:00 bmc lenet5_tmr5_prot
+2025-08-17T07:44:33+00:00 done bmc lenet5_tmr5_prot exit=0
+2025-08-17T07:44:33+00:00 bmc lenet5_tmr5_pair
+2025-08-17T07:44:48+00:00 done bmc lenet5_tmr5_pair exit=0
+2025-08-17T07:44:48+00:00 bmc traffic_sign_net_sched10_group
+2025-08-17T07:58:31+00:00 done bmc traffic_sign_net_sched10_group exit=0
+2025-08-17T07:58:31+00:00 bmc traffic_sign_net_sched25_group
+2025-08-17T08:10:05+00:00 done bmc traffic_sign_net_sched25_group exit=0
+2025-08-17T08:10:05+00:00 bmc traffic_sign_net_tmr5_group
+2025-08-17T08:21:51+00:00 done bmc traffic_sign_net_tmr5_group exit=0
+2025-08-17T08:21:51+00:00 bmc traffic_sign_net_sched10_prot
+2025-08-17T08:26:06+00:00 done bmc traffic_sign_net_sched10_prot exit=0
+2025-08-17T08:26:06+00:00 bmc traffic_sign_net_sched25_prot
+2025-08-17T08:30:17+00:00 done bmc traffic_sign_net_sched25_prot exit=0
+2025-08-17T08:30:17+00:00 bmc traffic_sign_net_sched10_pair
+2025-08-17T08:30:36+00:00 done bmc traffic_sign_net_sched10_pair exit=0
+2025-08-17T08:30:36+00:00 bmc traffic_sign_net_sched25_pair
+2025-08-17T08:30:55+00:00 done bmc traffic_sign_net_sched25_pair exit=0
+2025-08-17T08:36:45+00:00 clean fv_is_acc19_tmr_traffic_sign_net exit=0
+2025-08-17T08:36:45+00:00 bmc traffic_sign_net_tmr5_prot
+2025-08-17T08:40:35+00:00 done bmc traffic_sign_net_tmr5_prot exit=0
+2025-08-17T08:40:36+00:00 bmc traffic_sign_net_tmr5_pair
+2025-08-17T08:40:57+00:00 done bmc traffic_sign_net_tmr5_pair exit=0
+2025-08-17T08:40:57+00:00 bmc kws_cnn_sched10_group
+2025-08-17T08:48:40+00:00 done bmc kws_cnn_sched10_group exit=0
+2025-08-17T08:48:40+00:00 bmc kws_cnn_sched25_group
+2025-08-17T08:54:46+00:00 done bmc kws_cnn_sched25_group exit=0
+2025-08-17T08:54:46+00:00 bmc kws_cnn_tmr5_group
+2025-08-17T09:01:02+00:00 done bmc kws_cnn_tmr5_group exit=0
+2025-08-17T09:01:02+00:00 bmc kws_cnn_sched10_prot
+2025-08-17T09:03:43+00:00 done bmc kws_cnn_sched10_prot exit=0
+2025-08-17T09:03:43+00:00 bmc kws_cnn_sched25_prot
+2025-08-17T09:06:25+00:00 done bmc kws_cnn_sched25_prot exit=0
+2025-08-17T09:06:25+00:00 bmc kws_cnn_sched10_pair
+2025-08-17T09:06:42+00:00 done bmc kws_cnn_sched10_pair exit=0
+2025-08-17T09:06:42+00:00 bmc kws_cnn_sched25_pair
+2025-08-17T09:07:00+00:00 done bmc kws_cnn_sched25_pair exit=0
+2025-08-17T09:15:16+00:00 clean fv_ws_acc19_tmr_kws_cnn exit=0
+2025-08-17T09:15:16+00:00 bmc kws_cnn_tmr5_prot
+2025-08-17T09:18:29+00:00 done bmc kws_cnn_tmr5_prot exit=0
+2025-08-17T09:18:29+00:00 bmc kws_cnn_tmr5_pair
+2025-08-17T09:18:49+00:00 done bmc kws_cnn_tmr5_pair exit=0
+2025-08-17T09:18:49+00:00 bmc cifar_colt_tmr5_group
+2025-08-17T09:24:15+00:00 done bmc cifar_colt_tmr5_group exit=0
+2025-08-17T09:24:15+00:00 bmc cifar_colt_sched10_prot
+2025-08-17T09:27:59+00:00 done bmc cifar_colt_sched10_prot exit=0
+2025-08-17T09:27:59+00:00 bmc cifar_colt_sched25_prot
+2025-08-17T09:31:48+00:00 done bmc cifar_colt_sched25_prot exit=0
+2025-08-17T09:31:48+00:00 bmc cifar_colt_sched10_pair
+2025-08-17T09:32:20+00:00 done bmc cifar_colt_sched10_pair exit=0
+2025-08-17T09:32:20+00:00 bmc cifar_colt_sched25_pair
+2025-08-17T09:32:53+00:00 done bmc cifar_colt_sched25_pair exit=0
+2025-08-17T09:43:29+00:00 clean fv_is_acc19_tmr_cifar_colt exit=0
+2025-08-17T09:43:29+00:00 bmc cifar_colt_tmr5_prot
+2025-08-17T09:47:00+00:00 done bmc cifar_colt_tmr5_prot exit=0
+2025-08-17T09:47:00+00:00 bmc cifar_colt_tmr5_pair
+2025-08-17T09:47:36+00:00 done bmc cifar_colt_tmr5_pair exit=0
+end queue7 2025-08-17T09:47:36+00:00

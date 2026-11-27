@@ -1,0 +1,43 @@
+{
+ "model_module": "phase2.models.resnet8_float:ResNet8Float",
+ "dataset": "cifar10",
+ "test_acc": 0.8762,
+ "test_images": 10000,
+ "mlperf_perf_subset": {
+  "images": 200,
+  "accuracy": 0.86,
+  "source": "ckpts/mlperf/perf_samples_idxs.npy"
+ },
+ "bn_fold_max_logit_gap": 1.71661376953125e-05,
+ "normalize": true,
+ "mean": [
+  0.4914,
+  0.4822,
+  0.4465
+ ],
+ "std": [
+  0.247,
+  0.2435,
+  0.2616
+ ],
+ "input_shape": [
+  3,
+  32,
+  32
+ ],
+ "num_classes": 10,
+ "source": "https://github.com/mlcommons/tiny/blob/bceb91c5/benchmark/training/image_classification/keras_model.py",
+ "recipe": {
+  "epochs": 500,
+  "batch": 32,
+  "optimizer": "Adam(1e-3, 0.9, 0.999, 1e-7)",
+  "lr_decay_per_epoch": 0.99,
+  "l2_conv_kernels": 0.0001,
+  "augmentation": "RandomAffine(15 deg, 0.1 shift) + horizontal flip",
+  "padding": "symmetric",
+  "inputs": "cifar10 normalization",
+  "seed": 0
+ },
+ "ckpt_path": "ckpts/ResNet8Float_cifar10.pt",
+ "sha256": "176c6dbf607b9ac44f1e4df5950863c68a1e42255572270e462c7e96f29d7a72"
+}

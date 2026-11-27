@@ -1,0 +1,67 @@
+map,pe,policy,budget_pct,level1_layers,level2_layers,added_cycles_pct,over_budget,removal,removal_lo,removal_hi
+traffic_sign_net_WS,8,framework,0,,,0.0000,0,0.000000,-0.000000,0.000000
+traffic_sign_net_WS,8,framework,5,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,framework,10,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,framework,15,0 4,,12.7975,0,0.121269,0.105510,0.138956
+traffic_sign_net_WS,8,framework,20,0 4,,12.7975,0,0.121269,0.105510,0.138956
+traffic_sign_net_WS,8,framework,25,2,,24.8362,0,0.480580,0.440631,0.521643
+traffic_sign_net_WS,8,framework,30,2 4,,26.5954,0,0.540543,0.503169,0.581095
+traffic_sign_net_WS,8,framework,40,0 2 4,,37.6337,0,0.601850,0.562939,0.640810
+traffic_sign_net_WS,8,framework,50,1 2,,49.6723,0,0.704877,0.674926,0.732970
+traffic_sign_net_WS,8,framework,75,0 1 2 4,,62.4698,0,0.826146,0.803338,0.849363
+traffic_sign_net_WS,8,framework,100,0 1 2 3 4,,100.0000,0,1.000000,1.000000,1.000000
+traffic_sign_net_WS,8,greedy,0,,,0.0000,0,0.000000,-0.000000,0.000000
+traffic_sign_net_WS,8,greedy,5,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,greedy,10,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,greedy,15,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,greedy,20,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,greedy,25,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,greedy,30,2 4,,26.5954,0,0.540543,0.503169,0.581095
+traffic_sign_net_WS,8,greedy,40,2 4,,26.5954,0,0.540543,0.503169,0.581095
+traffic_sign_net_WS,8,greedy,50,2 4,,26.5954,0,0.540543,0.503169,0.581095
+traffic_sign_net_WS,8,greedy,75,0 1 2 4,,62.4698,0,0.826146,0.803338,0.849363
+traffic_sign_net_WS,8,greedy,100,0 1 2 3 4,,100.0000,0,1.000000,1.000000,1.000000
+traffic_sign_net_WS,8,greedy_fill,0,,,0.0000,0,0.000000,-0.000000,0.000000
+traffic_sign_net_WS,8,greedy_fill,5,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,greedy_fill,10,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,greedy_fill,15,0 4,,12.7975,0,0.121269,0.105510,0.138956
+traffic_sign_net_WS,8,greedy_fill,20,0 4,,12.7975,0,0.121269,0.105510,0.138956
+traffic_sign_net_WS,8,greedy_fill,25,0 4,,12.7975,0,0.121269,0.105510,0.138956
+traffic_sign_net_WS,8,greedy_fill,30,2 4,,26.5954,0,0.540543,0.503169,0.581095
+traffic_sign_net_WS,8,greedy_fill,40,0 2 4,,37.6337,0,0.601850,0.562939,0.640810
+traffic_sign_net_WS,8,greedy_fill,50,0 2 4,,37.6337,0,0.601850,0.562939,0.640810
+traffic_sign_net_WS,8,greedy_fill,75,0 1 2 4,,62.4698,0,0.826146,0.803338,0.849363
+traffic_sign_net_WS,8,greedy_fill,100,0 1 2 3 4,,100.0000,0,1.000000,1.000000,1.000000
+traffic_sign_net_WS,8,occupancy,0,,,0.0000,0,0.000000,-0.000000,0.000000
+traffic_sign_net_WS,8,occupancy,5,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,occupancy,10,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,occupancy,15,0 4,,12.7975,0,0.121269,0.105510,0.138956
+traffic_sign_net_WS,8,occupancy,20,0 4,,12.7975,0,0.121269,0.105510,0.138956
+traffic_sign_net_WS,8,occupancy,25,1,,24.8362,0,0.224296,0.187251,0.261941
+traffic_sign_net_WS,8,occupancy,30,1 4,,26.5954,0,0.284259,0.248263,0.321761
+traffic_sign_net_WS,8,occupancy,40,0 1 4,,37.6337,0,0.345566,0.307495,0.381749
+traffic_sign_net_WS,8,occupancy,50,1 2,,49.6723,0,0.704877,0.674926,0.732970
+traffic_sign_net_WS,8,occupancy,75,0 1 2 4,,62.4698,0,0.826146,0.803338,0.849363
+traffic_sign_net_WS,8,occupancy,100,0 1 2 3 4,,100.0000,0,1.000000,1.000000,1.000000
+traffic_sign_net_WS,8,last,0,,,0.0000,0,0.000000,-0.000000,0.000000
+traffic_sign_net_WS,8,last,5,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,last,10,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,last,15,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,last,20,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,last,25,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,last,30,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,last,40,3 4,,39.2894,0,0.233817,0.209235,0.259154
+traffic_sign_net_WS,8,last,50,3 4,,39.2894,0,0.233817,0.209235,0.259154
+traffic_sign_net_WS,8,last,75,2 3 4,,64.1256,0,0.714397,0.677648,0.751715
+traffic_sign_net_WS,8,last,100,0 1 2 3 4,,100.0000,0,1.000000,1.000000,1.000000
+traffic_sign_net_WS,8,last_fill,0,,,0.0000,0,0.000000,-0.000000,0.000000
+traffic_sign_net_WS,8,last_fill,5,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,last_fill,10,4,,1.7592,0,0.059963,0.055217,0.065560
+traffic_sign_net_WS,8,last_fill,15,0 4,,12.7975,0,0.121269,0.105510,0.138956
+traffic_sign_net_WS,8,last_fill,20,0 4,,12.7975,0,0.121269,0.105510,0.138956
+traffic_sign_net_WS,8,last_fill,25,0 4,,12.7975,0,0.121269,0.105510,0.138956
+traffic_sign_net_WS,8,last_fill,30,2 4,,26.5954,0,0.540543,0.503169,0.581095
+traffic_sign_net_WS,8,last_fill,40,3 4,,39.2894,0,0.233817,0.209235,0.259154
+traffic_sign_net_WS,8,last_fill,50,3 4,,39.2894,0,0.233817,0.209235,0.259154
+traffic_sign_net_WS,8,last_fill,75,2 3 4,,64.1256,0,0.714397,0.677648,0.751715
+traffic_sign_net_WS,8,last_fill,100,0 1 2 3 4,,100.0000,0,1.000000,1.000000,1.000000

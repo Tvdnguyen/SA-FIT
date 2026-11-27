@@ -1,0 +1,16 @@
+{
+ "df": "WS",
+ "pe": 8,
+ "pkg": "pkg/board_lenet5.npz",
+ "bit": "fv_ws_acc19_tmr_lenet5.bit",
+ "mode": "clean",
+ "backend": "board",
+ "pl_layers": "all",
+ "images": 20,
+ "activation_mismatches": 0,
+ "sum_mismatches": 0,
+ "sums_checked": 20,
+ "class_mismatches": 0,
+ "passes": 14820,
+ "seconds": 128.78346276283264
+}

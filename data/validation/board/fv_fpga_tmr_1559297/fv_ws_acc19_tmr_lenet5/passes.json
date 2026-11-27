@@ -1,0 +1,88 @@
+{
+ "df": "WS",
+ "pe": 8,
+ "length": 64,
+ "seed": 200,
+ "upsets": [
+  null,
+  {
+   "pe_r": 5,
+   "pe_c": 0,
+   "reg": 2,
+   "bit": 14,
+   "cycle": 67
+  },
+  null,
+  {
+   "pe_r": 4,
+   "pe_c": 3,
+   "reg": 0,
+   "bit": 7,
+   "cycle": 31
+  },
+  null,
+  {
+   "pe_r": 2,
+   "pe_c": 5,
+   "reg": 1,
+   "bit": 1,
+   "cycle": 47
+  },
+  null,
+  {
+   "pe_r": 1,
+   "pe_c": 2,
+   "reg": 2,
+   "bit": 3,
+   "cycle": 78
+  },
+  null,
+  {
+   "pe_r": 1,
+   "pe_c": 3,
+   "reg": 1,
+   "bit": 5,
+   "cycle": 13
+  },
+  null,
+  {
+   "pe_r": 4,
+   "pe_c": 7,
+   "reg": 0,
+   "bit": 0,
+   "cycle": 37
+  },
+  null,
+  {
+   "pe_r": 6,
+   "pe_c": 3,
+   "reg": 0,
+   "bit": 4,
+   "cycle": 42
+  },
+  null,
+  {
+   "pe_r": 0,
+   "pe_c": 5,
+   "reg": 1,
+   "bit": 4,
+   "cycle": 63
+  },
+  null,
+  {
+   "pe_r": 0,
+   "pe_c": 7,
+   "reg": 2,
+   "bit": 15,
+   "cycle": 46
+  },
+  null,
+  {
+   "pe_r": 2,
+   "pe_c": 2,
+   "reg": 2,
+   "bit": 7,
+   "cycle": 31
+  }
+ ]
+}

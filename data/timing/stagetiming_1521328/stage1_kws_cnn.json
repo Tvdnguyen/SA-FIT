@@ -1,0 +1,91 @@
+{
+ "model": "kws_cnn",
+ "stages": {
+  "gate8": {
+   "job": "1521308",
+   "cpu_seconds": {
+    "IS": 101.0,
+    "OS": 106.0,
+    "WS": 96.0
+   },
+   "states": {
+    "COMPLETED": 3
+   },
+   "nodes": {
+    "speed-35": 1,
+    "speed-08": 1,
+    "speed-12": 1
+   }
+  },
+  "analytical": {
+   "job": "1521309",
+   "cpu_seconds": {
+    "IS": 251.0,
+    "OS": 235.0,
+    "WS": 335.0
+   },
+   "states": {
+    "COMPLETED": 15
+   },
+   "nodes": {
+    "speed-31": 3,
+    "speed-21": 2,
+    "speed-35": 2,
+    "speed-12": 2,
+    "speed-15": 2,
+    "speed-16": 1,
+    "speed-22": 1,
+    "speed-29": 1,
+    "speed-08": 1
+   }
+  },
+  "lib4": {
+   "job": "1521310",
+   "cpu_seconds": {
+    "IS": 51.0,
+    "OS": 49.0,
+    "WS": 53.0
+   },
+   "states": {
+    "COMPLETED": 15
+   },
+   "nodes": {
+    "speed-21": 3,
+    "speed-23": 3,
+    "speed-31": 2,
+    "speed-16": 2,
+    "speed-20": 2,
+    "speed-22": 2,
+    "speed-29": 1
+   }
+  },
+  "routing": {
+   "job": "1521311",
+   "cpu_seconds": {
+    "IS": 93.0,
+    "OS": 77.0,
+    "WS": 128.0
+   },
+   "states": {
+    "COMPLETED": 15
+   },
+   "nodes": {
+    "speed-22": 3,
+    "speed-20": 2,
+    "speed-23": 2,
+    "speed-31": 2,
+    "speed-35": 1,
+    "speed-12": 1,
+    "speed-15": 1,
+    "speed-16": 1,
+    "speed-21": 1,
+    "speed-29": 1
+   }
+  }
+ },
+ "per_dataflow": {
+  "IS": 496.0,
+  "OS": 467.0,
+  "WS": 612.0
+ }
+}

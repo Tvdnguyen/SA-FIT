@@ -1,0 +1,6 @@
+{
+  "sha256": "9d7e509adfd37c1ea4ad480119e63f81144005a739b4e8d20879140bf1c6c958",
+  "dataset": "cifar10_colt",
+  "source": "COLT CIFAR-10 network of the VNN-COMP cifar2020 benchmark, imported as a PyTorch float twin",
+  "model_module": "phase2.models.cifar_colt_float:CifarColtFloat"
+}

@@ -1,0 +1,52 @@
+tmp_workers/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.cache/
+*.vcd
+*.lxt2
+a.out
+
+# Gate 1-7 outputs are regenerable from pytest in seconds; keep them out.
+runs/gate*/
+
+# Algorithm 1 T_map outputs (~15 min to regenerate) are the Phase 1 → Phase 2
+# contract — commit these so downstream consumers don't need to re-run profiling.
+!runs/tmaps/
+
+# Algorithm 2 fault-library Parquets are NO LONGER committed
+# (SEU-INJ-SPEC-2.1 R66). Under the corrected persistence model a held-operand
+# entry carries the whole surviving group instead of one coordinate, so the
+# projected size is ~0.45 GB per model — moving that through git would break
+# the Speed workflow rule. The library lives on Speed scratch; what gets
+# committed is the per-file verify.py summary, the row counts, and the topology
+# CSV/PNG.
+runs/library/
+runs/library/**/*__shard*.parquet
+
+# SLURM stdout/stderr from Speed runs. Keep them out of git by default;
+# committing logs is opt-in (e.g. when documenting a specific job).
+runs/slurm/
+
+# Local gate12_local.sh logs — verbose progress noise, regenerable.
+runs/local_logs/
+
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.env
+
+.DS_Store
+.idea/
+.vscode/
+envs/
+sacctmgr
+sinfo
+squeue
+sshare
+
+# iCloud Drive placeholder files (appear when local file has been evicted to cloud).
+.*.icloud

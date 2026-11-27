@@ -1,0 +1,14 @@
+lenet5 16 /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492280/tmaps
+kws_cnn 16 /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492280/tmaps
+cifar_colt 16 /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492280/tmaps
+traffic_sign_net 16 /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532010/tmaps
+alexnet 16 /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532026/tmaps
+resnet8 16 /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532030/tmaps
+vgg16 16 /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532058/tmaps
+lenet5 32 /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492287/tmaps
+kws_cnn 32 /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492287/tmaps
+cifar_colt 32 /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492287/tmaps
+traffic_sign_net 32 /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532063/tmaps
+alexnet 32 /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532091/tmaps
+resnet8 32 /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532095/tmaps
+vgg16 32 /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532099/tmaps

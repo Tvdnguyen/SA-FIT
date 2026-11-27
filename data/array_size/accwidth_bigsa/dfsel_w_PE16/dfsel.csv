@@ -1,0 +1,4 @@
+network,dataflow,cycles,fit_sa,fit_f,fit_f_lo,fit_f_hi,feasible,lowest,tied,selected,critical_layer
+lenet5,IS,9516,8.46999e-05,8.06005e-08,6.86597e-08,9.30512e-08,1,1,0,0,1
+lenet5,OS,7620,0.000269726,2.05531e-07,1.78369e-07,2.34129e-07,1,0,0,0,1
+lenet5,WS,8694,9.81791e-05,8.53569e-08,7.0831e-08,1.00773e-07,1,0,1,1,1

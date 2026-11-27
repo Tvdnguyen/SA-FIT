@@ -1,0 +1,5 @@
+FIT of the critical PEs ranked on one half of the sample and read on the other, run date 2026-11-07, array job 1567226 (7 tasks, one per network on its selected dataflow; nodes antenna3, speed-32, xailab, speed-41, speed-07)
+Scripts: pe_crossfit.py and cf.sbatch beside this file; imports fw_space.py unchanged, /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/mc/host/fw_space.py md5 0c319758c358cdb151c3713923375f5d
+Inputs: runs/2026-10-28/accwidth (acefit_w_<net>/acefit_<net>_<df>_PE8.json, pefit_w/pefit_<net>_<df>_PE8.json, schedule/acebudget_<net>_<df>_PE8.csv), the samples of the sized accumulator; no new sample was drawn
+Parameters: K = 5, 500 splits, 1000 bootstrap replicates, seed 20261107 mixed with the name of the configuration; fold5 is a check only
+Output: results/1567226/cf_<net>_<df>.json. The critical sets are the ones of the campaigns, so the board and Monte Carlo results stay valid

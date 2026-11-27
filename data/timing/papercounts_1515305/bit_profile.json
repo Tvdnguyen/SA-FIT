@@ -1,0 +1,1493 @@
+{
+ "lenet5_IS": {
+  "input": {
+   "samples": 42815,
+   "failing": 217,
+   "failing_without_sign_bit": 48,
+   "per_bit": [
+    0,
+    1,
+    1,
+    6,
+    7,
+    28,
+    50,
+    169
+   ]
+  },
+  "weight": {
+   "samples": 7860,
+   "failing": 0,
+   "failing_without_sign_bit": 0,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "partial_sum": {
+   "samples": 31825,
+   "failing": 7036,
+   "failing_without_sign_bit": 671,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    10,
+    15,
+    52,
+    231,
+    1917,
+    3575,
+    3662,
+    3662,
+    3662,
+    3662,
+    3662,
+    3662,
+    3662,
+    3662,
+    3662,
+    3662,
+    3662,
+    3662,
+    3662,
+    3662,
+    6365
+   ]
+  }
+ },
+ "lenet5_OS": {
+  "input": {
+   "samples": 29571,
+   "failing": 50,
+   "failing_without_sign_bit": 10,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    10,
+    40
+   ]
+  },
+  "weight": {
+   "samples": 9228,
+   "failing": 0,
+   "failing_without_sign_bit": 0,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "partial_sum": {
+   "samples": 43701,
+   "failing": 10025,
+   "failing_without_sign_bit": 989,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    6,
+    13,
+    25,
+    72,
+    296,
+    1963,
+    2964,
+    3017,
+    3017,
+    3017,
+    3017,
+    3017,
+    3017,
+    3017,
+    3017,
+    3017,
+    3017,
+    3017,
+    3017,
+    3017,
+    3017,
+    9036
+   ]
+  }
+ },
+ "lenet5_WS": {
+  "input": {
+   "samples": 13914,
+   "failing": 9,
+   "failing_without_sign_bit": 4,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    4,
+    5
+   ]
+  },
+  "weight": {
+   "samples": 52176,
+   "failing": 24,
+   "failing_without_sign_bit": 5,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    5,
+    19
+   ]
+  },
+  "partial_sum": {
+   "samples": 16410,
+   "failing": 1798,
+   "failing_without_sign_bit": 174,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    13,
+    53,
+    489,
+    914,
+    944,
+    944,
+    944,
+    944,
+    944,
+    944,
+    944,
+    944,
+    944,
+    944,
+    944,
+    944,
+    944,
+    944,
+    1624
+   ]
+  }
+ },
+ "cifar_colt_IS": {
+  "input": {
+   "samples": 37196,
+   "failing": 2405,
+   "failing_without_sign_bit": 874,
+   "per_bit": [
+    14,
+    26,
+    51,
+    93,
+    183,
+    424,
+    1122,
+    1531
+   ]
+  },
+  "weight": {
+   "samples": 14241,
+   "failing": 20,
+   "failing_without_sign_bit": 9,
+   "per_bit": [
+    0,
+    1,
+    2,
+    1,
+    4,
+    6,
+    10,
+    11
+   ]
+  },
+  "partial_sum": {
+   "samples": 31063,
+   "failing": 9162,
+   "failing_without_sign_bit": 3073,
+   "per_bit": [
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    8,
+    13,
+    31,
+    68,
+    148,
+    386,
+    1064,
+    2574,
+    5026,
+    7041,
+    7149,
+    7149,
+    7149,
+    7149,
+    7149,
+    7149,
+    7149,
+    7149,
+    7149,
+    7149,
+    7149,
+    7149,
+    7149,
+    7149,
+    7149,
+    6089
+   ]
+  }
+ },
+ "cifar_colt_OS": {
+  "input": {
+   "samples": 27631,
+   "failing": 957,
+   "failing_without_sign_bit": 412,
+   "per_bit": [
+    5,
+    10,
+    17,
+    42,
+    73,
+    205,
+    488,
+    545
+   ]
+  },
+  "weight": {
+   "samples": 14164,
+   "failing": 15,
+   "failing_without_sign_bit": 4,
+   "per_bit": [
+    0,
+    0,
+    1,
+    2,
+    3,
+    4,
+    4,
+    11
+   ]
+  },
+  "partial_sum": {
+   "samples": 40705,
+   "failing": 12145,
+   "failing_without_sign_bit": 3910,
+   "per_bit": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    4,
+    8,
+    22,
+    35,
+    102,
+    221,
+    529,
+    1420,
+    3172,
+    5527,
+    7273,
+    7391,
+    7391,
+    7391,
+    7391,
+    7391,
+    7391,
+    7391,
+    7391,
+    7391,
+    7391,
+    7391,
+    7391,
+    7391,
+    7391,
+    7391,
+    8235
+   ]
+  }
+ },
+ "cifar_colt_WS": {
+  "input": {
+   "samples": 17391,
+   "failing": 210,
+   "failing_without_sign_bit": 85,
+   "per_bit": [
+    1,
+    3,
+    7,
+    11,
+    20,
+    43,
+    100,
+    125
+   ]
+  },
+  "weight": {
+   "samples": 45063,
+   "failing": 175,
+   "failing_without_sign_bit": 58,
+   "per_bit": [
+    4,
+    6,
+    7,
+    17,
+    13,
+    26,
+    55,
+    117
+   ]
+  },
+  "partial_sum": {
+   "samples": 20046,
+   "failing": 2408,
+   "failing_without_sign_bit": 836,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    4,
+    5,
+    11,
+    31,
+    46,
+    117,
+    287,
+    676,
+    1301,
+    1788,
+    1847,
+    1847,
+    1847,
+    1847,
+    1847,
+    1847,
+    1847,
+    1847,
+    1847,
+    1847,
+    1847,
+    1847,
+    1847,
+    1847,
+    1847,
+    1572
+   ]
+  }
+ },
+ "traffic_sign_net_IS": {
+  "input": {
+   "samples": 37014,
+   "failing": 1550,
+   "failing_without_sign_bit": 248,
+   "per_bit": [
+    10,
+    8,
+    18,
+    38,
+    72,
+    157,
+    372,
+    1302
+   ]
+  },
+  "weight": {
+   "samples": 13713,
+   "failing": 17,
+   "failing_without_sign_bit": 9,
+   "per_bit": [
+    0,
+    0,
+    2,
+    4,
+    3,
+    7,
+    7,
+    8
+   ]
+  },
+  "partial_sum": {
+   "samples": 31773,
+   "failing": 8878,
+   "failing_without_sign_bit": 1495,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    5,
+    9,
+    18,
+    30,
+    91,
+    321,
+    1258,
+    3337,
+    4676,
+    5306,
+    5419,
+    5419,
+    5419,
+    5419,
+    5419,
+    5419,
+    5419,
+    5419,
+    5419,
+    5419,
+    5419,
+    5419,
+    5419,
+    5419,
+    7383
+   ]
+  }
+ },
+ "traffic_sign_net_OS": {
+  "input": {
+   "samples": 27917,
+   "failing": 425,
+   "failing_without_sign_bit": 72,
+   "per_bit": [
+    0,
+    0,
+    1,
+    8,
+    9,
+    33,
+    83,
+    353
+   ]
+  },
+  "weight": {
+   "samples": 14164,
+   "failing": 18,
+   "failing_without_sign_bit": 10,
+   "per_bit": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    8,
+    10,
+    8
+   ]
+  },
+  "partial_sum": {
+   "samples": 40419,
+   "failing": 10915,
+   "failing_without_sign_bit": 1863,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    10,
+    19,
+    35,
+    114,
+    387,
+    1258,
+    2826,
+    3725,
+    4367,
+    4457,
+    4457,
+    4457,
+    4457,
+    4457,
+    4457,
+    4457,
+    4457,
+    4457,
+    4457,
+    4457,
+    4457,
+    4457,
+    4457,
+    9052
+   ]
+  }
+ },
+ "traffic_sign_net_WS": {
+  "input": {
+   "samples": 17390,
+   "failing": 95,
+   "failing_without_sign_bit": 19,
+   "per_bit": [
+    0,
+    1,
+    3,
+    2,
+    6,
+    11,
+    20,
+    76
+   ]
+  },
+  "weight": {
+   "samples": 45150,
+   "failing": 111,
+   "failing_without_sign_bit": 35,
+   "per_bit": [
+    3,
+    2,
+    5,
+    13,
+    21,
+    34,
+    41,
+    76
+   ]
+  },
+  "partial_sum": {
+   "samples": 19960,
+   "failing": 2176,
+   "failing_without_sign_bit": 412,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    4,
+    10,
+    19,
+    70,
+    280,
+    734,
+    1098,
+    1353,
+    1389,
+    1389,
+    1389,
+    1389,
+    1389,
+    1389,
+    1389,
+    1389,
+    1389,
+    1389,
+    1389,
+    1389,
+    1389,
+    1389,
+    1764
+   ]
+  }
+ },
+ "kws_cnn_IS": {
+  "input": {
+   "samples": 40125,
+   "failing": 4338,
+   "failing_without_sign_bit": 736,
+   "per_bit": [
+    27,
+    39,
+    76,
+    143,
+    280,
+    496,
+    1136,
+    3602
+   ]
+  },
+  "weight": {
+   "samples": 9204,
+   "failing": 14,
+   "failing_without_sign_bit": 2,
+   "per_bit": [
+    0,
+    0,
+    2,
+    1,
+    3,
+    6,
+    3,
+    12
+   ]
+  },
+  "partial_sum": {
+   "samples": 33171,
+   "failing": 14673,
+   "failing_without_sign_bit": 1525,
+   "per_bit": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    4,
+    6,
+    19,
+    31,
+    59,
+    119,
+    263,
+    669,
+    1736,
+    3506,
+    5638,
+    7710,
+    8206,
+    8207,
+    8207,
+    8207,
+    8207,
+    8207,
+    8207,
+    8207,
+    8207,
+    8207,
+    8207,
+    8207,
+    8207,
+    8207,
+    13148
+   ]
+  }
+ },
+ "kws_cnn_OS": {
+  "input": {
+   "samples": 28412,
+   "failing": 1032,
+   "failing_without_sign_bit": 247,
+   "per_bit": [
+    3,
+    6,
+    17,
+    50,
+    79,
+    141,
+    292,
+    785
+   ]
+  },
+  "weight": {
+   "samples": 9461,
+   "failing": 15,
+   "failing_without_sign_bit": 6,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    5,
+    9
+   ]
+  },
+  "partial_sum": {
+   "samples": 44627,
+   "failing": 19807,
+   "failing_without_sign_bit": 2286,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    5,
+    11,
+    25,
+    41,
+    85,
+    159,
+    373,
+    883,
+    2050,
+    3766,
+    5845,
+    8259,
+    8847,
+    8847,
+    8847,
+    8847,
+    8847,
+    8847,
+    8847,
+    8847,
+    8847,
+    8847,
+    8847,
+    8847,
+    8847,
+    8847,
+    17521
+   ]
+  }
+ },
+ "kws_cnn_WS": {
+  "input": {
+   "samples": 13934,
+   "failing": 310,
+   "failing_without_sign_bit": 80,
+   "per_bit": [
+    0,
+    5,
+    6,
+    13,
+    27,
+    49,
+    97,
+    230
+   ]
+  },
+  "weight": {
+   "samples": 52288,
+   "failing": 209,
+   "failing_without_sign_bit": 76,
+   "per_bit": [
+    1,
+    3,
+    7,
+    16,
+    19,
+    34,
+    74,
+    133
+   ]
+  },
+  "partial_sum": {
+   "samples": 16278,
+   "failing": 4034,
+   "failing_without_sign_bit": 477,
+   "per_bit": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    1,
+    3,
+    9,
+    16,
+    34,
+    84,
+    185,
+    460,
+    1014,
+    1722,
+    2245,
+    2362,
+    2362,
+    2362,
+    2362,
+    2362,
+    2362,
+    2362,
+    2362,
+    2362,
+    2362,
+    2362,
+    2362,
+    2362,
+    2362,
+    3557
+   ]
+  }
+ },
+ "resnet8_IS": {
+  "input": {
+   "samples": 69313,
+   "failing": 3806,
+   "failing_without_sign_bit": 1029,
+   "per_bit": [
+    62,
+    88,
+    111,
+    186,
+    298,
+    587,
+    1302,
+    2777
+   ]
+  },
+  "weight": {
+   "samples": 41456,
+   "failing": 146,
+   "failing_without_sign_bit": 58,
+   "per_bit": [
+    11,
+    18,
+    32,
+    33,
+    46,
+    50,
+    59,
+    88
+   ]
+  },
+  "partial_sum": {
+   "samples": 54231,
+   "failing": 7600,
+   "failing_without_sign_bit": 373,
+   "per_bit": [
+    0,
+    0,
+    0,
+    2,
+    3,
+    13,
+    26,
+    36,
+    53,
+    71,
+    134,
+    204,
+    441,
+    1118,
+    2428,
+    3135,
+    3178,
+    3178,
+    3178,
+    3178,
+    3178,
+    3178,
+    3178,
+    3178,
+    3178,
+    3178,
+    3178,
+    3178,
+    3178,
+    3178,
+    3178,
+    7227
+   ]
+  }
+ },
+ "resnet8_OS": {
+  "input": {
+   "samples": 48536,
+   "failing": 1752,
+   "failing_without_sign_bit": 465,
+   "per_bit": [
+    17,
+    23,
+    38,
+    73,
+    140,
+    266,
+    581,
+    1287
+   ]
+  },
+  "weight": {
+   "samples": 42533,
+   "failing": 133,
+   "failing_without_sign_bit": 65,
+   "per_bit": [
+    12,
+    11,
+    19,
+    30,
+    41,
+    46,
+    74,
+    68
+   ]
+  },
+  "partial_sum": {
+   "samples": 73931,
+   "failing": 10755,
+   "failing_without_sign_bit": 546,
+   "per_bit": [
+    0,
+    0,
+    2,
+    3,
+    11,
+    10,
+    30,
+    43,
+    75,
+    108,
+    163,
+    291,
+    577,
+    1143,
+    1824,
+    2261,
+    2301,
+    2301,
+    2301,
+    2301,
+    2301,
+    2301,
+    2301,
+    2301,
+    2301,
+    2301,
+    2301,
+    2301,
+    2301,
+    2301,
+    2301,
+    10209
+   ]
+  }
+ },
+ "resnet8_WS": {
+  "input": {
+   "samples": 44924,
+   "failing": 568,
+   "failing_without_sign_bit": 191,
+   "per_bit": [
+    10,
+    13,
+    26,
+    44,
+    74,
+    105,
+    215,
+    377
+   ]
+  },
+  "weight": {
+   "samples": 68677,
+   "failing": 1098,
+   "failing_without_sign_bit": 381,
+   "per_bit": [
+    64,
+    62,
+    105,
+    115,
+    154,
+    226,
+    348,
+    717
+   ]
+  },
+  "partial_sum": {
+   "samples": 51399,
+   "failing": 2434,
+   "failing_without_sign_bit": 270,
+   "per_bit": [
+    1,
+    0,
+    0,
+    3,
+    6,
+    8,
+    15,
+    37,
+    53,
+    73,
+    92,
+    118,
+    206,
+    388,
+    765,
+    1050,
+    1085,
+    1085,
+    1085,
+    1085,
+    1085,
+    1085,
+    1085,
+    1085,
+    1085,
+    1085,
+    1085,
+    1085,
+    1085,
+    1085,
+    1085,
+    2164
+   ]
+  }
+ },
+ "alexnet_IS": {
+  "input": {
+   "samples": 40649,
+   "failing": 733,
+   "failing_without_sign_bit": 249,
+   "per_bit": [
+    12,
+    20,
+    28,
+    72,
+    104,
+    179,
+    270,
+    484
+   ]
+  },
+  "weight": {
+   "samples": 22922,
+   "failing": 28,
+   "failing_without_sign_bit": 9,
+   "per_bit": [
+    0,
+    0,
+    1,
+    2,
+    4,
+    7,
+    12,
+    19
+   ]
+  },
+  "partial_sum": {
+   "samples": 35429,
+   "failing": 9143,
+   "failing_without_sign_bit": 2031,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    4,
+    6,
+    9,
+    16,
+    36,
+    75,
+    156,
+    379,
+    1079,
+    2332,
+    3826,
+    5104,
+    5326,
+    5578,
+    5583,
+    5583,
+    5583,
+    5583,
+    5583,
+    5583,
+    5583,
+    5583,
+    5583,
+    5583,
+    5583,
+    7112
+   ]
+  }
+ },
+ "alexnet_OS": {
+  "input": {
+   "samples": 31686,
+   "failing": 251,
+   "failing_without_sign_bit": 84,
+   "per_bit": [
+    2,
+    2,
+    6,
+    18,
+    27,
+    56,
+    88,
+    167
+   ]
+  },
+  "weight": {
+   "samples": 22881,
+   "failing": 30,
+   "failing_without_sign_bit": 11,
+   "per_bit": [
+    0,
+    0,
+    0,
+    4,
+    7,
+    10,
+    16,
+    19
+   ]
+  },
+  "partial_sum": {
+   "samples": 44433,
+   "failing": 12707,
+   "failing_without_sign_bit": 2975,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    3,
+    5,
+    11,
+    19,
+    44,
+    81,
+    157,
+    392,
+    1056,
+    2497,
+    4193,
+    5422,
+    5621,
+    5888,
+    5891,
+    5891,
+    5891,
+    5891,
+    5891,
+    5891,
+    5891,
+    5891,
+    5891,
+    5891,
+    5891,
+    9732
+   ]
+  }
+ },
+ "alexnet_WS": {
+  "input": {
+   "samples": 20221,
+   "failing": 75,
+   "failing_without_sign_bit": 26,
+   "per_bit": [
+    0,
+    0,
+    3,
+    5,
+    11,
+    18,
+    30,
+    49
+   ]
+  },
+  "weight": {
+   "samples": 55808,
+   "failing": 157,
+   "failing_without_sign_bit": 56,
+   "per_bit": [
+    4,
+    2,
+    10,
+    20,
+    34,
+    46,
+    71,
+    101
+   ]
+  },
+  "partial_sum": {
+   "samples": 22971,
+   "failing": 3941,
+   "failing_without_sign_bit": 879,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    5,
+    7,
+    22,
+    38,
+    86,
+    215,
+    625,
+    1360,
+    1836,
+    2208,
+    2346,
+    2600,
+    2600,
+    2600,
+    2600,
+    2600,
+    2600,
+    2600,
+    2600,
+    2600,
+    2600,
+    2600,
+    2600,
+    3062
+   ]
+  }
+ },
+ "vgg16_IS": {
+  "input": {
+   "samples": 107097,
+   "failing": 73,
+   "failing_without_sign_bit": 38,
+   "per_bit": [
+    10,
+    14,
+    14,
+    18,
+    24,
+    24,
+    35,
+    35
+   ]
+  },
+  "weight": {
+   "samples": 61396,
+   "failing": 20,
+   "failing_without_sign_bit": 9,
+   "per_bit": [
+    0,
+    1,
+    2,
+    6,
+    4,
+    10,
+    8,
+    11
+   ]
+  },
+  "partial_sum": {
+   "samples": 95507,
+   "failing": 6657,
+   "failing_without_sign_bit": 739,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    4,
+    6,
+    4,
+    9,
+    9,
+    12,
+    24,
+    24,
+    43,
+    76,
+    127,
+    157,
+    179,
+    310,
+    3240,
+    3307,
+    3307,
+    3307,
+    3307,
+    3307,
+    3307,
+    3307,
+    3307,
+    3307,
+    3307,
+    5918
+   ]
+  }
+ },
+ "vgg16_OS": {
+  "input": {
+   "samples": 83706,
+   "failing": 41,
+   "failing_without_sign_bit": 22,
+   "per_bit": [
+    0,
+    4,
+    5,
+    5,
+    11,
+    13,
+    21,
+    19
+   ]
+  },
+  "weight": {
+   "samples": 60978,
+   "failing": 20,
+   "failing_without_sign_bit": 5,
+   "per_bit": [
+    4,
+    2,
+    3,
+    4,
+    7,
+    10,
+    8,
+    15
+   ]
+  },
+  "partial_sum": {
+   "samples": 119316,
+   "failing": 9640,
+   "failing_without_sign_bit": 1118,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    9,
+    13,
+    13,
+    26,
+    24,
+    32,
+    40,
+    64,
+    107,
+    129,
+    155,
+    360,
+    3863,
+    3908,
+    3908,
+    3908,
+    3908,
+    3908,
+    3908,
+    3908,
+    3908,
+    3908,
+    3908,
+    8522
+   ]
+  }
+ },
+ "vgg16_WS": {
+  "input": {
+   "samples": 60885,
+   "failing": 21,
+   "failing_without_sign_bit": 8,
+   "per_bit": [
+    0,
+    0,
+    1,
+    3,
+    6,
+    7,
+    10,
+    13
+   ]
+  },
+  "weight": {
+   "samples": 133837,
+   "failing": 67,
+   "failing_without_sign_bit": 40,
+   "per_bit": [
+    7,
+    9,
+    15,
+    18,
+    23,
+    23,
+    27,
+    27
+   ]
+  },
+  "partial_sum": {
+   "samples": 69278,
+   "failing": 1828,
+   "failing_without_sign_bit": 215,
+   "per_bit": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    5,
+    9,
+    14,
+    16,
+    25,
+    27,
+    49,
+    63,
+    102,
+    126,
+    133,
+    165,
+    877,
+    890,
+    890,
+    890,
+    890,
+    890,
+    890,
+    890,
+    890,
+    890,
+    890,
+    1613
+   ]
+  }
+ }
+}

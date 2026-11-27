@@ -1,0 +1,29 @@
+{
+ "model_module": "phase2.models.vgg16_float:VGG16Float",
+ "dataset": "cifar10_colt",
+ "test_acc": 0.9416,
+ "test_images": 10000,
+ "bn_fold_max_logit_gap": 7.152557373046875e-06,
+ "normalize": true,
+ "mean": [
+  0.4914,
+  0.4822,
+  0.4465
+ ],
+ "std": [
+  0.2023,
+  0.1994,
+  0.201
+ ],
+ "input_shape": [
+  3,
+  32,
+  32
+ ],
+ "num_classes": 10,
+ "source": "https://github.com/chenyaofo/pytorch-cifar-models/releases/download/vgg/cifar10_vgg16_bn-6ee7ea24.pt",
+ "source_sha256": "6ee7ea24b52cfbbe9751608a81d5a7b2f5bac4e8f7d19e420030072ca257ed97",
+ "recipe": "pretrained cifar10_vgg16_bn of chenyaofo/pytorch-cifar-models; batch normalization folded",
+ "ckpt_path": "/speed-scratch/n_trinh2/SEULine/ckpts/VGG16Float_cifar10.pt",
+ "sha256": "693af836c9cd9341351cd3efa87cbde3c5e2883876fdb56a0e6fc3a119107b3e"
+}

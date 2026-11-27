@@ -1,0 +1,16 @@
+{
+ "df": "IS",
+ "pe": 8,
+ "pkg": "pkg/board_traffic_sign_net.npz",
+ "bit": "fv_is_acc19.bit",
+ "mode": "clean",
+ "backend": "board",
+ "pl_layers": "all",
+ "images": 5,
+ "activation_mismatches": 0,
+ "sum_mismatches": 0,
+ "sums_checked": 5,
+ "class_mismatches": 0,
+ "passes": 8240,
+ "seconds": 167.540940284729
+}

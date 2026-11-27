@@ -1,0 +1,19 @@
+run_date=2026-10-30 job=1553731 node=magic-node-05
+fv_dir=/speed-scratch/n_trinh2/mc_campaign/code_v3
+phase1_commit=60321e0982fb578c0ef5c77e1860ff8f251b1b08
+fv_commit=none
+iverilog=Icarus Verilog version 12.0 (stable) ()
+1d746c06d52b7d1f6e03737957f082b6  /speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/mc/rtl/fv_array_tmr.v
+b3874168b7c2f84fe3cb1e282d1b07e2  /speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/mc/rtl/fv_core_tmr.v
+6d4cbd721390efaf373d5f08bd9bc623  /speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/mc/rtl/pe_is_mfault_tmr.v
+fa3e6825b4c5cf4a9cf94d8e83be1d69  /speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/mc/rtl/pe_os_mfault_tmr.v
+a705ce0db6249706e46edc3bc59f6dff  /speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/mc/rtl/pe_ws_mfault_tmr.v
+d0777b72ad58c9fa0f9c5a2fefa11e60  /speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/mc/tb_fv_mc.v
+8d8206689967efe22888f15be6fa726b  /speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/mc/tests/test_mc_tmr.py
+509a7e1776da55a863728078d1d8b35f  /speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/rtl/fv_array.v
+d3a77bacefe1649f37dea38b7f790f17  /speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/rtl/fv_core.v
+08599447480db8371bd8c3ed5d02056e  /speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/host/fv_pack.py
+e461b31ed189261e79f5ccaa089090b3  /speed-scratch/n_trinh2/Framework_thesis/phase1_fault_library/rtl/pe/pe_mul_exact.v
+396b087308e935ce3eab17025093a107  /speed-scratch/n_trinh2/Framework_thesis/phase1_fault_library/rtl/pe/pe_is_mfault.v
+73080908ba049dc2ce24ab576b7627f4  /speed-scratch/n_trinh2/Framework_thesis/phase1_fault_library/rtl/pe/pe_os_mfault.v
+0488f345d7da2b47bc808051c082f54e  /speed-scratch/n_trinh2/Framework_thesis/phase1_fault_library/rtl/pe/pe_ws_mfault.v

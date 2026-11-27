@@ -1,0 +1,4 @@
+network_df,critical_pes_row_col,set_fit_e-4,array_fit_e-4,after_tmr_e-4,stable_of_5
+LeNet-5 (IS),"(0,17) (0,0) (0,1) (4,4) (1,23)",0.78,3.65,2.87,0.3
+COLT (WS),"(15,18) (7,3) (5,4) (14,25) (16,21)",4.33,75.37,71.04,0.0
+Keyword-spotting CNN (WS),"(6,2) (1,9) (21,1) (15,1) (10,0)",8.09,220.44,212.35,0.0

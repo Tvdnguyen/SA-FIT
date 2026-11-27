@@ -1,0 +1,30 @@
+# submitted 2026-10-28T15:17:07-04:00 RD=2026-10-28 repo=/speed-scratch/n_trinh2/SEULine/repo_dev28 sbatch=/speed-scratch/n_trinh2/SEULine/scratch/sl46.sbatch
+tsn_pe16 model=traffic_sign_net pe=16 tmap(gate8) 1532010 run8 1532011 gate8 1532012 acefit 1532013
+alexnet_pe16 model=alexnet pe=16 tmap(gate8) 1532026 run8 1532027 gate8 1532028 acefit 1532029
+resnet8_pe16 model=resnet8 pe=16 tmap(gate8) 1532030 run8 1532055 gate8 1532056 acefit 1532057
+vgg16_pe16 model=vgg16 pe=16 tmap(gate8) 1532058 run8 1532059 + 1532060 gate8 1532061 acefit 1532062
+tsn_pe32 model=traffic_sign_net pe=32 tmap(gate8) 1532063 run8 1532088 gate8 1532089 acefit 1532090
+alexnet_pe32 model=alexnet pe=32 tmap(gate8) 1532091 run8 1532092 gate8 1532093 acefit 1532094
+resnet8_pe32 model=resnet8 pe=32 tmap(gate8) 1532095 run8 1532096 gate8 1532097 acefit 1532098
+vgg16_pe32 model=vgg16 pe=32 tmap(gate8) 1532099 run8 1532100 + 1532101 gate8 1532102 acefit 1532103
+timing PE16 lenet5: gate8 1532264 analytical 1532265 lib4 1532266 routing 1532267 time8 1532268 (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492280/tmaps)
+timing PE16 colt: gate8 1532269 analytical 1532270 lib4 1532271 routing 1532272 time8 1532273 (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492280/tmaps)
+timing PE16 tsn: gate8 1532274 analytical 1532275 lib4 1532276 routing 1532277 time8 1532278 (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532010/tmaps)
+timing PE16 kws: gate8 1532279 analytical 1532280 lib4 1532281 routing 1532282 time8 1532283 (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492280/tmaps)
+timing PE16 resnet8: gate8 1532284 analytical 1532285 lib4 1532286 routing 1532305 time8 1532306 (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532030/tmaps)
+timing PE16 alexnet: gate8 1532307 analytical 1532308 lib4 1532309 routing 1532310 time8 1532311 (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532026/tmaps)
+timing PE16 vgg16: gate8 1532312 analytical 1532313 lib4 1532314 routing 1532315 time8 1532316 (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532058/tmaps)
+timing PE16: stagetiming 1532317 papertiming 1532318 -> /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/papertiming_1532318/paper_timing.csv
+timing PE32 lenet5: gate8 1536443 analytical 1536444 lib4 1536445 routing 1536446 time8 1536447 (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492287/tmaps)
+timing PE32 colt: gate8 1536448 analytical 1536449 lib4 1536450 routing 1536451 time8 1536470 (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492287/tmaps)
+timing PE32 tsn: gate8 1536471 analytical 1536472 lib4 1536473 routing 1536474 time8  (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532063/tmaps)
+timing PE32 kws: gate8 1536476 analytical 1536477 lib4 1536478 routing 1536479 time8 1536480 (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-21/gate8_1492287/tmaps)
+timing PE32 resnet8: gate8 1536481 analytical 1536482 lib4 1536483 routing 1536484 time8  (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532095/tmaps)
+timing PE32 alexnet: gate8 1536486 analytical 1536487 lib4 1536501 routing 1536502 time8  (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532091/tmaps)
+timing PE32 vgg16: gate8 1536504 analytical 1536505 lib4 1536506 routing 1536507 time8 1536508 (tmaps /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/gate8_1532099/tmaps)
+timing PE32: stagetiming 1536509 papertiming  -> /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/papertiming_/paper_timing.csv
+timing PE32 (resubmitted without dep): time8 tsn 1536517 resnet8 1536518 alexnet 1536519; papertiming 1536520 -> /speed-scratch/n_trinh2/SEULine/runs/2026-10-28/papertiming_1536520/paper_timing.csv
+vivado PE16 (6 nets, selected df): prep 1537666 impl 1537667 collect 1537668 -> Framework_thesis/runs/2026-10-28/bigsa_fpga16
+vivado PE16 VGG-16 IS add-on: prep 1541420 impl 1541421 collect 1541422 -> Framework_thesis/runs/2026-10-28/bigsa_fpga16_vgg
+timing PE16 interim (6 nets, no VGG): stagetiming 1541423 papertiming 1541424
+timing PE32 interim (6 nets, no VGG): stagetiming 1541425 papertiming 1541426

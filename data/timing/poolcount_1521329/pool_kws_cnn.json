@@ -1,0 +1,6 @@
+{
+ "model": "kws_cnn",
+ "test_images": 4890,
+ "pool_float_twin_correct": 4365,
+ "pool_int8_chain_correct": 4331
+}

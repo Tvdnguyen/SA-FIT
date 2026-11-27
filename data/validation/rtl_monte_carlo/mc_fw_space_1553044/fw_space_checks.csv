@@ -1,0 +1,178 @@
+map,check,mine,ref,ok
+lenet5_WS,F with the load stratum = acefit fail_bitcycles_per_inference,6793.9291,6793.9291,True
+lenet5_WS,layer F with the load stratum = acefit,max |difference| 4.55e-13,5 values,True
+lenet5_WS,layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run,max |difference| 2.27e-13,5 values,True
+lenet5_WS,PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit,max |difference| 5.68e-14,64 values,True
+lenet5_WS,PE F without the load stratum sums to F,6788.8731,6788.8731,True
+lenet5_WS,schedule 10 %: level-2 layers of the CSV = layers with enough idle rows,[],[],True
+lenet5_WS,schedule 10 %: level-1 layers reselected with the load stratum = CSV,[4],[4],True
+lenet5_WS,schedule 10 %: added cycles (%) = CSV,2.16698534,2.167,True
+lenet5_WS,schedule 10 %: removed fraction with the load stratum = CSV,0.252607725,0.252608,True
+lenet5_WS,schedule 25 %: level-2 layers of the CSV = layers with enough idle rows,[],[],True
+lenet5_WS,schedule 25 %: level-1 layers reselected with the load stratum = CSV,"[1, 4]","[1, 4]",True
+lenet5_WS,schedule 25 %: added cycles (%) = CSV,19.7809838,19.781,True
+lenet5_WS,schedule 25 %: removed fraction with the load stratum = CSV,0.672276456,0.672276,True
+lenet5_WS,critical set with the load stratum (top K of the PE F) = pe_fit,"[8, 9, 21, 24, 61]","[8, 9, 21, 24, 61]",True
+lenet5_WS,TMR removed fraction with the load stratum = pe_fit critical_share,0.194672089,0.194672089,True
+lenet5_WS,tab_tradeoff: FIT without protection (1e-6),0.0617568156,0.0618,True
+lenet5_WS,"tab_tradeoff: schedule 10 %, cycles (%)",2.16698534,2.2,True
+lenet5_WS,"tab_tradeoff: schedule 10 %, removed fraction",0.252607725,0.252608,True
+lenet5_WS,"tab_tradeoff: schedule 10 %, FIT (1e-6)",0.0461565669,0.0462,True
+lenet5_WS,"tab_tradeoff: schedule 25 %, cycles (%)",19.7809838,19.8,True
+lenet5_WS,"tab_tradeoff: schedule 25 %, removed fraction",0.672276456,0.672276,True
+lenet5_WS,"tab_tradeoff: schedule 25 %, FIT (1e-6)",0.0202391625,0.0202,True
+lenet5_WS,tab_tradeoff: critical set,"[(3, 0), (7, 5), (2, 5), (1, 0), (1, 1)]","[(3, 0), (7, 5), (2, 5), (1, 0), (1, 1)]",True
+lenet5_WS,"tab_tradeoff: TMR of the critical set, removed fraction (top-5 share)",0.194672089,0.1947,True
+lenet5_WS,"tab_tradeoff: TMR of the critical set, FIT (1e-6)",0.0497344873,0.0497,True
+lenet5_WS,"tab_board: framework FIT without the load stratum (1e-4, full utilization)",0.357557544,0.36,True
+cifar_colt_IS,F with the load stratum = acefit fail_bitcycles_per_inference,3066877.18,3066877.18,True
+cifar_colt_IS,layer F with the load stratum = acefit,max |difference| 5.82e-11,5 values,True
+cifar_colt_IS,layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run,max |difference| 2.91e-11,5 values,True
+cifar_colt_IS,PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit,max |difference| 1.16e-10,64 values,True
+cifar_colt_IS,PE F without the load stratum sums to F,3064676.61,3064676.61,True
+cifar_colt_IS,schedule 10 %: level-2 layers of the CSV = layers with enough idle rows,"[3, 4]","[3, 4]",True
+cifar_colt_IS,schedule 10 %: level-1 layers reselected with the load stratum = CSV,[0],[0],True
+cifar_colt_IS,schedule 10 %: added cycles (%) = CSV,5.38221529,5.3822,True
+cifar_colt_IS,schedule 10 %: removed fraction with the load stratum = CSV,0.837529554,0.83753,True
+cifar_colt_IS,schedule 25 %: level-2 layers of the CSV = layers with enough idle rows,"[3, 4]","[3, 4]",True
+cifar_colt_IS,schedule 25 %: level-1 layers reselected with the load stratum = CSV,"[0, 2]","[0, 2]",True
+cifar_colt_IS,schedule 25 %: added cycles (%) = CSV,20.7428297,20.7428,True
+cifar_colt_IS,schedule 25 %: removed fraction with the load stratum = CSV,0.932603277,0.932603,True
+cifar_colt_IS,critical set with the load stratum (top K of the PE F) = pe_fit,"[0, 1, 2, 4, 7]","[0, 1, 2, 4, 7]",True
+cifar_colt_IS,TMR removed fraction with the load stratum = pe_fit critical_share,0.556781757,0.556781757,True
+cifar_colt_IS,tab_tradeoff: FIT without protection (1e-6),27.8779136,27.9,True
+cifar_colt_IS,"tab_tradeoff: schedule 10 %, cycles (%)",5.38221529,5.4,True
+cifar_colt_IS,"tab_tradeoff: schedule 10 %, removed fraction",0.837529554,0.837530,True
+cifar_colt_IS,"tab_tradeoff: schedule 10 %, FIT (1e-6)",4.52933705,4.53,True
+cifar_colt_IS,"tab_tradeoff: schedule 25 %, cycles (%)",20.7428297,20.7,True
+cifar_colt_IS,"tab_tradeoff: schedule 25 %, removed fraction",0.932603277,0.932603,True
+cifar_colt_IS,"tab_tradeoff: schedule 25 %, FIT (1e-6)",1.87888002,1.88,True
+cifar_colt_IS,tab_tradeoff: critical set,"[(0, 1), (0, 2), (0, 0), (0, 4), (0, 7)]","[(0, 1), (0, 2), (0, 0), (0, 4), (0, 7)]",True
+cifar_colt_IS,"tab_tradeoff: TMR of the critical set, removed fraction (top-5 share)",0.556781757,0.5568,True
+cifar_colt_IS,"tab_tradeoff: TMR of the critical set, FIT (1e-6)",12.3559999,12.4,True
+resnet8_IS,F with the load stratum = acefit fail_bitcycles_per_inference,934033.187,934033.187,True
+resnet8_IS,layer F with the load stratum = acefit,max |difference| 2.91e-11,10 values,True
+resnet8_IS,layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run,max |difference| 2.91e-11,10 values,True
+resnet8_IS,PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit,max |difference| 1.46e-11,64 values,True
+resnet8_IS,PE F without the load stratum sums to F,920693.155,920693.155,True
+resnet8_IS,schedule 10 %: level-2 layers of the CSV = layers with enough idle rows,[9],[9],True
+resnet8_IS,schedule 10 %: level-1 layers reselected with the load stratum = CSV,"[5, 6, 8]","[5, 6, 8]",True
+resnet8_IS,schedule 10 %: added cycles (%) = CSV,8.91391914,8.9139,True
+resnet8_IS,schedule 10 %: removed fraction with the load stratum = CSV,0.12223294,0.122233,True
+resnet8_IS,schedule 25 %: level-2 layers of the CSV = layers with enough idle rows,[9],[9],True
+resnet8_IS,schedule 25 %: level-1 layers reselected with the load stratum = CSV,"[0, 3, 5, 6, 8]","[0, 3, 5, 6, 8]",True
+resnet8_IS,schedule 25 %: added cycles (%) = CSV,22.5993336,22.5993,True
+resnet8_IS,schedule 25 %: removed fraction with the load stratum = CSV,0.287804141,0.287804,True
+resnet8_IS,critical set with the load stratum (top K of the PE F) = pe_fit,"[7, 8, 21, 28, 49]","[7, 8, 21, 28, 49]",True
+resnet8_IS,TMR removed fraction with the load stratum = pe_fit critical_share,0.128640394,0.128640394,True
+resnet8_IS,tab_tradeoff: FIT without protection (1e-6),8.49036167,8.49,True
+resnet8_IS,"tab_tradeoff: schedule 10 %, cycles (%)",8.91391914,8.9,True
+resnet8_IS,"tab_tradeoff: schedule 10 %, removed fraction",0.12223294,0.122233,True
+resnet8_IS,"tab_tradeoff: schedule 10 %, FIT (1e-6)",7.4525598,7.45,True
+resnet8_IS,"tab_tradeoff: schedule 25 %, cycles (%)",22.5993336,22.6,True
+resnet8_IS,"tab_tradeoff: schedule 25 %, removed fraction",0.287804141,0.287804,True
+resnet8_IS,"tab_tradeoff: schedule 25 %, FIT (1e-6)",6.04680043,6.05,True
+resnet8_IS,tab_tradeoff: critical set,"[(0, 7), (1, 0), (2, 5), (3, 4), (6, 1)]","[(0, 7), (1, 0), (2, 5), (3, 4), (6, 1)]",True
+resnet8_IS,"tab_tradeoff: TMR of the critical set, removed fraction (top-5 share)",0.128640394,0.1286,True
+resnet8_IS,"tab_tradeoff: TMR of the critical set, FIT (1e-6)",7.3981582,7.40,True
+alexnet_WS,F with the load stratum = acefit fail_bitcycles_per_inference,4913653.71,4913653.71,True
+alexnet_WS,layer F with the load stratum = acefit,max |difference| 4.55e-13,6 values,True
+alexnet_WS,layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run,max |difference| 4.55e-13,6 values,True
+alexnet_WS,PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit,max |difference| 2.91e-11,64 values,True
+alexnet_WS,PE F without the load stratum sums to F,4911549.13,4911549.13,True
+alexnet_WS,schedule 10 %: level-2 layers of the CSV = layers with enough idle rows,[],[],True
+alexnet_WS,schedule 10 %: level-1 layers reselected with the load stratum = CSV,"[0, 5]","[0, 5]",True
+alexnet_WS,schedule 10 %: added cycles (%) = CSV,3.58188781,3.5819,True
+alexnet_WS,schedule 10 %: removed fraction with the load stratum = CSV,0.028930811,0.028931,True
+alexnet_WS,schedule 25 %: level-2 layers of the CSV = layers with enough idle rows,[],[],True
+alexnet_WS,schedule 25 %: level-1 layers reselected with the load stratum = CSV,"[0, 1, 5]","[0, 1, 5]",True
+alexnet_WS,schedule 25 %: added cycles (%) = CSV,21.6039649,21.604,True
+alexnet_WS,schedule 25 %: removed fraction with the load stratum = CSV,0.577224514,0.577225,True
+alexnet_WS,critical set with the load stratum (top K of the PE F) = pe_fit,"[2, 3, 7, 22, 26]","[2, 3, 7, 22, 26]",True
+alexnet_WS,TMR removed fraction with the load stratum = pe_fit critical_share,0.114087789,0.114087789,True
+alexnet_WS,tab_tradeoff: FIT without protection (1e-6),44.6651122,44.7,True
+alexnet_WS,"tab_tradeoff: schedule 10 %, cycles (%)",3.58188781,3.6,True
+alexnet_WS,"tab_tradeoff: schedule 10 %, removed fraction",0.028930811,0.028931,True
+alexnet_WS,"tab_tradeoff: schedule 10 %, FIT (1e-6)",43.3729143,43.4,True
+alexnet_WS,"tab_tradeoff: schedule 25 %, cycles (%)",21.6039649,21.6,True
+alexnet_WS,"tab_tradeoff: schedule 25 %, removed fraction",0.577224514,0.577225,True
+alexnet_WS,"tab_tradeoff: schedule 25 %, FIT (1e-6)",18.8833145,18.9,True
+alexnet_WS,tab_tradeoff: critical set,"[(2, 6), (0, 2), (3, 2), (0, 7), (0, 3)]","[(2, 6), (0, 2), (3, 2), (0, 7), (0, 3)]",True
+alexnet_WS,"tab_tradeoff: TMR of the critical set, removed fraction (top-5 share)",0.114087789,0.1141,True
+alexnet_WS,"tab_tradeoff: TMR of the critical set, FIT (1e-6)",39.5693683,39.6,True
+vgg16_IS,F with the load stratum = acefit fail_bitcycles_per_inference,3665107.94,3665107.94,True
+vgg16_IS,layer F with the load stratum = acefit,max |difference| 1.16e-10,16 values,True
+vgg16_IS,layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run,max |difference| 5.82e-11,16 values,True
+vgg16_IS,PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit,max |difference| 5.82e-11,64 values,True
+vgg16_IS,PE F without the load stratum sums to F,3651132.38,3651132.38,True
+vgg16_IS,schedule 10 %: level-2 layers of the CSV = layers with enough idle rows,"[10, 11, 12, 13, 14, 15]","[10, 11, 12, 13, 14, 15]",True
+vgg16_IS,schedule 10 %: level-1 layers reselected with the load stratum = CSV,"[0, 4]","[0, 4]",True
+vgg16_IS,schedule 10 %: added cycles (%) = CSV,6.27970386,6.2797,True
+vgg16_IS,schedule 10 %: removed fraction with the load stratum = CSV,0.104531352,0.104531,True
+vgg16_IS,schedule 25 %: level-2 layers of the CSV = layers with enough idle rows,"[10, 11, 12, 13, 14, 15]","[10, 11, 12, 13, 14, 15]",True
+vgg16_IS,schedule 25 %: level-1 layers reselected with the load stratum = CSV,"[0, 1, 6]","[0, 1, 6]",True
+vgg16_IS,schedule 25 %: added cycles (%) = CSV,22.6393123,22.6393,True
+vgg16_IS,schedule 25 %: removed fraction with the load stratum = CSV,0.414635922,0.414636,True
+vgg16_IS,critical set with the load stratum (top K of the PE F) = pe_fit,"[15, 28, 40, 42, 44]","[15, 28, 40, 42, 44]",True
+vgg16_IS,TMR removed fraction with the load stratum = pe_fit critical_share,0.19366276,0.19366276,True
+vgg16_IS,tab_tradeoff: FIT without protection (1e-6),33.3158311,33.3,True
+vgg16_IS,"tab_tradeoff: schedule 10 %, cycles (%)",6.27970386,6.3,True
+vgg16_IS,"tab_tradeoff: schedule 10 %, removed fraction",0.104531352,0.104531,True
+vgg16_IS,"tab_tradeoff: schedule 10 %, FIT (1e-6)",29.8332823,29.8,True
+vgg16_IS,"tab_tradeoff: schedule 25 %, cycles (%)",22.6393123,22.6,True
+vgg16_IS,"tab_tradeoff: schedule 25 %, removed fraction",0.414635922,0.414636,True
+vgg16_IS,"tab_tradeoff: schedule 25 %, FIT (1e-6)",19.5018908,19.5,True
+vgg16_IS,tab_tradeoff: critical set,"[(3, 4), (5, 4), (5, 2), (1, 7), (5, 0)]","[(3, 4), (5, 4), (5, 2), (1, 7), (5, 0)]",True
+vgg16_IS,"tab_tradeoff: TMR of the critical set, removed fraction (top-5 share)",0.19366276,0.1937,True
+vgg16_IS,"tab_tradeoff: TMR of the critical set, FIT (1e-6)",26.8637953,26.9,True
+traffic_sign_net_IS,F with the load stratum = acefit fail_bitcycles_per_inference,263264.559,263264.559,True
+traffic_sign_net_IS,layer F with the load stratum = acefit,max |difference| 1.46e-11,5 values,True
+traffic_sign_net_IS,layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run,max |difference| 7.28e-12,5 values,True
+traffic_sign_net_IS,PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit,max |difference| 1.82e-12,64 values,True
+traffic_sign_net_IS,PE F without the load stratum sums to F,262400.751,262400.751,True
+traffic_sign_net_IS,schedule 10 %: level-2 layers of the CSV = layers with enough idle rows,"[3, 4]","[3, 4]",True
+traffic_sign_net_IS,schedule 10 %: level-1 layers reselected with the load stratum = CSV,[],[],True
+traffic_sign_net_IS,schedule 10 %: added cycles (%) = CSV,0.307358525,0.3074,True
+traffic_sign_net_IS,schedule 10 %: removed fraction with the load stratum = CSV,0.24302657,0.243027,True
+traffic_sign_net_IS,schedule 25 %: level-2 layers of the CSV = layers with enough idle rows,"[3, 4]","[3, 4]",True
+traffic_sign_net_IS,schedule 25 %: level-1 layers reselected with the load stratum = CSV,[0],[0],True
+traffic_sign_net_IS,schedule 25 %: added cycles (%) = CSV,18.8211897,18.8212,True
+traffic_sign_net_IS,schedule 25 %: removed fraction with the load stratum = CSV,0.306991676,0.306992,True
+traffic_sign_net_IS,critical set with the load stratum (top K of the PE F) = pe_fit,"[0, 2, 3, 4, 7]","[0, 2, 3, 4, 7]",True
+traffic_sign_net_IS,TMR removed fraction with the load stratum = pe_fit critical_share,0.208546696,0.208546696,True
+traffic_sign_net_IS,tab_tradeoff: FIT without protection (1e-6),2.39307484,2.39,True
+traffic_sign_net_IS,"tab_tradeoff: schedule 10 %, cycles (%)",0.307358525,0.3,True
+traffic_sign_net_IS,"tab_tradeoff: schedule 10 %, removed fraction",0.24302657,0.243027,True
+traffic_sign_net_IS,"tab_tradeoff: schedule 10 %, FIT (1e-6)",1.81149407,1.81,True
+traffic_sign_net_IS,"tab_tradeoff: schedule 25 %, cycles (%)",18.8211897,18.8,True
+traffic_sign_net_IS,"tab_tradeoff: schedule 25 %, removed fraction",0.306991676,0.306992,True
+traffic_sign_net_IS,"tab_tradeoff: schedule 25 %, FIT (1e-6)",1.65842079,1.66,True
+traffic_sign_net_IS,tab_tradeoff: critical set,"[(0, 0), (0, 3), (0, 7), (0, 2), (0, 4)]","[(0, 0), (0, 3), (0, 7), (0, 2), (0, 4)]",True
+traffic_sign_net_IS,"tab_tradeoff: TMR of the critical set, removed fraction (top-5 share)",0.208546696,0.2085,True
+traffic_sign_net_IS,"tab_tradeoff: TMR of the critical set, FIT (1e-6)",1.89400699,1.89,True
+traffic_sign_net_IS,"tab_board: framework FIT without the load stratum (1e-4, full utilization)",2.69528886,2.70,True
+kws_cnn_WS,F with the load stratum = acefit fail_bitcycles_per_inference,606205.237,606205.237,True
+kws_cnn_WS,layer F with the load stratum = acefit,max |difference| 7.28e-12,5 values,True
+kws_cnn_WS,layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run,max |difference| 7.28e-12,5 values,True
+kws_cnn_WS,PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit,max |difference| 3.64e-12,64 values,True
+kws_cnn_WS,PE F without the load stratum sums to F,605806.693,605806.693,True
+kws_cnn_WS,schedule 10 %: level-2 layers of the CSV = layers with enough idle rows,[],[],True
+kws_cnn_WS,schedule 10 %: level-1 layers reselected with the load stratum = CSV,"[3, 4]","[3, 4]",True
+kws_cnn_WS,schedule 10 %: added cycles (%) = CSV,1.75348118,1.7535,True
+kws_cnn_WS,schedule 10 %: removed fraction with the load stratum = CSV,0.00884117039,0.008841,True
+kws_cnn_WS,schedule 25 %: level-2 layers of the CSV = layers with enough idle rows,[],[],True
+kws_cnn_WS,schedule 25 %: level-1 layers reselected with the load stratum = CSV,"[2, 3, 4]","[2, 3, 4]",True
+kws_cnn_WS,schedule 25 %: added cycles (%) = CSV,14.90459,14.9046,True
+kws_cnn_WS,schedule 25 %: removed fraction with the load stratum = CSV,0.114127005,0.114127,True
+kws_cnn_WS,critical set with the load stratum (top K of the PE F) = pe_fit,"[12, 18, 26, 33, 36]","[12, 18, 26, 33, 36]",True
+kws_cnn_WS,TMR removed fraction with the load stratum = pe_fit critical_share,0.127034812,0.127034812,True
+kws_cnn_WS,tab_tradeoff: FIT without protection (1e-6),5.5104056,5.51,True
+kws_cnn_WS,"tab_tradeoff: schedule 10 %, cycles (%)",1.75348118,1.8,True
+kws_cnn_WS,"tab_tradeoff: schedule 10 %, removed fraction",0.00884117039,0.008841,True
+kws_cnn_WS,"tab_tradeoff: schedule 10 %, FIT (1e-6)",5.46168717,5.46,True
+kws_cnn_WS,"tab_tradeoff: schedule 25 %, cycles (%)",14.90459,14.9,True
+kws_cnn_WS,"tab_tradeoff: schedule 25 %, removed fraction",0.114127005,0.114127,True
+kws_cnn_WS,"tab_tradeoff: schedule 25 %, FIT (1e-6)",4.88151951,4.88,True
+kws_cnn_WS,tab_tradeoff: critical set,"[(4, 1), (3, 2), (4, 4), (2, 2), (1, 4)]","[(4, 1), (3, 2), (4, 4), (2, 2), (1, 4)]",True
+kws_cnn_WS,"tab_tradeoff: TMR of the critical set, removed fraction (top-5 share)",0.127034812,0.1270,True
+kws_cnn_WS,"tab_tradeoff: TMR of the critical set, FIT (1e-6)",4.81039226,4.81,True

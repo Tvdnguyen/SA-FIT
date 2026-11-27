@@ -1,0 +1,37 @@
+{
+ "model_module": "phase2.models.kws_cnn_float:KWSCNNFloat",
+ "dataset": "speech_commands",
+ "test_acc": 0.8926380368098159,
+ "test_images": 4890,
+ "val_acc": 0.8987626546681665,
+ "input_shape": [
+  1,
+  49,
+  10
+ ],
+ "num_classes": 12,
+ "source": "https://github.com/ARM-software/ML-KWS-for-MCU (models.py create_cnn_model, train.py)",
+ "recipe": {
+  "steps": [
+   10000,
+   10000,
+   10000
+  ],
+  "learning_rates": [
+   0.0005,
+   0.0001,
+   2e-05
+  ],
+  "batch": 100,
+  "optimizer": "Adam",
+  "dropout": 0.5,
+  "time_shift_ms": 100,
+  "background_frequency": 0.8,
+  "background_volume": 0.1,
+  "silence_unknown_percent": 10,
+  "seed": 0,
+  "selection": "best validation accuracy, checked every 1,000 steps"
+ },
+ "ckpt_path": "/speed-scratch/n_trinh2/SEULine/ckpts/KWSCNNFloat_speech_commands.pt",
+ "sha256": "f89a792f7a980a4f5d5e3007c0aea53c0be0656f633296f08572620b07871efb"
+}

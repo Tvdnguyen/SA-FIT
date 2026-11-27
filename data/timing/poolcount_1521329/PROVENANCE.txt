@@ -1,0 +1,21 @@
+date 2026-10-23T11:23:05 mode=poolcount job=1521329 task=4 node=wolsey
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis poolcount model=alexnet
+date 2026-10-23T11:23:05 mode=poolcount job=1521329 task=5 node=speed-40
+date 2026-10-23T11:23:05 mode=poolcount job=1521329 task=2 node=speed-40
+date 2026-10-23T11:23:05 mode=poolcount job=1521329 task=3 node=speed-40
+date 2026-10-23T11:23:05 mode=poolcount job=1521330 task=0 node=speed-40
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis poolcount model=vgg16
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis poolcount model=traffic_sign_net
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis poolcount model=kws_cnn
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis poolcount model=resnet8
+date 2026-10-23T11:23:05 mode=poolcount job=1521329 task=0 node=matrix
+date 2026-10-23T11:23:05 mode=poolcount job=1521329 task=1 node=matrix
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis poolcount model=lenet5
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis poolcount model=cifar_colt

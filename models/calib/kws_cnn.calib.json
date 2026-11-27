@@ -1,0 +1,126 @@
+{
+  "schema": "phase2-calib-v1",
+  "model": "kws_cnn",
+  "model_module": "phase2.models.kws_cnn_float:KWSCNNFloat",
+  "checkpoint": "/speed-scratch/n_trinh2/SEULine/ckpts/KWSCNNFloat_speech_commands.pt",
+  "checkpoint_sha256": "f89a792f7a980a4f5d5e3007c0aea53c0be0656f633296f08572620b07871efb",
+  "input_shape": [
+    1,
+    49,
+    10
+  ],
+  "n_calib": 512,
+  "dataset": "/speed-scratch/n_trinh2/SEULine/data",
+  "dataset_split": "train",
+  "int8_max": 127,
+  "sat_target": 0.001,
+  "n_requantize_stripped": 0,
+  "layers": {
+    "0": {
+      "type": "Conv2d",
+      "A": 87.37699127197266,
+      "W": 0.2978399097919464,
+      "has_downstream_requant": true,
+      "in_shape": [
+        1,
+        49,
+        10
+      ],
+      "out_pre_shape": [
+        28,
+        40,
+        7
+      ],
+      "shift": 8,
+      "z_sat": 52.45854276200018,
+      "sat_frac": 2.5e-07,
+      "p999_pre_act": 27.20477286529571
+    },
+    "1": {
+      "type": "Conv2d",
+      "A": 49.365543365478516,
+      "W": 0.4324600398540497,
+      "has_downstream_requant": true,
+      "in_shape": [
+        28,
+        40,
+        7
+      ],
+      "out_pre_shape": [
+        30,
+        16,
+        4
+      ],
+      "shift": 10,
+      "z_sat": 172.13379407623384,
+      "sat_frac": 3.4586588541666666e-05,
+      "p999_pre_act": 99.32292014312766
+    },
+    "2": {
+      "type": "Linear",
+      "A": 38.742576599121094,
+      "W": 0.28088247776031494,
+      "has_downstream_requant": true,
+      "in_shape": [
+        1920
+      ],
+      "out_pre_shape": [
+        16
+      ],
+      "shift": 9,
+      "z_sat": 43.871187290627745,
+      "sat_frac": 0.0001220703125,
+      "p999_pre_act": 32.52490141677858
+    },
+    "3": {
+      "type": "Linear",
+      "A": 48.58233642578125,
+      "W": 0.49200496077537537,
+      "has_downstream_requant": true,
+      "in_shape": [
+        16
+      ],
+      "out_pre_shape": [
+        128
+      ],
+      "shift": 8,
+      "z_sat": 48.18192232323546,
+      "sat_frac": 0.0,
+      "p999_pre_act": 25.975595054626154
+    },
+    "4": {
+      "type": "Linear",
+      "A": 29.38374137878418,
+      "W": 0.5464726686477661,
+      "has_downstream_requant": false,
+      "in_shape": [
+        128
+      ],
+      "out_pre_shape": [
+        12
+      ],
+      "shift": null,
+      "z_sat": 0.0,
+      "sat_frac": null,
+      "p999_pre_act": null
+    }
+  },
+  "fidelity": {
+    "status": "ok",
+    "n_eval": 512,
+    "argmax_agreement": 0.92578125,
+    "per_layer_sqnr_db": {
+      "0": 29.211214892284517,
+      "1": 22.829811820775912,
+      "2": 15.849744320909775,
+      "3": 14.799793999901162,
+      "4": 10.625438269507722
+    },
+    "min_layer_sqnr_db": 10.625438269507722
+  },
+  "provenance": {
+    "created_by": "phase2.calibrate",
+    "seed": 20260625,
+    "git_sha": "ee008720b7ea80cee3982f621901baf26df912bf"
+  }
+}

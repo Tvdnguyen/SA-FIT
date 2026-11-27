@@ -1,0 +1,98 @@
+{
+ "model": "cifar_colt",
+ "stages": {
+  "gate8": {
+   "job": "1521282",
+   "cpu_seconds": {
+    "IS": 531.0,
+    "OS": 569.0,
+    "WS": 1365.0
+   },
+   "states": {
+    "COMPLETED": 3
+   },
+   "nodes": {
+    "speed-08": 1,
+    "speed-12": 1,
+    "speed-15": 1
+   }
+  },
+  "analytical": {
+   "job": "1521283",
+   "cpu_seconds": {
+    "IS": 1279.0,
+    "OS": 1342.0,
+    "WS": 1626.0
+   },
+   "states": {
+    "COMPLETED": 15
+   },
+   "nodes": {
+    "speed-15": 2,
+    "speed-22": 2,
+    "speed-31": 2,
+    "speed-35": 2,
+    "speed-12": 1,
+    "speed-16": 1,
+    "speed-20": 1,
+    "speed-21": 1,
+    "speed-23": 1,
+    "speed-29": 1,
+    "speed-08": 1
+   }
+  },
+  "lib4": {
+   "job": "1521300",
+   "cpu_seconds": {
+    "IS": 105.0,
+    "OS": 91.0,
+    "WS": 101.0
+   },
+   "states": {
+    "COMPLETED": 15
+   },
+   "nodes": {
+    "speed-08": 3,
+    "speed-15": 2,
+    "speed-35": 2,
+    "speed-12": 1,
+    "speed-16": 1,
+    "speed-20": 1,
+    "speed-21": 1,
+    "speed-22": 1,
+    "speed-23": 1,
+    "speed-29": 1,
+    "speed-31": 1
+   }
+  },
+  "routing": {
+   "job": "1521301",
+   "cpu_seconds": {
+    "IS": 295.0,
+    "OS": 204.0,
+    "WS": 346.0
+   },
+   "states": {
+    "COMPLETED": 15
+   },
+   "nodes": {
+    "speed-08": 2,
+    "speed-15": 2,
+    "speed-22": 2,
+    "speed-35": 2,
+    "speed-12": 1,
+    "speed-16": 1,
+    "speed-20": 1,
+    "speed-21": 1,
+    "speed-23": 1,
+    "speed-29": 1,
+    "speed-31": 1
+   }
+  }
+ },
+ "per_dataflow": {
+  "IS": 2210.0,
+  "OS": 2206.0,
+  "WS": 3438.0
+ }
+}

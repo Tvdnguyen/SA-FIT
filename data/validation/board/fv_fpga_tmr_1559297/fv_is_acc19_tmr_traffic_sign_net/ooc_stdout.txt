@@ -1,0 +1,35 @@
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Tue Nov  3 22:05:19 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/tcl/impl_ooc.tcl
+# set out     [lindex $argv 0]
+# set df      [lindex $argv 1]
+# set rows    [lindex $argv 2]
+# set cols    [lindex $argv 3]
+# set depth   [lindex $argv 4]
+# set period  [lindex $argv 5]
+# set threads [lindex $argv 6]
+# set srcs    [lrange $argv 7 end]
+# set acc     [expr {[info exists ::env(ACC_BITS)] ? $::env(ACC_BITS) : 32}]
+# set_param general.maxThreads $threads
+# set part xc7z020clg400-1
+# file mkdir $out
+# read_verilog $srcs
+read_verilog: Time (s): cpu = 00:00:36 ; elapsed = 00:00:07 . Memory (MB): peak = 1806.598 ; gain = 119.867 ; free physical = 39030 ; free virtual = 240957
+# synth_design -top fv_top -part $part -mode out_of_context \
+#   -generic DF=$df -generic PE_ROWS=$rows -generic PE_COLS=$cols -generic DEPTH=$depth -generic ACC_BITS=$acc
+Command: synth_design -top fv_top -part xc7z020clg400-1 -mode out_of_context -generic DF=1 -generic PE_ROWS=8 -generic PE_COLS=8 -generic DEPTH=512 -generic ACC_BITS=19
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 296234
+slurmstepd: error: *** STEP 1559299.2 ON antenna1 CANCELLED AT 2026-11-03T22:05:50 ***

@@ -1,0 +1,6 @@
+cifar_colt_group_0_1_3_2_4_2 exit=0
+cifar_colt_group_0_1_2_1_3_2_4_2 exit=0
+cifar_colt_group_0_1_0_2_0_0_0_4_0_7 exit=0
+cifar_colt_sched_0_1_3_2_4_2 exit=0
+cifar_colt_sched_0_1_2_1_3_2_4_2 exit=0
+cifar_colt_tmr_0_1_0_2_0_0_0_4_0_7 exit=0

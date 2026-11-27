@@ -1,0 +1,466 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date             : Fri Oct 30 10:56:49 2026
+| Host             : magic-node-10.encs.concordia.ca running 64-bit AlmaLinux release 9.8 (Olive Jaguar)
+| Command          : report_power -file /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-30/accwtmrall/IS8_acc19_tmr_all/power.rpt
+| Design           : hw_IS8_acc19_tmr_all
+| Device           : xc7a200tsbg484-1
+| Design State     : routed
+| Grade            : commercial
+| Process          : typical
+| Characterization : Production
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+--------------+
+| Total On-Chip Power (mW) | 291.958      |
+| Design Power Budget (mW) | Unspecified* |
+| Power Budget Margin (mW) | NA           |
+| Dynamic (mW)             | 169.217      |
+| Device Static (mW)       | 122.741      |
+| Effective TJA (C/W)      | 3.3          |
+| Max Ambient (C)          | 84.0         |
+| Junction Temperature (C) | 26.0         |
+| Confidence Level         | Medium       |
+| Setting File             | ---          |
+| Simulation Activity File | ---          |
+| Design Nets Matched      | NA           |
++--------------------------+--------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++----------------+------------+----------+-----------+-----------------+
+| On-Chip        | Power (mW) | Used     | Available | Utilization (%) |
++----------------+------------+----------+-----------+-----------------+
+| Clocks         |    49.546  |        3 |       --- |             --- |
+| Slice Logic    |    51.679  |    16570 |       --- |             --- |
+|   LUT as Logic |    43.236  |     7173 |    133800 |            5.36 |
+|   CARRY4       |     5.088  |     1048 |     33450 |            3.13 |
+|   Register     |     3.355  |     6720 |    267600 |            2.51 |
+|   Others       |     0.000  |      377 |       --- |             --- |
+| Signals        |    67.993  |    15425 |       --- |             --- |
+| Static Power   |   122.741  |          |           |                 |
+| Total          |   291.958  |          |           |                 |
++----------------+------------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
++-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Vccint    |       1.000 |     0.200 |       0.169 |      0.031 |       NA    | Unspecified | NA         |
+| Vccaux    |       1.800 |     0.031 |       0.000 |      0.031 |       NA    | Unspecified | NA         |
+| Vcco33    |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccbram   |       1.000 |     0.001 |       0.000 |      0.001 |       NA    | Unspecified | NA         |
+| MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccadc    |       1.800 |     0.020 |       0.000 |      0.020 |       NA    | Unspecified | NA         |
++-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                        | Action                                                                                                     |
++-----------------------------+------------+------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                               |                                                                                                            |
+| Clock nodes activity        | High       | User specified more than 95% of clocks         |                                                                                                            |
+| I/O nodes activity          | High       | User specified more than 95% of inputs         |                                                                                                            |
+| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views |
+| Device models               | High       | Device models are Production                   |                                                                                                            |
+|                             |            |                                                |                                                                                                            |
+| Overall confidence level    | Medium     |                                                |                                                                                                            |
++-----------------------------+------------+------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+--------------------------+
+| Ambient Temp (C)      | 25.0                     |
+| ThetaJA (C/W)         | 3.3                      |
+| Airflow (LFM)         | 250                      |
+| Heat Sink             | medium (Medium Profile)  |
+| ThetaSA (C/W)         | 4.6                      |
+| Board Selection       | medium (10"x10")         |
+| # of Board Layers     | 12to15 (12 to 15 Layers) |
+| Board Temperature (C) | 25.0                     |
++-----------------------+--------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++-------+--------+-----------------+
+| Clock | Domain | Constraint (ns) |
++-------+--------+-----------------+
+| clk   | clk    |            10.0 |
++-------+--------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++-------------------------------+------------+
+| Name                          | Power (mW) |
++-------------------------------+------------+
+| hw_IS8_acc19_tmr_all          |   169.217  |
+|   u                           |   169.217  |
+|     g_row[0].g_col[0].pe_inst |     2.832  |
+|       g_h.u_in                |     0.838  |
+|       g_h.u_p                 |     0.984  |
+|       g_h.u_w                 |     0.466  |
+|       u_mul                   |     0.544  |
+|     g_row[0].g_col[1].pe_inst |     2.922  |
+|       g_h.u_in                |     0.830  |
+|       g_h.u_p                 |     1.094  |
+|       g_h.u_w                 |     0.484  |
+|       u_mul                   |     0.514  |
+|     g_row[0].g_col[2].pe_inst |     2.819  |
+|       g_h.u_in                |     0.848  |
+|       g_h.u_p                 |     1.013  |
+|       g_h.u_w                 |     0.472  |
+|       u_mul                   |     0.485  |
+|     g_row[0].g_col[3].pe_inst |     2.933  |
+|       g_h.u_in                |     0.830  |
+|       g_h.u_p                 |     1.058  |
+|       g_h.u_w                 |     0.461  |
+|       u_mul                   |     0.584  |
+|     g_row[0].g_col[4].pe_inst |     2.826  |
+|       g_h.u_in                |     0.818  |
+|       g_h.u_p                 |     1.008  |
+|       g_h.u_w                 |     0.487  |
+|       u_mul                   |     0.513  |
+|     g_row[0].g_col[5].pe_inst |     2.859  |
+|       g_h.u_in                |     0.826  |
+|       g_h.u_p                 |     0.999  |
+|       g_h.u_w                 |     0.480  |
+|       u_mul                   |     0.554  |
+|     g_row[0].g_col[6].pe_inst |     2.872  |
+|       g_h.u_in                |     0.843  |
+|       g_h.u_p                 |     0.992  |
+|       g_h.u_w                 |     0.479  |
+|       u_mul                   |     0.557  |
+|     g_row[0].g_col[7].pe_inst |     2.590  |
+|       g_h.u_in                |     0.849  |
+|       g_h.u_p                 |     0.687  |
+|       g_h.u_w                 |     0.474  |
+|       u_mul                   |     0.581  |
+|     g_row[1].g_col[0].pe_inst |     2.442  |
+|       g_h.u_in                |     0.612  |
+|       g_h.u_p                 |     0.949  |
+|       g_h.u_w                 |     0.469  |
+|       u_mul                   |     0.412  |
+|     g_row[1].g_col[1].pe_inst |     2.541  |
+|       g_h.u_in                |     0.648  |
+|       g_h.u_p                 |     0.999  |
+|       g_h.u_w                 |     0.509  |
+|       u_mul                   |     0.386  |
+|     g_row[1].g_col[2].pe_inst |     2.494  |
+|       g_h.u_in                |     0.660  |
+|       g_h.u_p                 |     1.009  |
+|       g_h.u_w                 |     0.506  |
+|       u_mul                   |     0.319  |
+|     g_row[1].g_col[3].pe_inst |     2.511  |
+|       g_h.u_in                |     0.634  |
+|       g_h.u_p                 |     1.006  |
+|       g_h.u_w                 |     0.499  |
+|       u_mul                   |     0.372  |
+|     g_row[1].g_col[4].pe_inst |     2.509  |
+|       g_h.u_in                |     0.630  |
+|       g_h.u_p                 |     0.990  |
+|       g_h.u_w                 |     0.537  |
+|       u_mul                   |     0.352  |
+|     g_row[1].g_col[5].pe_inst |     2.481  |
+|       g_h.u_in                |     0.611  |
+|       g_h.u_p                 |     1.000  |
+|       g_h.u_w                 |     0.513  |
+|       u_mul                   |     0.357  |
+|     g_row[1].g_col[6].pe_inst |     2.559  |
+|       g_h.u_in                |     0.644  |
+|       g_h.u_p                 |     1.031  |
+|       g_h.u_w                 |     0.521  |
+|       u_mul                   |     0.363  |
+|     g_row[1].g_col[7].pe_inst |     2.197  |
+|       g_h.u_in                |     0.630  |
+|       g_h.u_p                 |     0.670  |
+|       g_h.u_w                 |     0.526  |
+|       u_mul                   |     0.371  |
+|     g_row[2].g_col[0].pe_inst |     2.577  |
+|       g_h.u_in                |     0.615  |
+|       g_h.u_p                 |     0.992  |
+|       g_h.u_w                 |     0.554  |
+|       u_mul                   |     0.416  |
+|     g_row[2].g_col[1].pe_inst |     2.608  |
+|       g_h.u_in                |     0.642  |
+|       g_h.u_p                 |     1.009  |
+|       g_h.u_w                 |     0.546  |
+|       u_mul                   |     0.411  |
+|     g_row[2].g_col[2].pe_inst |     2.571  |
+|       g_h.u_in                |     0.648  |
+|       g_h.u_p                 |     0.995  |
+|       g_h.u_w                 |     0.567  |
+|       u_mul                   |     0.361  |
+|     g_row[2].g_col[3].pe_inst |     2.571  |
+|       g_h.u_in                |     0.656  |
+|       g_h.u_p                 |     1.011  |
+|       g_h.u_w                 |     0.552  |
+|       u_mul                   |     0.352  |
+|     g_row[2].g_col[4].pe_inst |     2.614  |
+|       g_h.u_in                |     0.663  |
+|       g_h.u_p                 |     1.041  |
+|       g_h.u_w                 |     0.534  |
+|       u_mul                   |     0.376  |
+|     g_row[2].g_col[5].pe_inst |     2.625  |
+|       g_h.u_in                |     0.665  |
+|       g_h.u_p                 |     1.026  |
+|       g_h.u_w                 |     0.567  |
+|       u_mul                   |     0.366  |
+|     g_row[2].g_col[6].pe_inst |     2.564  |
+|       g_h.u_in                |     0.657  |
+|       g_h.u_p                 |     0.983  |
+|       g_h.u_w                 |     0.536  |
+|       u_mul                   |     0.388  |
+|     g_row[2].g_col[7].pe_inst |     2.279  |
+|       g_h.u_in                |     0.660  |
+|       g_h.u_p                 |     0.707  |
+|       g_h.u_w                 |     0.542  |
+|       u_mul                   |     0.370  |
+|     g_row[3].g_col[0].pe_inst |     2.665  |
+|       g_h.u_in                |     0.662  |
+|       g_h.u_p                 |     0.986  |
+|       g_h.u_w                 |     0.615  |
+|       u_mul                   |     0.402  |
+|     g_row[3].g_col[1].pe_inst |     2.711  |
+|       g_h.u_in                |     0.684  |
+|       g_h.u_p                 |     1.033  |
+|       g_h.u_w                 |     0.578  |
+|       u_mul                   |     0.417  |
+|     g_row[3].g_col[2].pe_inst |     2.655  |
+|       g_h.u_in                |     0.660  |
+|       g_h.u_p                 |     0.988  |
+|       g_h.u_w                 |     0.605  |
+|       u_mul                   |     0.401  |
+|     g_row[3].g_col[3].pe_inst |     2.699  |
+|       g_h.u_in                |     0.668  |
+|       g_h.u_p                 |     1.055  |
+|       g_h.u_w                 |     0.581  |
+|       u_mul                   |     0.395  |
+|     g_row[3].g_col[4].pe_inst |     2.614  |
+|       g_h.u_in                |     0.663  |
+|       g_h.u_p                 |     1.013  |
+|       g_h.u_w                 |     0.577  |
+|       u_mul                   |     0.362  |
+|     g_row[3].g_col[5].pe_inst |     2.677  |
+|       g_h.u_in                |     0.665  |
+|       g_h.u_p                 |     1.019  |
+|       g_h.u_w                 |     0.607  |
+|       u_mul                   |     0.385  |
+|     g_row[3].g_col[6].pe_inst |     2.683  |
+|       g_h.u_in                |     0.667  |
+|       g_h.u_p                 |     1.028  |
+|       g_h.u_w                 |     0.593  |
+|       u_mul                   |     0.394  |
+|     g_row[3].g_col[7].pe_inst |     2.374  |
+|       g_h.u_in                |     0.663  |
+|       g_h.u_p                 |     0.680  |
+|       g_h.u_w                 |     0.604  |
+|       u_mul                   |     0.427  |
+|     g_row[4].g_col[0].pe_inst |     2.796  |
+|       g_h.u_in                |     0.671  |
+|       g_h.u_p                 |     1.037  |
+|       g_h.u_w                 |     0.608  |
+|       u_mul                   |     0.480  |
+|     g_row[4].g_col[1].pe_inst |     2.699  |
+|       g_h.u_in                |     0.665  |
+|       g_h.u_p                 |     1.026  |
+|       g_h.u_w                 |     0.617  |
+|       u_mul                   |     0.391  |
+|     g_row[4].g_col[2].pe_inst |     2.660  |
+|       g_h.u_in                |     0.667  |
+|       g_h.u_p                 |     0.991  |
+|       g_h.u_w                 |     0.610  |
+|       u_mul                   |     0.392  |
+|     g_row[4].g_col[3].pe_inst |     2.716  |
+|       g_h.u_in                |     0.689  |
+|       g_h.u_p                 |     1.001  |
+|       g_h.u_w                 |     0.629  |
+|       u_mul                   |     0.397  |
+|     g_row[4].g_col[4].pe_inst |     2.717  |
+|       g_h.u_in                |     0.680  |
+|       g_h.u_p                 |     1.042  |
+|       g_h.u_w                 |     0.628  |
+|       u_mul                   |     0.368  |
+|     g_row[4].g_col[5].pe_inst |     2.819  |
+|       g_h.u_in                |     0.709  |
+|       g_h.u_p                 |     1.061  |
+|       g_h.u_w                 |     0.663  |
+|       u_mul                   |     0.385  |
+|     g_row[4].g_col[6].pe_inst |     2.658  |
+|       g_h.u_in                |     0.679  |
+|       g_h.u_p                 |     0.993  |
+|       g_h.u_w                 |     0.606  |
+|       u_mul                   |     0.379  |
+|     g_row[4].g_col[7].pe_inst |     2.446  |
+|       g_h.u_in                |     0.704  |
+|       g_h.u_p                 |     0.682  |
+|       g_h.u_w                 |     0.637  |
+|       u_mul                   |     0.423  |
+|     g_row[5].g_col[0].pe_inst |     2.922  |
+|       g_h.u_in                |     0.699  |
+|       g_h.u_p                 |     1.058  |
+|       g_h.u_w                 |     0.648  |
+|       u_mul                   |     0.517  |
+|     g_row[5].g_col[1].pe_inst |     2.793  |
+|       g_h.u_in                |     0.695  |
+|       g_h.u_p                 |     1.040  |
+|       g_h.u_w                 |     0.644  |
+|       u_mul                   |     0.414  |
+|     g_row[5].g_col[2].pe_inst |     2.765  |
+|       g_h.u_in                |     0.715  |
+|       g_h.u_p                 |     0.981  |
+|       g_h.u_w                 |     0.675  |
+|       u_mul                   |     0.394  |
+|     g_row[5].g_col[3].pe_inst |     2.806  |
+|       g_h.u_in                |     0.695  |
+|       g_h.u_p                 |     1.052  |
+|       g_h.u_w                 |     0.649  |
+|       u_mul                   |     0.410  |
+|     g_row[5].g_col[4].pe_inst |     2.817  |
+|       g_h.u_in                |     0.698  |
+|       g_h.u_p                 |     1.081  |
+|       g_h.u_w                 |     0.667  |
+|       u_mul                   |     0.371  |
+|     g_row[5].g_col[5].pe_inst |     2.832  |
+|       g_h.u_in                |     0.700  |
+|       g_h.u_p                 |     1.047  |
+|       g_h.u_w                 |     0.669  |
+|       u_mul                   |     0.415  |
+|     g_row[5].g_col[6].pe_inst |     2.721  |
+|       g_h.u_in                |     0.671  |
+|       g_h.u_p                 |     1.000  |
+|       g_h.u_w                 |     0.653  |
+|       u_mul                   |     0.398  |
+|     g_row[5].g_col[7].pe_inst |     2.467  |
+|       g_h.u_in                |     0.704  |
+|       g_h.u_p                 |     0.687  |
+|       g_h.u_w                 |     0.638  |
+|       u_mul                   |     0.439  |
+|     g_row[6].g_col[0].pe_inst |     2.938  |
+|       g_h.u_in                |     0.707  |
+|       g_h.u_p                 |     1.069  |
+|       g_h.u_w                 |     0.647  |
+|       u_mul                   |     0.514  |
+|     g_row[6].g_col[1].pe_inst |     2.759  |
+|       g_h.u_in                |     0.702  |
+|       g_h.u_p                 |     1.015  |
+|       g_h.u_w                 |     0.658  |
+|       u_mul                   |     0.384  |
+|     g_row[6].g_col[2].pe_inst |     2.838  |
+|       g_h.u_in                |     0.719  |
+|       g_h.u_p                 |     1.023  |
+|       g_h.u_w                 |     0.668  |
+|       u_mul                   |     0.427  |
+|     g_row[6].g_col[3].pe_inst |     2.837  |
+|       g_h.u_in                |     0.712  |
+|       g_h.u_p                 |     1.053  |
+|       g_h.u_w                 |     0.674  |
+|       u_mul                   |     0.398  |
+|     g_row[6].g_col[4].pe_inst |     2.814  |
+|       g_h.u_in                |     0.704  |
+|       g_h.u_p                 |     0.996  |
+|       g_h.u_w                 |     0.691  |
+|       u_mul                   |     0.424  |
+|     g_row[6].g_col[5].pe_inst |     2.781  |
+|       g_h.u_in                |     0.692  |
+|       g_h.u_p                 |     0.984  |
+|       g_h.u_w                 |     0.678  |
+|       u_mul                   |     0.427  |
+|     g_row[6].g_col[6].pe_inst |     2.848  |
+|       g_h.u_in                |     0.715  |
+|       g_h.u_p                 |     1.041  |
+|       g_h.u_w                 |     0.662  |
+|       u_mul                   |     0.429  |
+|     g_row[6].g_col[7].pe_inst |     2.536  |
+|       g_h.u_in                |     0.696  |
+|       g_h.u_p                 |     0.695  |
+|       g_h.u_w                 |     0.705  |
+|       u_mul                   |     0.440  |
+|     g_row[7].g_col[0].pe_inst |     2.350  |
+|       g_h.u_in                |     0.693  |
+|       g_h.u_p                 |     1.014  |
+|       g_h.u_w                 |     0.190  |
+|       u_mul                   |     0.453  |
+|     g_row[7].g_col[1].pe_inst |     2.388  |
+|       g_h.u_in                |     0.727  |
+|       g_h.u_p                 |     1.028  |
+|       g_h.u_w                 |     0.190  |
+|       u_mul                   |     0.444  |
+|     g_row[7].g_col[2].pe_inst |     2.311  |
+|       g_h.u_in                |     0.717  |
+|       g_h.u_p                 |     0.998  |
+|       g_h.u_w                 |     0.190  |
+|       u_mul                   |     0.406  |
+|     g_row[7].g_col[3].pe_inst |     2.333  |
+|       g_h.u_in                |     0.690  |
+|       g_h.u_p                 |     1.027  |
+|       g_h.u_w                 |     0.190  |
+|       u_mul                   |     0.425  |
+|     g_row[7].g_col[4].pe_inst |     2.391  |
+|       g_h.u_in                |     0.704  |
+|       g_h.u_p                 |     1.087  |
+|       g_h.u_w                 |     0.190  |
+|       u_mul                   |     0.410  |
+|     g_row[7].g_col[5].pe_inst |     3.278  |
+|       g_h.u_in                |     0.717  |
+|       g_h.u_p                 |     1.923  |
+|       g_h.u_w                 |     0.190  |
+|       u_mul                   |     0.448  |
+|     g_row[7].g_col[6].pe_inst |     2.294  |
+|       g_h.u_in                |     0.703  |
+|       g_h.u_p                 |     0.981  |
+|       g_h.u_w                 |     0.190  |
+|       u_mul                   |     0.420  |
+|     g_row[7].g_col[7].pe_inst |     2.011  |
+|       g_h.u_in                |     0.726  |
+|       g_h.u_p                 |     0.682  |
+|       g_h.u_w                 |     0.190  |
+|       u_mul                   |     0.413  |
++-------------------------------+------------+
+
+

@@ -1,0 +1,142 @@
+{
+ "alexnet_L0_th1_bs32_1566088": {
+  "file": "/speed-scratch/n_trinh2/timing_frame_2026-11-06/results/enfor_ours/alexnet/alexnet_L0_th1_bs32_1566088/trace/alexnet_L0_th1_bs32_1566088-s0-OSDIM8.csv",
+  "fault_inputs": 320000,
+  "faults": 500,
+  "inputs": 608,
+  "p_sdc1": 0.026053125,
+  "gemm_masked_share": 0.04210625,
+  "two_way_se": 0.0027380261740080065,
+  "rel_se_two_way": 0.1050939637378628,
+  "rel_se_iid": 0.010808432967909011,
+  "design_effect": 94.54315206077881,
+  "faults_with_any_failure": 274,
+  "target_counts": {
+   "0": 110080,
+   "1": 99840,
+   "4": 110080
+  },
+  "cpu_s": 173.676687531,
+  "cpu_ms_per_fault_input": 0.5427396485343751
+ },
+ "alexnet_L1_th1_bs32_1566088": {
+  "file": "/speed-scratch/n_trinh2/timing_frame_2026-11-06/results/enfor_ours/alexnet/alexnet_L1_th1_bs32_1566088/trace/alexnet_L1_th1_bs32_1566088-s0-OSDIM8.csv",
+  "fault_inputs": 320000,
+  "faults": 500,
+  "inputs": 608,
+  "p_sdc1": 0.035040625,
+  "gemm_masked_share": 0.150590625,
+  "two_way_se": 0.004154276243005284,
+  "rel_se_two_way": 0.11855599730328108,
+  "rel_se_iid": 0.00927670195883392,
+  "design_effect": 163.32770089943125,
+  "faults_with_any_failure": 222,
+  "target_counts": {
+   "0": 106240,
+   "1": 110720,
+   "4": 103040
+  },
+  "cpu_s": 177.86230021,
+  "cpu_ms_per_fault_input": 0.5558196881562499
+ },
+ "alexnet_L2_th1_bs32_1566088": {
+  "file": "/speed-scratch/n_trinh2/timing_frame_2026-11-06/results/enfor_ours/alexnet/alexnet_L2_th1_bs32_1566088/trace/alexnet_L2_th1_bs32_1566088-s0-OSDIM8.csv",
+  "fault_inputs": 320000,
+  "faults": 500,
+  "inputs": 608,
+  "p_sdc1": 0.0116,
+  "gemm_masked_share": 0.343865625,
+  "two_way_se": 0.0018458509236871765,
+  "rel_se_two_way": 0.15912507962820488,
+  "rel_se_iid": 0.016317829258946728,
+  "design_effect": 95.09386490117929,
+  "faults_with_any_failure": 111,
+  "target_counts": {
+   "0": 109440,
+   "1": 101760,
+   "4": 108800
+  },
+  "cpu_s": 186.501762608,
+  "cpu_ms_per_fault_input": 0.5828180081500001
+ },
+ "alexnet_L3_th1_bs32_1566088": {
+  "file": "/speed-scratch/n_trinh2/timing_frame_2026-11-06/results/enfor_ours/alexnet/alexnet_L3_th1_bs32_1566088/trace/alexnet_L3_th1_bs32_1566088-s0-OSDIM8.csv",
+  "fault_inputs": 320000,
+  "faults": 500,
+  "inputs": 608,
+  "p_sdc1": 0.0127875,
+  "gemm_masked_share": 0.350284375,
+  "two_way_se": 0.0018682315610766705,
+  "rel_se_two_way": 0.14609826479582955,
+  "rel_se_iid": 0.01553236223622605,
+  "design_effect": 88.47388437568787,
+  "faults_with_any_failure": 114,
+  "target_counts": {
+   "0": 117760,
+   "1": 99840,
+   "4": 102400
+  },
+  "cpu_s": 191.90280495000002,
+  "cpu_ms_per_fault_input": 0.5996962654687501
+ },
+ "alexnet_L4_th1_bs32_1566088": {
+  "file": "/speed-scratch/n_trinh2/timing_frame_2026-11-06/results/enfor_ours/alexnet/alexnet_L4_th1_bs32_1566088/trace/alexnet_L4_th1_bs32_1566088-s0-OSDIM8.csv",
+  "fault_inputs": 320000,
+  "faults": 500,
+  "inputs": 608,
+  "p_sdc1": 0.007759375,
+  "gemm_masked_share": 0.303734375,
+  "two_way_se": 0.0012824774458022746,
+  "rel_se_two_way": 0.16528102402606842,
+  "rel_se_iid": 0.019990338232103794,
+  "design_effect": 68.36057470476148,
+  "faults_with_any_failure": 109,
+  "target_counts": {
+   "0": 112000,
+   "1": 106240,
+   "4": 101760
+  },
+  "cpu_s": 142.75309738,
+  "cpu_ms_per_fault_input": 0.4461034293125001
+ },
+ "lenet5_L0_th1_bs32_1566088": {
+  "file": "/speed-scratch/n_trinh2/timing_frame_2026-11-06/results/enfor_ours/lenet5/lenet5_L0_th1_bs32_1566088/trace/lenet5_L0_th1_bs32_1566088-s0-OSDIM8.csv",
+  "fault_inputs": 320000,
+  "faults": 500,
+  "inputs": 613,
+  "p_sdc1": 0.004196875,
+  "gemm_masked_share": 0.220025,
+  "two_way_se": 0.0010959932253239702,
+  "rel_se_two_way": 0.2611450723035521,
+  "rel_se_iid": 0.02723006863971525,
+  "design_effect": 91.97423800297679,
+  "faults_with_any_failure": 109,
+  "target_counts": {
+   "0": 115840,
+   "1": 111360,
+   "4": 92800
+  },
+  "cpu_s": 122.90156025499999,
+  "cpu_ms_per_fault_input": 0.38406737579687494
+ },
+ "lenet5_L1_th1_bs32_1566088": {
+  "file": "/speed-scratch/n_trinh2/timing_frame_2026-11-06/results/enfor_ours/lenet5/lenet5_L1_th1_bs32_1566088/trace/lenet5_L1_th1_bs32_1566088-s0-OSDIM8.csv",
+  "fault_inputs": 320000,
+  "faults": 500,
+  "inputs": 613,
+  "p_sdc1": 0.016059375,
+  "gemm_masked_share": 0.036509375,
+  "two_way_se": 0.002029552099700071,
+  "rel_se_two_way": 0.1263780252780741,
+  "rel_se_iid": 0.013837101836543322,
+  "design_effect": 83.4166713046333,
+  "faults_with_any_failure": 257,
+  "target_counts": {
+   "0": 112000,
+   "1": 107520,
+   "4": 100480
+  },
+  "cpu_s": 158.482465766,
+  "cpu_ms_per_fault_input": 0.4952577055187499
+ }
+}

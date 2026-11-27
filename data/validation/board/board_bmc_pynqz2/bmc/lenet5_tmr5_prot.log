@@ -1,0 +1,41 @@
+{
+ "mode": "tmr",
+ "df": "WS",
+ "pe": 8,
+ "pkg": "pkg/board_lenet5.npz",
+ "bit": "fv_ws_acc19_tmr_lenet5.bit",
+ "acc_bits": 19,
+ "schedule": "",
+ "hset": "3,0;7,5;2,5;1,0;1,1",
+ "seed": 113,
+ "n_target": 2000,
+ "passes": 741,
+ "image_pool": 9901,
+ "space_bitcycles": 8671950,
+ "full_space_bitcycles": 37000320,
+ "rows_from": "",
+ "samples": 2000,
+ "failures": 0,
+ "changed": 0,
+ "F": 0.0,
+ "F_cp95": [
+  0.0,
+  15980.147351426613
+ ],
+ "per_register": {
+  "input": {
+   "samples": 464,
+   "failures": 0
+  },
+  "weight": {
+   "samples": 468,
+   "failures": 0
+  },
+  "partial_sum": {
+   "samples": 1068,
+   "failures": 0
+  }
+ },
+ "board_passes": 2000,
+ "seconds": 79.04692578315735
+}

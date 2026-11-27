@@ -1,0 +1,26 @@
+run_date=2026-11-03 job=1559297_3 node=speed-15 net=cifar_colt df=IS hset=0,1;0,2;0,0;0,4;0,7 hset_hex=64'h0000000000000097
+pe=8 depth=512 len=64 acc_bits=19 period_ns=10.0 fclk_mhz=100 part=xc7z020clg400-1
+vivado=/CMC/tools/xilinx/Vitis_2025.1 phase1_commit=60321e0982fb578c0ef5c77e1860ff8f251b1b08 fv_dir=/speed-scratch/n_trinh2/mc_campaign/code_v4
+e461b31ed189261e79f5ccaa089090b3  /speed-scratch/n_trinh2/Framework_thesis/phase1_fault_library/rtl/pe/pe_mul_exact.v
+0488f345d7da2b47bc808051c082f54e  /speed-scratch/n_trinh2/Framework_thesis/phase1_fault_library/rtl/pe/pe_ws_mfault.v
+396b087308e935ce3eab17025093a107  /speed-scratch/n_trinh2/Framework_thesis/phase1_fault_library/rtl/pe/pe_is_mfault.v
+73080908ba049dc2ce24ab576b7627f4  /speed-scratch/n_trinh2/Framework_thesis/phase1_fault_library/rtl/pe/pe_os_mfault.v
+a705ce0db6249706e46edc3bc59f6dff  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/mc/rtl/pe_ws_mfault_tmr.v
+6d4cbd721390efaf373d5f08bd9bc623  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/mc/rtl/pe_is_mfault_tmr.v
+fa3e6825b4c5cf4a9cf94d8e83be1d69  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/mc/rtl/pe_os_mfault_tmr.v
+509a7e1776da55a863728078d1d8b35f  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/rtl/fv_array.v
+1d746c06d52b7d1f6e03737957f082b6  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/mc/rtl/fv_array_tmr.v
+b3874168b7c2f84fe3cb1e282d1b07e2  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/mc/rtl/fv_core_tmr.v
+77b72e57369bfd7728fe758c9c7041ed  /disk/nobackup/fvt_1559297_3/src/fv_top_tmr.v
+63c67ce5d869937131d4391e20d2a689  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/tb/tb_fv.v
+de36ab50f6c636feff72e1196b21b2a0  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/board_chain.py
+bede95f1971d09249de0450caf26cb76  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_bmc.py
+836152a7b0b247e4cf0f9f0b6eed38fa  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_gemm.py
+08599447480db8371bd8c3ed5d02056e  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_pack.py
+24ebcd076d473835b35aaa27fe7a1ffd  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_replay.py
+449fbf09cb0ef9727adebd1463d0c231  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_sfi.py
+55959fbb8f0f4ed0dd033584c7544a49  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_tb.py
+70a2633d42cbfa6ad3b1ec19e97e6f52  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/make_check_program.py
+b8a039f7da23ad60f8550f96044dff58  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/make_replay_set.py
+e89cbb23b88f9c9aa92b5bd5590d8602  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/tcl/build_pynq.tcl
+8fd3417877bc9c0d1c012ba691d8aae4  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/tcl/impl_ooc.tcl

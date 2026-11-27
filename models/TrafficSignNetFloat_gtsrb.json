@@ -1,0 +1,62 @@
+{
+  "ckpt_path": "/speed-scratch/n_trinh2/Framework_thesis/ckpts/TrafficSignNetFloat_gtsrb.pt",
+  "sha256": "3d6a7aa47b188b79f450c073cb6f53eb9b403b374c1f19d9c445851e9e1c46b5",
+  "val_acc": 0.987987987987988,
+  "test_acc": 0.9021377672209027,
+  "epoch": 27,
+  "model_module": "phase2.models.traffic_sign_net_float:TrafficSignNetFloat",
+  "arch_signature": [
+    [
+      0,
+      "Conv2d",
+      [
+        16,
+        3,
+        3,
+        3
+      ]
+    ],
+    [
+      3,
+      "Conv2d",
+      [
+        32,
+        16,
+        3,
+        3
+      ]
+    ],
+    [
+      6,
+      "Conv2d",
+      [
+        64,
+        32,
+        3,
+        3
+      ]
+    ],
+    [
+      10,
+      "Linear",
+      [
+        128,
+        1024
+      ]
+    ],
+    [
+      12,
+      "Linear",
+      [
+        43,
+        128
+      ]
+    ]
+  ],
+  "seed": 0,
+  "normalize": true,
+  "L01_actmag_mean": 2.1427948474884033,
+  "L01_actmag_p99": 10.62451171875,
+  "L01_actmag_max": 28.573856353759766,
+  "created_at_utc": "2026-07-03T02:14:31.486891+00:00"
+}

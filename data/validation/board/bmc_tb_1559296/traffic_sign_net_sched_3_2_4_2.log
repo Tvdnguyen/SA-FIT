@@ -1,0 +1,40 @@
+{
+ "mode": "sched",
+ "df": "IS",
+ "pe": 8,
+ "pkg": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/board_1515306/traffic_sign_net/board_traffic_sign_net.npz",
+ "bit": "tb",
+ "acc_bits": 19,
+ "schedule": "3:2,4:2",
+ "hset": "",
+ "seed": 7,
+ "n_target": 8,
+ "passes": 1648,
+ "image_pool": 11394,
+ "space_bitcycles": 47380480,
+ "full_space_bitcycles": 194539520,
+ "samples": 8,
+ "failures": 0,
+ "changed": 0,
+ "F": 0.0,
+ "F_cp95": [
+  0.0,
+  17503138.081043404
+ ],
+ "per_register": {
+  "input": {
+   "samples": 3,
+   "failures": 0
+  },
+  "weight": {
+   "samples": 1,
+   "failures": 0
+  },
+  "partial_sum": {
+   "samples": 4,
+   "failures": 0
+  }
+ },
+ "board_passes": 11,
+ "seconds": 0.63149094581604
+}

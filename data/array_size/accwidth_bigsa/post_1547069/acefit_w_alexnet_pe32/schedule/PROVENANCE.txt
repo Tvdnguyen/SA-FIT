@@ -1,0 +1,3 @@
+alexnet_IS PE32: acefit=/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_alexnet_pe32/acefit_alexnet_IS_PE32.json commit=b2f5dc8d28951125f0187f20fd92b6bacce42ac9
+alexnet_OS PE32: acefit=/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_alexnet_pe32/acefit_alexnet_OS_PE32.json commit=b2f5dc8d28951125f0187f20fd92b6bacce42ac9
+alexnet_WS PE32: acefit=/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_alexnet_pe32/acefit_alexnet_WS_PE32.json commit=b2f5dc8d28951125f0187f20fd92b6bacce42ac9

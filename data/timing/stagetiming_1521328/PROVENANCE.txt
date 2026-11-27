@@ -1,0 +1,21 @@
+date 2026-10-23T18:30:03 mode=stagetiming job=1521328 task=0 node=speed-20
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis stagetiming model=lenet5 gate8=1521275:/speed-scratch/n_trinh2/SEULine/scratch/tm_lenet5_g8.txt analytical=1521276:/speed-scratch/n_trinh2/SEULine/scratch/tm_lenet5_an.txt lib4=1521279:/speed-scratch/n_trinh2/SEULine/scratch/tm_lenet5_an.txt routing=1521280:/speed-scratch/n_trinh2/SEULine/scratch/tm_lenet5_r5.txt
+date 2026-10-23T18:30:03 mode=stagetiming job=1521328 task=1 node=speed-23
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis stagetiming model=cifar_colt gate8=1521282:/speed-scratch/n_trinh2/SEULine/scratch/tm_colt_g8.txt analytical=1521283:/speed-scratch/n_trinh2/SEULine/scratch/tm_colt_an.txt lib4=1521300:/speed-scratch/n_trinh2/SEULine/scratch/tm_colt_an.txt routing=1521301:/speed-scratch/n_trinh2/SEULine/scratch/tm_colt_r5.txt
+date 2026-10-23T18:30:03 mode=stagetiming job=1521328 task=4 node=speed-33
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis stagetiming model=resnet8 gate8=1521313:/speed-scratch/n_trinh2/SEULine/scratch/tm_resnet8_g8.txt analytical=1521314:/speed-scratch/n_trinh2/SEULine/scratch/tm_resnet8_an.txt lib4=1521315:/speed-scratch/n_trinh2/SEULine/scratch/tm_resnet8_an.txt routing=1521316:/speed-scratch/n_trinh2/SEULine/scratch/tm_resnet8_r5.txt
+date 2026-10-23T18:30:04 mode=stagetiming job=1521328 task=2 node=speed-29
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis stagetiming model=traffic_sign_net gate8=1521303:/speed-scratch/n_trinh2/SEULine/scratch/tm_tsn_g8.txt analytical=1521304:/speed-scratch/n_trinh2/SEULine/scratch/tm_tsn_an.txt lib4=1521305:/speed-scratch/n_trinh2/SEULine/scratch/tm_tsn_an.txt routing=1521306:/speed-scratch/n_trinh2/SEULine/scratch/tm_tsn_r5.txt
+date 2026-10-23T18:30:04 mode=stagetiming job=1521328 task=3 node=speed-32
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis stagetiming model=kws_cnn gate8=1521308:/speed-scratch/n_trinh2/SEULine/scratch/tm_kws_g8.txt analytical=1521309:/speed-scratch/n_trinh2/SEULine/scratch/tm_kws_an.txt lib4=1521310:/speed-scratch/n_trinh2/SEULine/scratch/tm_kws_an.txt routing=1521311:/speed-scratch/n_trinh2/SEULine/scratch/tm_kws_r5.txt
+date 2026-10-23T18:30:04 mode=stagetiming job=1521328 task=6 node=speed-35
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis stagetiming model=vgg16 gate8=1521323:/speed-scratch/n_trinh2/SEULine/scratch/tm_vgg16_g8.txt analytical=1521324:/speed-scratch/n_trinh2/SEULine/scratch/tm_vgg16_an.txt lib4=1521325:/speed-scratch/n_trinh2/SEULine/scratch/tm_vgg16_an.txt routing=1521326:/speed-scratch/n_trinh2/SEULine/scratch/tm_vgg16_r5.txt
+date 2026-10-23T18:30:05 mode=stagetiming job=1521328 task=5 node=speed-34
+commit 7bf23e846dbfd88a38bb08b79c3acc3800af1c1d branch seuline
+inputs main=/speed-scratch/n_trinh2/Framework_thesis stagetiming model=alexnet gate8=1521318:/speed-scratch/n_trinh2/SEULine/scratch/tm_alexnet_g8.txt analytical=1521319:/speed-scratch/n_trinh2/SEULine/scratch/tm_alexnet_an.txt lib4=1521320:/speed-scratch/n_trinh2/SEULine/scratch/tm_alexnet_an.txt routing=1521321:/speed-scratch/n_trinh2/SEULine/scratch/tm_alexnet_r5.txt

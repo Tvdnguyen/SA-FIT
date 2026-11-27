@@ -1,0 +1,41 @@
+{
+ "mode": "pair",
+ "df": "WS",
+ "pe": 8,
+ "pkg": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/board_1515306/lenet5/board_lenet5.npz",
+ "bit": "tb",
+ "acc_bits": 19,
+ "schedule": "1:1,4:1",
+ "hset": "",
+ "seed": 0,
+ "n_target": 3,
+ "passes": 741,
+ "image_pool": 9901,
+ "space_bitcycles": 0,
+ "full_space_bitcycles": 37000320,
+ "rows_from": "/speed-scratch/n_trinh2/mc_campaign/xfer/pair_in/runs/2026-10-28/board_sfi_pynqz2/sfi_lenet5_WS_acc19_all.json",
+ "samples": 3,
+ "failures": 0,
+ "changed": 0,
+ "F": 0.0,
+ "F_cp95": [
+  0.0,
+  0.0
+ ],
+ "per_register": {
+  "input": {
+   "samples": 0,
+   "failures": 0
+  },
+  "weight": {
+   "samples": 0,
+   "failures": 0
+  },
+  "partial_sum": {
+   "samples": 3,
+   "failures": 0
+  }
+ },
+ "board_passes": 9,
+ "seconds": 0.531935453414917
+}

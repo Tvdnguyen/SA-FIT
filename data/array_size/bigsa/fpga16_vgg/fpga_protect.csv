@@ -1,0 +1,3 @@
+dataflow,ffs,ffs_added_pct,fmax_change_pct,fmax_mhz,hw,kind,luts,luts_added_pct,nets_matched,p_dynamic_mw,p_dynamic_mw_added_pct,p_total_mw,p_total_mw_added_pct,pes,rows,slices,slices_added_pct,wns_ns
+IS,12288.0,0.0,0.0,107.26161106939826,IS16_base,0,22848.0,0.0,81%   (54120/67096),437.824,0.0,561.924,0.0,0,16,6628.0,0.0,0.677
+IS,12768.0,3.90625,-3.8865979381443205,103.09278350515464,vgg16_IS_tmr_top5,1,23186.0,1.4793417366946837,80%   (54113/67776),460.021,5.069845417336638,584.235,3.9704657569351154,5,16,6830.0,3.047676523838261,0.3

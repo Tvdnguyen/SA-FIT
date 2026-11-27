@@ -1,0 +1,4 @@
+network,cycles_k_IS,cycles_k_OS,cycles_k_WS,fit10_e-6_IS,fit10_e-6_OS,fit10_e-6_WS,selected,fit_sa_e-4,critical_layer
+LeNet-5,5.4,5.4,4.8,0.195*,0.73,0.346,IS,3.65,2 (fc)
+COLT,155.2,150.9,152.1,115+,210,115*,WS,75.37,3 (fc)
+Keyword-spotting CNN,13.6,10.0,10.2,20.7*,45.5,22.4+,WS,220.44,1 (conv)

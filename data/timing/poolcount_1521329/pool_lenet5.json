@@ -1,0 +1,6 @@
+{
+ "model": "lenet5",
+ "test_images": 10000,
+ "pool_float_twin_correct": 9901,
+ "pool_int8_chain_correct": 9899
+}

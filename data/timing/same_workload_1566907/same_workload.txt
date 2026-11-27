@@ -1,0 +1,59 @@
+missing []
+config                    Mbits   chg       S1        S2     S2old       RTL     pass    resume    fwd S2/RTL (S1+S2)/RTL     mismatch  failrtl/s2
+lenet5_WS                  1.13  0.79      240      1383      1241       977      579       385     13   1.42        1.66     0/41432     371/371  
+lenet5_IS                  1.51  0.97      208      1445      1279      1169      767       390     12   1.24        1.41     0/50672    1662/1662 
+lenet5_OS                  2.03  0.97      193      1835      1695      1798     1183       602     13   1.02        1.13     0/105512   7538/7538 
+cifar_colt_WS              1.23  0.78     3438      3257      3159      4062      782      3227     53   0.80        1.65     0/43880     831/831  
+cifar_colt_IS              1.50  0.94     2210      3268      3311      4257      890      3314     53   0.77        1.29     0/50456    3474/3474 
+cifar_colt_OS              1.97  0.96     2206      4273      3792      7208     1200      5943     65   0.59        0.90   225/103976  12278/12503
+traffic_sign_net_WS        1.22  0.85      839      2860      2644      2034      789      1209     36   1.41        1.82     0/43736     521/521  
+traffic_sign_net_IS        1.53  0.96      719      2842      2881      2304     1003      1265     36   1.23        1.55     0/51176    2803/2803 
+traffic_sign_net_OS        1.96  0.97      589      3167      2916      2914     1170      1708     36   1.09        1.29   207/103664  10332/10539
+kws_cnn_WS                 1.13  0.83      612      1598      1494      1111      577       524     10   1.44        1.99     0/41384    1040/1040 
+kws_cnn_IS                 1.55  0.99      496      1685      1636      1379      774       595      9   1.22        1.58     0/51680    4184/4184 
+kws_cnn_OS                 2.05  0.99      467      1907      1738      1928     1085       834      9   0.99        1.23   262/105824  16501/16757
+resnet8_WS                 2.74  0.98     1422      9874     10026     10665     2190      8394     81   0.93        1.06     0/94600     834/834  
+resnet8_IS                 2.85  0.97     1402      9182      8339     11270     1600      9583     86   0.81        0.94     0/97264    2060/2060 
+resnet8_OS                 3.71  0.96     1182     11013      9900     14183     2175     11924     84   0.78        0.86  1385/202432   8053/9136 
+alexnet_WS                 1.43  0.83     2697      3094      2886      4375      504      3812     59   0.71        1.32     0/51600    1150/1150 
+alexnet_IS                 1.73  0.92     2266      4636      4212      6247     1301      4886     60   0.74        1.10     0/58872    2519/2519 
+alexnet_OS                 2.24  0.94     1501      4911      4490      7583     1501      6024     59   0.65        0.85   159/121752  11284/11413
+vgg16_WS                   4.08  0.90    62397     85813     75956    108708     2299    105792    617   0.79        1.36     0/143992    361/361  
+vgg16_IS                   4.70  0.94    64486     77906     75806    101148     3909     96634    605   0.77        1.41     0/158848   1148/1148 
+vgg16_OS                   5.97  0.95    43038     85485     87930    127939     3969    123371    599   0.67        1.00   253/324736   5709/5940 
+== per dataflow, seven networks
+WS               bits   12.97 M | min on 32 cores: S1    37.3 S2    56.2 S1+S2    93.5 RTL    68.7 RTL no text i/o    66.0 | ms/bit S2   8.32 RTL  10.17 | S2/RTL 0.82 (S1+S2)/RTL 1.36
+IS               bits   15.38 M | min on 32 cores: S1    37.4 S2    52.6 S1+S2    90.0 RTL    66.5 RTL no text i/o    62.9 | ms/bit S2   6.57 RTL   8.31 | S2/RTL 0.79 (S1+S2)/RTL 1.35
+OS               bits   19.92 M | min on 32 cores: S1    25.6 S2    58.6 S1+S2    84.3 RTL    85.2 RTL no text i/o    80.5 | ms/bit S2   5.65 RTL   8.21 | S2/RTL 0.69 (S1+S2)/RTL 0.99
+== per network, three dataflows
+lenet5           bits    4.67 M | min on 32 cores: S1     0.3 S2     2.4 S1+S2     2.8 RTL     2.1 RTL no text i/o     1.1 | ms/bit S2   1.00 RTL   0.84 | S2/RTL 1.18 (S1+S2)/RTL 1.35
+cifar_colt       bits    4.70 M | min on 32 cores: S1     4.1 S2     5.6 S1+S2     9.7 RTL     8.1 RTL no text i/o     7.0 | ms/bit S2   2.30 RTL   3.30 | S2/RTL 0.70 (S1+S2)/RTL 1.20
+traffic_sign_net bits    4.71 M | min on 32 cores: S1     1.1 S2     4.6 S1+S2     5.7 RTL     3.8 RTL no text i/o     2.7 | ms/bit S2   1.88 RTL   1.54 | S2/RTL 1.22 (S1+S2)/RTL 1.52
+kws_cnn          bits    4.72 M | min on 32 cores: S1     0.8 S2     2.7 S1+S2     3.5 RTL     2.3 RTL no text i/o     1.4 | ms/bit S2   1.10 RTL   0.94 | S2/RTL 1.17 (S1+S2)/RTL 1.53
+resnet8          bits    9.30 M | min on 32 cores: S1     2.1 S2    15.7 S1+S2    17.7 RTL    18.8 RTL no text i/o    16.7 | ms/bit S2   3.23 RTL   3.88 | S2/RTL 0.83 (S1+S2)/RTL 0.94
+alexnet          bits    5.40 M | min on 32 cores: S1     3.4 S2     6.6 S1+S2    10.0 RTL     9.5 RTL no text i/o     8.3 | ms/bit S2   2.34 RTL   3.37 | S2/RTL 0.69 (S1+S2)/RTL 1.05
+vgg16            bits   14.75 M | min on 32 cores: S1    88.5 S2   129.8 S1+S2   218.3 RTL   175.9 RTL no text i/o   172.2 | ms/bit S2  16.89 RTL  22.90 | S2/RTL 0.74 (S1+S2)/RTL 1.24
+== per network and dataflow without VGG-16
+WS no VGG        bits    8.89 M | min on 32 cores: S1     4.8 S2    11.5 S1+S2    16.3 RTL    12.1 RTL no text i/o    10.2 | ms/bit S2   2.48 RTL   2.61 | S2/RTL 0.95 (S1+S2)/RTL 1.35
+IS no VGG        bits   10.68 M | min on 32 cores: S1     3.8 S2    12.0 S1+S2    15.8 RTL    13.9 RTL no text i/o    11.7 | ms/bit S2   2.16 RTL   2.49 | S2/RTL 0.87 (S1+S2)/RTL 1.14
+OS no VGG        bits   13.95 M | min on 32 cores: S1     3.2 S2    14.1 S1+S2    17.3 RTL    18.5 RTL no text i/o    15.4 | ms/bit S2   1.94 RTL   2.55 | S2/RTL 0.76 (S1+S2)/RTL 0.93
+ALL              bits   48.27 M | min on 32 cores: S1   100.3 S2   167.4 S1+S2   267.7 RTL   220.4 RTL no text i/o   209.4 | ms/bit S2   6.66 RTL   8.77 | S2/RTL 0.76 (S1+S2)/RTL 1.21
+ALL no VGG       bits   33.52 M | min on 32 cores: S1    11.8 S2    37.6 S1+S2    49.4 RTL    44.5 RTL no text i/o    37.2 | ms/bit S2   2.16 RTL   2.55 | S2/RTL 0.85 (S1+S2)/RTL 1.11
+total mismatch 2491 of 2047488
+== VGG-16 by layer (min on 32 cores, three dataflows)
+L00 S2   18.67 RTL   25.16
+L01 S2   14.29 RTL   24.25
+L02 S2   14.91 RTL   23.78
+L03 S2   11.91 RTL   19.49
+L04 S2   10.67 RTL   16.79
+L05 S2    9.06 RTL   15.28
+L06 S2    8.62 RTL   13.10
+L07 S2    8.39 RTL   12.54
+L08 S2    8.29 RTL   10.03
+L09 S2    5.51 RTL    6.15
+L10 S2    4.93 RTL    4.31
+L11 S2    3.68 RTL    2.50
+L12 S2    2.58 RTL    0.57
+L13 S2    2.83 RTL    0.46
+L14 S2    2.74 RTL    0.35
+L15 S2    2.70 RTL    0.22

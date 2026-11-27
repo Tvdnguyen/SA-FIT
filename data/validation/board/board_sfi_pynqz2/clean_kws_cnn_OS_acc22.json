@@ -1,0 +1,16 @@
+{
+ "df": "OS",
+ "pe": 8,
+ "pkg": "pkg/board_kws_cnn.npz",
+ "bit": "fv_os_acc22.bit",
+ "mode": "clean",
+ "backend": "board",
+ "pl_layers": "all",
+ "images": 10,
+ "activation_mismatches": 0,
+ "sum_mismatches": 0,
+ "sums_checked": 10,
+ "class_mismatches": 0,
+ "passes": 7960,
+ "seconds": 150.30957055091858
+}

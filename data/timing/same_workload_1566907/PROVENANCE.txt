@@ -1,0 +1,5 @@
+Same-workload timing, run date 2026-11-06, array job 1566907, aggregation job 1566908, node antenna3
+CPU: Intel Xeon Gold 6130 @ 2.10GHz (--constraint=speed1), one Slurm CPU, one thread; RTL replay then Stage 2 on the same core in each task
+SEULine repo_dev30 bc501609ad6dcc970410c50324cf8cf02fea8f9a; fv_mc.py md5 8fa18e49018c4dfc49f510718c3caca5
+Inputs: Stage 2 samples n=400 per layer of jobs 1565715 and 1566138; Verilator binaries results/vlt_build/df{0,1,2}, 8x8, 32-bit accumulator; packages of stage2_args.sh
+Stage 1 seconds: papertiming_1521331 (not re-measured). Projection: 16,500 run and 2,000 gate samples per layer, as the Stage 2 timing.

@@ -1,0 +1,41 @@
+{
+ "mode": "pair",
+ "df": "WS",
+ "pe": 8,
+ "pkg": "pkg/board_kws_cnn.npz",
+ "bit": "fv_ws_acc19_tmr_kws_cnn.bit",
+ "acc_bits": 19,
+ "schedule": "",
+ "hset": "4,1;3,2;4,4;2,2;1,4",
+ "seed": 0,
+ "n_target": 108,
+ "passes": 1204,
+ "image_pool": 4365,
+ "space_bitcycles": 0,
+ "full_space_bitcycles": 136290560,
+ "rows_from": "out/sfi_kws_cnn_WS_acc19_all.json,out/bmc/kws_cnn_tmr5_group.json",
+ "samples": 108,
+ "failures": 0,
+ "changed": 0,
+ "F": 0.0,
+ "F_cp95": [
+  0.0,
+  0.0
+ ],
+ "per_register": {
+  "input": {
+   "samples": 6,
+   "failures": 0
+  },
+  "weight": {
+   "samples": 0,
+   "failures": 0
+  },
+  "partial_sum": {
+   "samples": 102,
+   "failures": 0
+  }
+ },
+ "board_passes": 108,
+ "seconds": 5.949730634689331
+}

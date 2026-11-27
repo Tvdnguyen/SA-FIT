@@ -1,0 +1,221 @@
+inputs /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth, numpy 1.26.4, configurations lenet5:WS,cifar_colt:IS,resnet8:IS,alexnet:WS,vgg16:IS,traffic_sign_net:IS,kws_cnn:WS, bootstrap 1000 replicates seed 20261030
+== lenet5_WS: W = 19, N_run = 17259, 5 layers, roots /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1514997, /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515058
+  ok    F with the load stratum = acefit fail_bitcycles_per_inference: 6793.9291 vs 6793.9291
+  ok    layer F with the load stratum = acefit: max |difference| 4.55e-13 vs 5 values
+  ok    layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run: max |difference| 2.27e-13 vs 5 values
+  ok    PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit: max |difference| 5.68e-14 vs 64 values
+  ok    PE F without the load stratum sums to F: 6788.8731 vs 6788.8731
+  ok    schedule 10 %: level-2 layers of the CSV = layers with enough idle rows: [] vs []
+  ok    schedule 10 %: level-1 layers reselected with the load stratum = CSV: [4] vs [4]
+  ok    schedule 10 %: added cycles (%) = CSV: 2.16698534 vs 2.167
+  ok    schedule 10 %: removed fraction with the load stratum = CSV: 0.252607725 vs 0.252608
+  ok    schedule 25 %: level-2 layers of the CSV = layers with enough idle rows: [] vs []
+  ok    schedule 25 %: level-1 layers reselected with the load stratum = CSV: [1, 4] vs [1, 4]
+  ok    schedule 25 %: added cycles (%) = CSV: 19.7809838 vs 19.781
+  ok    schedule 25 %: removed fraction with the load stratum = CSV: 0.672276456 vs 0.672276
+  ok    critical set with the load stratum (top K of the PE F) = pe_fit: [8, 9, 21, 24, 61] vs [8, 9, 21, 24, 61]
+  ok    TMR removed fraction with the load stratum = pe_fit critical_share: 0.194672089 vs 0.194672089
+  ok    tab_tradeoff: FIT without protection (1e-6): 0.0617568156 vs 0.0618
+  ok    tab_tradeoff: schedule 10 %, cycles (%): 2.16698534 vs 2.2
+  ok    tab_tradeoff: schedule 10 %, removed fraction: 0.252607725 vs 0.252608
+  ok    tab_tradeoff: schedule 10 %, FIT (1e-6): 0.0461565669 vs 0.0462
+  ok    tab_tradeoff: schedule 25 %, cycles (%): 19.7809838 vs 19.8
+  ok    tab_tradeoff: schedule 25 %, removed fraction: 0.672276456 vs 0.672276
+  ok    tab_tradeoff: schedule 25 %, FIT (1e-6): 0.0202391625 vs 0.0202
+  ok    tab_tradeoff: critical set: [(3, 0), (7, 5), (2, 5), (1, 0), (1, 1)] vs [(3, 0), (7, 5), (2, 5), (1, 0), (1, 1)]
+  ok    tab_tradeoff: TMR of the critical set, removed fraction (top-5 share): 0.194672089 vs 0.1947
+  ok    tab_tradeoff: TMR of the critical set, FIT (1e-6): 0.0497344873 vs 0.0497
+  ok    tab_board: framework FIT without the load stratum (1e-4, full utilization): 0.357557544 vs 0.36
+  with the load stratum, bootstrap 95 % interval of F [5879.34, 7789.95], acefit's [5895.95, 7788.62] (other random draws)
+  without the load stratum: F = 6788.87 [5930.87, 7733.99] (bootstrap se 463), FIT10 = 0.06171e-6 [0.05391, 0.0703]; the load stratum is 0.074 % of F = 6793.93 with it
+  schedule 10 % [4^1], +2.17 % cycles: removes 1714.44 [1667.29, 1764.23] (25.25 %), residual FIT10 0.04613e-6 [0.03812, 0.05476]; level 1 reselected without the load stratum: [4]
+  schedule 25 % [1^1 4^1], +19.78 % cycles: removes 4563.21 [3852.15, 5235.53] (67.22 %), residual FIT10 0.02023e-6 [0.01477, 0.02543]; level 1 reselected without the load stratum: [1, 4]
+  TMR (3;0) (7;5) (2;5) (1;0) (1;1): removes 1322.59 [868.956, 1795.54] (19.48 %), residual FIT10 0.04969e-6 [0.0424, 0.05733]; top 5 without the load stratum: (3;0) (7;5) (2;5) (1;0) (1;1)
+== cifar_colt_IS: W = 19, N_run = 533312, 5 layers, roots /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515063, /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515064
+  ok    F with the load stratum = acefit fail_bitcycles_per_inference: 3066877.18 vs 3066877.18
+  ok    layer F with the load stratum = acefit: max |difference| 5.82e-11 vs 5 values
+  ok    layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run: max |difference| 2.91e-11 vs 5 values
+  ok    PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit: max |difference| 1.16e-10 vs 64 values
+  ok    PE F without the load stratum sums to F: 3064676.61 vs 3064676.61
+  ok    schedule 10 %: level-2 layers of the CSV = layers with enough idle rows: [3, 4] vs [3, 4]
+  ok    schedule 10 %: level-1 layers reselected with the load stratum = CSV: [0] vs [0]
+  ok    schedule 10 %: added cycles (%) = CSV: 5.38221529 vs 5.3822
+  ok    schedule 10 %: removed fraction with the load stratum = CSV: 0.837529554 vs 0.83753
+  ok    schedule 25 %: level-2 layers of the CSV = layers with enough idle rows: [3, 4] vs [3, 4]
+  ok    schedule 25 %: level-1 layers reselected with the load stratum = CSV: [0, 2] vs [0, 2]
+  ok    schedule 25 %: added cycles (%) = CSV: 20.7428297 vs 20.7428
+  ok    schedule 25 %: removed fraction with the load stratum = CSV: 0.932603277 vs 0.932603
+  ok    critical set with the load stratum (top K of the PE F) = pe_fit: [0, 1, 2, 4, 7] vs [0, 1, 2, 4, 7]
+  ok    TMR removed fraction with the load stratum = pe_fit critical_share: 0.556781757 vs 0.556781757
+  ok    tab_tradeoff: FIT without protection (1e-6): 27.8779136 vs 27.9
+  ok    tab_tradeoff: schedule 10 %, cycles (%): 5.38221529 vs 5.4
+  ok    tab_tradeoff: schedule 10 %, removed fraction: 0.837529554 vs 0.837530
+  ok    tab_tradeoff: schedule 10 %, FIT (1e-6): 4.52933705 vs 4.53
+  ok    tab_tradeoff: schedule 25 %, cycles (%): 20.7428297 vs 20.7
+  ok    tab_tradeoff: schedule 25 %, removed fraction: 0.932603277 vs 0.932603
+  ok    tab_tradeoff: schedule 25 %, FIT (1e-6): 1.87888002 vs 1.88
+  ok    tab_tradeoff: critical set: [(0, 1), (0, 2), (0, 0), (0, 4), (0, 7)] vs [(0, 1), (0, 2), (0, 0), (0, 4), (0, 7)]
+  ok    tab_tradeoff: TMR of the critical set, removed fraction (top-5 share): 0.556781757 vs 0.5568
+  ok    tab_tradeoff: TMR of the critical set, FIT (1e-6): 12.3559999 vs 12.4
+  with the load stratum, bootstrap 95 % interval of F [2.95809e+06, 3.17783e+06], acefit's [2.95702e+06, 3.17871e+06] (other random draws)
+  without the load stratum: F = 3.06468e+06 [2.95365e+06, 3.1704e+06] (bootstrap se 5.43e+04), FIT10 = 27.86e-6 [26.85, 28.82]; the load stratum is 0.072 % of F = 3.06688e+06 with it
+  schedule 10 % [0^1 3^2 4^2], +5.38 % cycles: removes 2.56768e+06 [2.48428e+06, 2.64662e+06] (83.78 %), residual FIT10 4.518e-6 [3.869, 5.226]; level 1 reselected without the load stratum: [0]
+  schedule 25 % [0^1 2^1 3^2 4^2], +20.74 % cycles: removes 2.85883e+06 [2.76325e+06, 2.95593e+06] (93.28 %), residual FIT10 1.871e-6 [1.44, 2.367]; level 1 reselected without the load stratum: [0, 2]
+  TMR (0;1) (0;2) (0;0) (0;4) (0;7): removes 1.70688e+06 [1.6331e+06, 1.78263e+06] (55.70 %), residual FIT10 12.34e-6 [11.54, 13.14]; top 5 without the load stratum: (0;1) (0;2) (0;0) (0;4) (0;7)
+== resnet8_IS: W = 19, N_run = 321744, 10 layers, roots /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515174, /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515175
+  ok    F with the load stratum = acefit fail_bitcycles_per_inference: 934033.187 vs 934033.187
+  ok    layer F with the load stratum = acefit: max |difference| 2.91e-11 vs 10 values
+  ok    layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run: max |difference| 2.91e-11 vs 10 values
+  ok    PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit: max |difference| 1.46e-11 vs 64 values
+  ok    PE F without the load stratum sums to F: 920693.155 vs 920693.155
+  ok    schedule 10 %: level-2 layers of the CSV = layers with enough idle rows: [9] vs [9]
+  ok    schedule 10 %: level-1 layers reselected with the load stratum = CSV: [5, 6, 8] vs [5, 6, 8]
+  ok    schedule 10 %: added cycles (%) = CSV: 8.91391914 vs 8.9139
+  ok    schedule 10 %: removed fraction with the load stratum = CSV: 0.12223294 vs 0.122233
+  ok    schedule 25 %: level-2 layers of the CSV = layers with enough idle rows: [9] vs [9]
+  ok    schedule 25 %: level-1 layers reselected with the load stratum = CSV: [0, 3, 5, 6, 8] vs [0, 3, 5, 6, 8]
+  ok    schedule 25 %: added cycles (%) = CSV: 22.5993336 vs 22.5993
+  ok    schedule 25 %: removed fraction with the load stratum = CSV: 0.287804141 vs 0.287804
+  ok    critical set with the load stratum (top K of the PE F) = pe_fit: [7, 8, 21, 28, 49] vs [7, 8, 21, 28, 49]
+  ok    TMR removed fraction with the load stratum = pe_fit critical_share: 0.128640394 vs 0.128640394
+  ok    tab_tradeoff: FIT without protection (1e-6): 8.49036167 vs 8.49
+  ok    tab_tradeoff: schedule 10 %, cycles (%): 8.91391914 vs 8.9
+  ok    tab_tradeoff: schedule 10 %, removed fraction: 0.12223294 vs 0.122233
+  ok    tab_tradeoff: schedule 10 %, FIT (1e-6): 7.4525598 vs 7.45
+  ok    tab_tradeoff: schedule 25 %, cycles (%): 22.5993336 vs 22.6
+  ok    tab_tradeoff: schedule 25 %, removed fraction: 0.287804141 vs 0.287804
+  ok    tab_tradeoff: schedule 25 %, FIT (1e-6): 6.04680043 vs 6.05
+  ok    tab_tradeoff: critical set: [(0, 7), (1, 0), (2, 5), (3, 4), (6, 1)] vs [(0, 7), (1, 0), (2, 5), (3, 4), (6, 1)]
+  ok    tab_tradeoff: TMR of the critical set, removed fraction (top-5 share): 0.128640394 vs 0.1286
+  ok    tab_tradeoff: TMR of the critical set, FIT (1e-6): 7.3981582 vs 7.40
+  with the load stratum, bootstrap 95 % interval of F [861910, 1.01221e+06], acefit's [859400, 1.01263e+06] (other random draws)
+  without the load stratum: F = 920693 [847314, 1.00145e+06] (bootstrap se 4.07e+04), FIT10 = 8.369e-6 [7.702, 9.103]; the load stratum is 1.428 % of F = 934033 with it
+  schedule 10 % [5^1 6^1 8^1 9^2], +8.91 % cycles: removes 113507 [98038.8, 130753] (12.33 %), residual FIT10 7.337e-6 [6.678, 8.072]; level 1 reselected without the load stratum: [5, 6, 8]
+  schedule 25 % [0^1 3^1 5^1 6^1 8^1 9^2], +22.60 % cycles: removes 266224 [238910, 295782] (28.92 %), residual FIT10 5.949e-6 [5.296, 6.637]; level 1 reselected without the load stratum: [0, 3, 5, 6, 8]
+  TMR (0;7) (1;0) (2;5) (3;4) (6;1): removes 119511 [88644.6, 153130] (12.98 %), residual FIT10 7.283e-6 [6.627, 7.915]; top 5 without the load stratum: (0;7) (1;0) (2;5) (3;4) (6;1)
+== alexnet_WS: W = 19, N_run = 852288, 6 layers, roots /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515180, /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515181
+  ok    F with the load stratum = acefit fail_bitcycles_per_inference: 4913653.71 vs 4913653.71
+  ok    layer F with the load stratum = acefit: max |difference| 4.55e-13 vs 6 values
+  ok    layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run: max |difference| 4.55e-13 vs 6 values
+  ok    PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit: max |difference| 2.91e-11 vs 64 values
+  ok    PE F without the load stratum sums to F: 4911549.13 vs 4911549.13
+  ok    schedule 10 %: level-2 layers of the CSV = layers with enough idle rows: [] vs []
+  ok    schedule 10 %: level-1 layers reselected with the load stratum = CSV: [0, 5] vs [0, 5]
+  ok    schedule 10 %: added cycles (%) = CSV: 3.58188781 vs 3.5819
+  ok    schedule 10 %: removed fraction with the load stratum = CSV: 0.028930811 vs 0.028931
+  ok    schedule 25 %: level-2 layers of the CSV = layers with enough idle rows: [] vs []
+  ok    schedule 25 %: level-1 layers reselected with the load stratum = CSV: [0, 1, 5] vs [0, 1, 5]
+  ok    schedule 25 %: added cycles (%) = CSV: 21.6039649 vs 21.604
+  ok    schedule 25 %: removed fraction with the load stratum = CSV: 0.577224514 vs 0.577225
+  ok    critical set with the load stratum (top K of the PE F) = pe_fit: [2, 3, 7, 22, 26] vs [2, 3, 7, 22, 26]
+  ok    TMR removed fraction with the load stratum = pe_fit critical_share: 0.114087789 vs 0.114087789
+  ok    tab_tradeoff: FIT without protection (1e-6): 44.6651122 vs 44.7
+  ok    tab_tradeoff: schedule 10 %, cycles (%): 3.58188781 vs 3.6
+  ok    tab_tradeoff: schedule 10 %, removed fraction: 0.028930811 vs 0.028931
+  ok    tab_tradeoff: schedule 10 %, FIT (1e-6): 43.3729143 vs 43.4
+  ok    tab_tradeoff: schedule 25 %, cycles (%): 21.6039649 vs 21.6
+  ok    tab_tradeoff: schedule 25 %, removed fraction: 0.577224514 vs 0.577225
+  ok    tab_tradeoff: schedule 25 %, FIT (1e-6): 18.8833145 vs 18.9
+  ok    tab_tradeoff: critical set: [(2, 6), (0, 2), (3, 2), (0, 7), (0, 3)] vs [(2, 6), (0, 2), (3, 2), (0, 7), (0, 3)]
+  ok    tab_tradeoff: TMR of the critical set, removed fraction (top-5 share): 0.114087789 vs 0.1141
+  ok    tab_tradeoff: TMR of the critical set, FIT (1e-6): 39.5693683 vs 39.6
+  with the load stratum, bootstrap 95 % interval of F [4.68921e+06, 5.14648e+06], acefit's [4.67989e+06, 5.1422e+06] (other random draws)
+  without the load stratum: F = 4.91155e+06 [4.66185e+06, 5.16374e+06] (bootstrap se 1.25e+05), FIT10 = 44.65e-6 [42.38, 46.94]; the load stratum is 0.043 % of F = 4.91365e+06 with it
+  schedule 10 % [0^1 5^1], +3.58 % cycles: removes 141151 [121711, 161583] (2.87 %), residual FIT10 43.36e-6 [41.03, 45.65]; level 1 reselected without the load stratum: [0, 5]
+  schedule 25 % [0^1 1^1 5^1], +21.60 % cycles: removes 2.83451e+06 [2.64478e+06, 3.02498e+06] (57.71 %), residual FIT10 18.88e-6 [17.6, 20.27]; level 1 reselected without the load stratum: [0, 1, 5]
+  TMR (2;6) (0;2) (3;2) (0;7) (0;3): removes 560505 [467542, 654760] (11.41 %), residual FIT10 39.55e-6 [37.46, 41.52]; top 5 without the load stratum: (2;6) (0;2) (3;2) (0;7) (0;3)
+== vgg16_IS: W = 19, N_run = 6760064, 16 layers, roots /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515186, /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515284, /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515285
+  ok    F with the load stratum = acefit fail_bitcycles_per_inference: 3665107.94 vs 3665107.94
+  ok    layer F with the load stratum = acefit: max |difference| 1.16e-10 vs 16 values
+  ok    layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run: max |difference| 5.82e-11 vs 16 values
+  ok    PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit: max |difference| 5.82e-11 vs 64 values
+  ok    PE F without the load stratum sums to F: 3651132.38 vs 3651132.38
+  ok    schedule 10 %: level-2 layers of the CSV = layers with enough idle rows: [10, 11, 12, 13, 14, 15] vs [10, 11, 12, 13, 14, 15]
+  ok    schedule 10 %: level-1 layers reselected with the load stratum = CSV: [0, 4] vs [0, 4]
+  ok    schedule 10 %: added cycles (%) = CSV: 6.27970386 vs 6.2797
+  ok    schedule 10 %: removed fraction with the load stratum = CSV: 0.104531352 vs 0.104531
+  ok    schedule 25 %: level-2 layers of the CSV = layers with enough idle rows: [10, 11, 12, 13, 14, 15] vs [10, 11, 12, 13, 14, 15]
+  ok    schedule 25 %: level-1 layers reselected with the load stratum = CSV: [0, 1, 6] vs [0, 1, 6]
+  ok    schedule 25 %: added cycles (%) = CSV: 22.6393123 vs 22.6393
+  ok    schedule 25 %: removed fraction with the load stratum = CSV: 0.414635922 vs 0.414636
+  ok    critical set with the load stratum (top K of the PE F) = pe_fit: [15, 28, 40, 42, 44] vs [15, 28, 40, 42, 44]
+  ok    TMR removed fraction with the load stratum = pe_fit critical_share: 0.19366276 vs 0.19366276
+  ok    tab_tradeoff: FIT without protection (1e-6): 33.3158311 vs 33.3
+  ok    tab_tradeoff: schedule 10 %, cycles (%): 6.27970386 vs 6.3
+  ok    tab_tradeoff: schedule 10 %, removed fraction: 0.104531352 vs 0.104531
+  ok    tab_tradeoff: schedule 10 %, FIT (1e-6): 29.8332823 vs 29.8
+  ok    tab_tradeoff: schedule 25 %, cycles (%): 22.6393123 vs 22.6
+  ok    tab_tradeoff: schedule 25 %, removed fraction: 0.414635922 vs 0.414636
+  ok    tab_tradeoff: schedule 25 %, FIT (1e-6): 19.5018908 vs 19.5
+  ok    tab_tradeoff: critical set: [(3, 4), (5, 4), (5, 2), (1, 7), (5, 0)] vs [(3, 4), (5, 4), (5, 2), (1, 7), (5, 0)]
+  ok    tab_tradeoff: TMR of the critical set, removed fraction (top-5 share): 0.19366276 vs 0.1937
+  ok    tab_tradeoff: TMR of the critical set, FIT (1e-6): 26.8637953 vs 26.9
+  with the load stratum, bootstrap 95 % interval of F [3.13974e+06, 4.22338e+06], acefit's [3.12847e+06, 4.22435e+06] (other random draws)
+  without the load stratum: F = 3.65113e+06 [3.1508e+06, 4.16158e+06] (bootstrap se 2.62e+05), FIT10 = 33.19e-6 [28.64, 37.83]; the load stratum is 0.381 % of F = 3.66511e+06 with it
+  schedule 10 % [0^1 4^1 10^2 11^2 12^2 13^2 14^2 15^2], +6.28 % cycles: removes 381087 [257750, 528239] (10.44 %), residual FIT10 29.72e-6 [25.29, 34.27]; level 1 reselected without the load stratum: [0, 4]
+  schedule 25 % [0^1 1^1 6^1 10^2 11^2 12^2 13^2 14^2 15^2], +22.64 % cycles: removes 1.51588e+06 [1.14674e+06, 1.89365e+06] (41.52 %), residual FIT10 19.41e-6 [16.28, 22.84]; level 1 reselected without the load stratum: [0, 1, 6]
+  TMR (3;4) (5;4) (5;2) (1;7) (5;0): removes 708894 [455782, 947145] (19.42 %), residual FIT10 26.74e-6 [22.99, 30.83]; top 5 without the load stratum: (3;4) (5;4) (5;2) (1;7) (5;0)
+== traffic_sign_net_IS: W = 19, N_run = 88496, 5 layers, roots /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515069, /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515070
+  ok    F with the load stratum = acefit fail_bitcycles_per_inference: 263264.559 vs 263264.559
+  ok    layer F with the load stratum = acefit: max |difference| 1.46e-11 vs 5 values
+  ok    layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run: max |difference| 7.28e-12 vs 5 values
+  ok    PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit: max |difference| 1.82e-12 vs 64 values
+  ok    PE F without the load stratum sums to F: 262400.751 vs 262400.751
+  ok    schedule 10 %: level-2 layers of the CSV = layers with enough idle rows: [3, 4] vs [3, 4]
+  ok    schedule 10 %: level-1 layers reselected with the load stratum = CSV: [] vs []
+  ok    schedule 10 %: added cycles (%) = CSV: 0.307358525 vs 0.3074
+  ok    schedule 10 %: removed fraction with the load stratum = CSV: 0.24302657 vs 0.243027
+  ok    schedule 25 %: level-2 layers of the CSV = layers with enough idle rows: [3, 4] vs [3, 4]
+  ok    schedule 25 %: level-1 layers reselected with the load stratum = CSV: [0] vs [0]
+  ok    schedule 25 %: added cycles (%) = CSV: 18.8211897 vs 18.8212
+  ok    schedule 25 %: removed fraction with the load stratum = CSV: 0.306991676 vs 0.306992
+  ok    critical set with the load stratum (top K of the PE F) = pe_fit: [0, 2, 3, 4, 7] vs [0, 2, 3, 4, 7]
+  ok    TMR removed fraction with the load stratum = pe_fit critical_share: 0.208546696 vs 0.208546696
+  ok    tab_tradeoff: FIT without protection (1e-6): 2.39307484 vs 2.39
+  ok    tab_tradeoff: schedule 10 %, cycles (%): 0.307358525 vs 0.3
+  ok    tab_tradeoff: schedule 10 %, removed fraction: 0.24302657 vs 0.243027
+  ok    tab_tradeoff: schedule 10 %, FIT (1e-6): 1.81149407 vs 1.81
+  ok    tab_tradeoff: schedule 25 %, cycles (%): 18.8211897 vs 18.8
+  ok    tab_tradeoff: schedule 25 %, removed fraction: 0.306991676 vs 0.306992
+  ok    tab_tradeoff: schedule 25 %, FIT (1e-6): 1.65842079 vs 1.66
+  ok    tab_tradeoff: critical set: [(0, 0), (0, 3), (0, 7), (0, 2), (0, 4)] vs [(0, 0), (0, 3), (0, 7), (0, 2), (0, 4)]
+  ok    tab_tradeoff: TMR of the critical set, removed fraction (top-5 share): 0.208546696 vs 0.2085
+  ok    tab_tradeoff: TMR of the critical set, FIT (1e-6): 1.89400699 vs 1.89
+  ok    tab_board: framework FIT without the load stratum (1e-4, full utilization): 2.69528886 vs 2.70
+  with the load stratum, bootstrap 95 % interval of F [241600, 284420], acefit's [242027, 284541] (other random draws)
+  without the load stratum: F = 262401 [243063, 283550] (bootstrap se 1.06e+04), FIT10 = 2.385e-6 [2.209, 2.577]; the load stratum is 0.328 % of F = 263265 with it
+  schedule 10 % [3^2 4^2], +0.31 % cycles: removes 63824.1 [61190.6, 66622.6] (24.32 %), residual FIT10 1.805e-6 [1.633, 1.995]; level 1 reselected without the load stratum: []
+  schedule 25 % [0^1 3^2 4^2], +18.82 % cycles: removes 80500 [75891.8, 85797.6] (30.68 %), residual FIT10 1.653e-6 [1.482, 1.845]; level 1 reselected without the load stratum: [0]
+  TMR (0;0) (0;3) (0;7) (0;2) (0;4): removes 54732.4 [49168.1, 61225.2] (20.86 %), residual FIT10 1.888e-6 [1.713, 2.082]; top 5 without the load stratum: (0;0) (0;3) (0;7) (0;2) (0;4)
+== kws_cnn_WS: W = 19, N_run = 62048, 5 layers, roots /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515075, /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pop/acepop_1515076
+  ok    F with the load stratum = acefit fail_bitcycles_per_inference: 606205.237 vs 606205.237
+  ok    layer F with the load stratum = acefit: max |difference| 7.28e-12 vs 5 values
+  ok    layer F without the load stratum = acefit (fit_rel - fit_rel_gate) N_run: max |difference| 7.28e-12 vs 5 values
+  ok    PE F with the load stratum = pe_fit pe_fit_abs N_run / FIT_bit: max |difference| 3.64e-12 vs 64 values
+  ok    PE F without the load stratum sums to F: 605806.693 vs 605806.693
+  ok    schedule 10 %: level-2 layers of the CSV = layers with enough idle rows: [] vs []
+  ok    schedule 10 %: level-1 layers reselected with the load stratum = CSV: [3, 4] vs [3, 4]
+  ok    schedule 10 %: added cycles (%) = CSV: 1.75348118 vs 1.7535
+  ok    schedule 10 %: removed fraction with the load stratum = CSV: 0.00884117039 vs 0.008841
+  ok    schedule 25 %: level-2 layers of the CSV = layers with enough idle rows: [] vs []
+  ok    schedule 25 %: level-1 layers reselected with the load stratum = CSV: [2, 3, 4] vs [2, 3, 4]
+  ok    schedule 25 %: added cycles (%) = CSV: 14.90459 vs 14.9046
+  ok    schedule 25 %: removed fraction with the load stratum = CSV: 0.114127005 vs 0.114127
+  ok    critical set with the load stratum (top K of the PE F) = pe_fit: [12, 18, 26, 33, 36] vs [12, 18, 26, 33, 36]
+  ok    TMR removed fraction with the load stratum = pe_fit critical_share: 0.127034812 vs 0.127034812
+  ok    tab_tradeoff: FIT without protection (1e-6): 5.5104056 vs 5.51
+  ok    tab_tradeoff: schedule 10 %, cycles (%): 1.75348118 vs 1.8
+  ok    tab_tradeoff: schedule 10 %, removed fraction: 0.00884117039 vs 0.008841
+  ok    tab_tradeoff: schedule 10 %, FIT (1e-6): 5.46168717 vs 5.46
+  ok    tab_tradeoff: schedule 25 %, cycles (%): 14.90459 vs 14.9
+  ok    tab_tradeoff: schedule 25 %, removed fraction: 0.114127005 vs 0.114127
+  ok    tab_tradeoff: schedule 25 %, FIT (1e-6): 4.88151951 vs 4.88
+  ok    tab_tradeoff: critical set: [(4, 1), (3, 2), (4, 4), (2, 2), (1, 4)] vs [(4, 1), (3, 2), (4, 4), (2, 2), (1, 4)]
+  ok    tab_tradeoff: TMR of the critical set, removed fraction (top-5 share): 0.127034812 vs 0.1270
+  ok    tab_tradeoff: TMR of the critical set, FIT (1e-6): 4.81039226 vs 4.81
+  with the load stratum, bootstrap 95 % interval of F [557517, 656492], acefit's [557200, 654924] (other random draws)
+  without the load stratum: F = 605807 [558766, 655928] (bootstrap se 2.54e+04), FIT10 = 5.507e-6 [5.079, 5.962]; the load stratum is 0.066 % of F = 606205 with it
+  schedule 10 % [3^1 4^1], +1.75 % cycles: removes 5343.18 [5150.79, 5536.74] (0.88 %), residual FIT10 5.458e-6 [5.031, 5.915]; level 1 reselected without the load stratum: [3, 4]
+  schedule 25 % [2^1 3^1 4^1], +14.90 % cycles: removes 69152.6 [66851.8, 71481.1] (11.41 %), residual FIT10 4.878e-6 [4.454, 5.327]; level 1 reselected without the load stratum: [2, 3, 4]
+  TMR (4;1) (3;2) (4;4) (2;2) (1;4): removes 77002.8 [57341.4, 97456.8] (12.71 %), residual FIT10 4.807e-6 [4.398, 5.244]; top 5 without the load stratum: (4;1) (3;2) (4;4) (2;2) (1;4)
+177 checks, 0 failed

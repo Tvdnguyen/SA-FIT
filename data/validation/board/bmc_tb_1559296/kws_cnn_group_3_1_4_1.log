@@ -1,0 +1,40 @@
+{
+ "mode": "group",
+ "df": "WS",
+ "pe": 8,
+ "pkg": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/board_1515306/kws_cnn/board_kws_cnn.npz",
+ "bit": "tb",
+ "acc_bits": 19,
+ "schedule": "3:1,4:1",
+ "hset": "",
+ "seed": 7,
+ "n_target": 8,
+ "passes": 1204,
+ "image_pool": 4365,
+ "space_bitcycles": 2293760,
+ "full_space_bitcycles": 136290560,
+ "samples": 8,
+ "failures": 0,
+ "changed": 2,
+ "F": 0.0,
+ "F_cp95": [
+  0.0,
+  847353.1294907549
+ ],
+ "per_register": {
+  "input": {
+   "samples": 2,
+   "failures": 0
+  },
+  "weight": {
+   "samples": 3,
+   "failures": 0
+  },
+  "partial_sum": {
+   "samples": 3,
+   "failures": 0
+  }
+ },
+ "board_passes": 8,
+ "seconds": 0.3567173480987549
+}

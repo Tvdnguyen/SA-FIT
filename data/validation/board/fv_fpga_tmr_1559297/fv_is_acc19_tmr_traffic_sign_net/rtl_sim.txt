@@ -1,0 +1,2 @@
+FV_DONE runs=20
+/speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/tb/tb_fv.v:135: $finish called at 623306000 (1ps)

@@ -1,0 +1,10 @@
+date 2026-11-04T15:33:12 job 1560939 node matrix code /speed-scratch/n_trinh2/mc_campaign/code_v4
+board /speed-scratch/n_trinh2/Framework_thesis/runs/2026-11-03/board_bmc_pynqz2 rtl /speed-scratch/n_trinh2/Framework_thesis/runs/2026-11-03/bmc_rtl_1559314 sizes /speed-scratch/n_trinh2/Framework_thesis/runs/2026-11-03/bmc_tb_1559296 fw /speed-scratch/n_trinh2/mc_campaign/xfer/fw_space_summary_1553044.csv
+06a761ff09cc63a8858a91cd235c3f56  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/bmc_agg.py
+18a7ddec4f5c1175c3712953fcaaa14c  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_bmc.py
+8f310d43e8bdea948e47968673b2797b  /speed-scratch/n_trinh2/mc_campaign/xfer/fw_space_summary_1553044.csv
+8469b70c23c23a489004cde7377903be  /speed-scratch/n_trinh2/mc_campaign/jobs/bmc_sets.txt
+c62b9af8ddc6ba2fc66eed45431e23ee  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-11-03/board_bmc_pynqz2/sfi_cifar_colt_IS_acc19_all.json
+28dd71bfe465356e1db1dd689374df92  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-11-03/board_bmc_pynqz2/sfi_kws_cnn_WS_acc19_all.json
+6d980497f1a7d36fb37683798026cb77  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-11-03/board_bmc_pynqz2/sfi_lenet5_WS_acc19_all.json
+26ffcb4444863a6eaa840131c9a0e0a8  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-11-03/board_bmc_pynqz2/sfi_traffic_sign_net_IS_acc19_all.json

@@ -1,0 +1,40 @@
+{
+ "mode": "sched",
+ "df": "WS",
+ "pe": 8,
+ "pkg": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/board_1515306/lenet5/board_lenet5.npz",
+ "bit": "tb",
+ "acc_bits": 19,
+ "schedule": "4:1",
+ "hset": "",
+ "seed": 7,
+ "n_target": 8,
+ "passes": 741,
+ "image_pool": 9901,
+ "space_bitcycles": 1576960,
+ "full_space_bitcycles": 37000320,
+ "samples": 8,
+ "failures": 0,
+ "changed": 0,
+ "F": 0.0,
+ "F_cp95": [
+  0.0,
+  582555.2765248939
+ ],
+ "per_register": {
+  "input": {
+   "samples": 2,
+   "failures": 0
+  },
+  "weight": {
+   "samples": 3,
+   "failures": 0
+  },
+  "partial_sum": {
+   "samples": 3,
+   "failures": 0
+  }
+ },
+ "board_passes": 17,
+ "seconds": 0.7163796424865723
+}

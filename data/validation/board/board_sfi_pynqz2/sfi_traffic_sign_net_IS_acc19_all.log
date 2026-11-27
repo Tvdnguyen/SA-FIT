@@ -1,0 +1,46 @@
+{
+ "df": "IS",
+ "pe": 8,
+ "pkg": "pkg/board_traffic_sign_net.npz",
+ "bit": "fv_is_acc19.bit",
+ "seed": 20261028,
+ "n_target": 16519,
+ "backend": "board",
+ "pl_layers": "pass",
+ "acc_bits": 19,
+ "passes": 1648,
+ "edges_per_inference": 86848,
+ "image_pool": 11394,
+ "image_pool_kind": "all",
+ "summary": {
+  "samples": 16519,
+  "failures": 18,
+  "p": 0.0010896543374296266,
+  "p_cp95": [
+   0.0006459220435729072,
+   0.0017215790121464796
+  ],
+  "space_bitcycles": 194539520,
+  "fail_bitcycles_per_inference": 211980.83176947758,
+  "fail_bitcycles_per_inference_cp95": [
+   125657.36431409244,
+   334915.15466505033
+  ],
+  "per_register": {
+   "input": {
+    "samples": 3712,
+    "failures": 2
+   },
+   "weight": {
+    "samples": 3762,
+    "failures": 0
+   },
+   "partial_sum": {
+    "samples": 9045,
+    "failures": 16
+   }
+  },
+  "seconds": 8324.237073898315,
+  "seconds_per_sample": 0.5039189462981001
+ }
+}

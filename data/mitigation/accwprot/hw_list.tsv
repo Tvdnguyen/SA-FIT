@@ -1,0 +1,11 @@
+IS8_acc19	is
+WS8_acc19	ws
+IS8_acc19_sched12	is
+WS8_acc19_sched1	ws
+lenet5_WS_acc19_tmr_top5	ws
+cifar_colt_IS_acc19_tmr_top5	is
+resnet8_IS_acc19_tmr_top5	is
+alexnet_WS_acc19_tmr_top5	ws
+vgg16_IS_acc19_tmr_top5	is
+traffic_sign_net_IS_acc19_tmr_top5	is
+kws_cnn_WS_acc19_tmr_top5	ws

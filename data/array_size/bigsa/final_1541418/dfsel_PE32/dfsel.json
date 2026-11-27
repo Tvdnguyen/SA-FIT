@@ -1,0 +1,239 @@
+{
+ "rate": 10.0,
+ "fclk": 100000000.0,
+ "selected": {
+  "alexnet": "IS",
+  "cifar_colt": "WS",
+  "kws_cnn": "WS",
+  "lenet5": "IS",
+  "resnet8": "WS",
+  "traffic_sign_net": "WS",
+  "vgg16": "WS"
+ },
+ "maps": {
+  "lenet5": {
+   "IS": {
+    "n_run": 5354,
+    "fit_sa": 0.0003649227696873073,
+    "fit_f": 1.9537965089058433e-07,
+    "lo": 1.6109325457836894e-07,
+    "hi": 2.3636357112852117e-07,
+    "feasible": true,
+    "critical_layer": 2,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515298/acefit_lenet5_IS_PE32.json"
+   },
+   "OS": {
+    "n_run": 5442,
+    "fit_sa": 0.001342137882759046,
+    "fit_f": 7.303914357974728e-07,
+    "lo": 6.247391547278396e-07,
+    "hi": 8.380184002636789e-07,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515298/acefit_lenet5_OS_PE32.json"
+   },
+   "WS": {
+    "n_run": 4847,
+    "fit_sa": 0.0007146693192449943,
+    "fit_f": 3.4640021903804875e-07,
+    "lo": 2.685481625133012e-07,
+    "hi": 4.2920738459931785e-07,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515298/acefit_lenet5_WS_PE32.json"
+   }
+  },
+  "kws_cnn": {
+   "IS": {
+    "n_run": 13596,
+    "fit_sa": 0.015237197114146157,
+    "fit_f": 2.0716493196393115e-05,
+    "lo": 1.859466366394166e-05,
+    "hi": 2.2815345082851672e-05,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515301/acefit_kws_cnn_IS_PE32.json"
+   },
+   "OS": {
+    "n_run": 9960,
+    "fit_sa": 0.04570406889456414,
+    "fit_f": 4.5521252618985877e-05,
+    "lo": 4.242435259482809e-05,
+    "hi": 4.872328843324756e-05,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515301/acefit_kws_cnn_OS_PE32.json"
+   },
+   "WS": {
+    "n_run": 10180,
+    "fit_sa": 0.02204375396256386,
+    "fit_f": 2.2440541533890012e-05,
+    "lo": 2.03992425357339e-05,
+    "hi": 2.4563657853244086e-05,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515301/acefit_kws_cnn_WS_PE32.json"
+   }
+  },
+  "cifar_colt": {
+   "IS": {
+    "n_run": 155216,
+    "fit_sa": 0.007394980823841846,
+    "fit_f": 0.0001147819343553436,
+    "lo": 0.00011006243662469638,
+    "hi": 0.00011925333974844324,
+    "feasible": true,
+    "critical_layer": 3,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515304/acefit_cifar_colt_IS_PE32.json"
+   },
+   "OS": {
+    "n_run": 150880,
+    "fit_sa": 0.013939999545285338,
+    "fit_f": 0.0002103267131392652,
+    "lo": 0.00020341204282946554,
+    "hi": 0.00021732109364962002,
+    "feasible": true,
+    "critical_layer": 3,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515304/acefit_cifar_colt_OS_PE32.json"
+   },
+   "WS": {
+    "n_run": 152072,
+    "fit_sa": 0.007537192848224637,
+    "fit_f": 0.0001146195990815217,
+    "lo": 0.0001020104688187524,
+    "hi": 0.0001284779836557491,
+    "feasible": true,
+    "critical_layer": 3,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515304/acefit_cifar_colt_WS_PE32.json"
+   }
+  },
+  "traffic_sign_net": {
+   "IS": {
+    "n_run": 17324,
+    "fit_sa": 0.005785295762808663,
+    "fit_f": 1.0022446379489727e-05,
+    "lo": 8.966112720764506e-06,
+    "hi": 1.106603554155901e-05,
+    "feasible": true,
+    "critical_layer": 2,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532090/acefit_traffic_sign_net_IS_PE32.json"
+   },
+   "OS": {
+    "n_run": 17248,
+    "fit_sa": 0.012876073205408197,
+    "fit_f": 2.220865106468806e-05,
+    "lo": 2.046886665294033e-05,
+    "hi": 2.401278366311899e-05,
+    "feasible": true,
+    "critical_layer": 2,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532090/acefit_traffic_sign_net_OS_PE32.json"
+   },
+   "WS": {
+    "n_run": 15752,
+    "fit_sa": 0.005936609903951943,
+    "fit_f": 9.3513479207051e-06,
+    "lo": 8.30960687253805e-06,
+    "hi": 1.0468477845856796e-05,
+    "feasible": true,
+    "critical_layer": 2,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532090/acefit_traffic_sign_net_WS_PE32.json"
+   }
+  },
+  "alexnet": {
+   "IS": {
+    "n_run": 156496,
+    "fit_sa": 0.010692683724609036,
+    "fit_f": 0.00016733622321664157,
+    "lo": 0.00015967146549691243,
+    "hi": 0.0001757653087853815,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532094/acefit_alexnet_IS_PE32.json"
+   },
+   "OS": {
+    "n_run": 156416,
+    "fit_sa": 0.019931459701844418,
+    "fit_f": 0.00031175992007236963,
+    "lo": 0.00030027874164272175,
+    "hi": 0.0003238313840781842,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532094/acefit_alexnet_OS_PE32.json"
+   },
+   "WS": {
+    "n_run": 169576,
+    "fit_sa": 0.009482530184334283,
+    "fit_f": 0.00016080095385386705,
+    "lo": 0.0001492591149635334,
+    "hi": 0.0001722531869691207,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532094/acefit_alexnet_WS_PE32.json"
+   }
+  },
+  "resnet8": {
+   "IS": {
+    "n_run": 46996,
+    "fit_sa": 0.004608018661586343,
+    "fit_f": 2.1655844501991177e-05,
+    "lo": 1.938760410224739e-05,
+    "hi": 2.40455826052921e-05,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532098/acefit_resnet8_IS_PE32.json"
+   },
+   "OS": {
+    "n_run": 44000,
+    "fit_sa": 0.009768124524873368,
+    "fit_f": 4.297974790944282e-05,
+    "lo": 3.948828223105635e-05,
+    "hi": 4.6781396526927157e-05,
+    "feasible": true,
+    "critical_layer": 4,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532098/acefit_resnet8_OS_PE32.json"
+   },
+   "WS": {
+    "n_run": 37506,
+    "fit_sa": 0.005600231826322312,
+    "fit_f": 2.1004229487804462e-05,
+    "lo": 1.8961671573069643e-05,
+    "hi": 2.3115298448361627e-05,
+    "feasible": true,
+    "critical_layer": 2,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532098/acefit_resnet8_WS_PE32.json"
+   }
+  },
+  "vgg16": {
+   "IS": {
+    "n_run": 1217696,
+    "fit_sa": 0.0008993850734433117,
+    "fit_f": 0.00010951776063916269,
+    "lo": 8.99641975571651e-05,
+    "hi": 0.00012990692243878643,
+    "feasible": true,
+    "critical_layer": 6,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532103/acefit_vgg16_IS_PE32.json"
+   },
+   "OS": {
+    "n_run": 1219264,
+    "fit_sa": 0.0017726269517061384,
+    "fit_f": 0.00021613002276450331,
+    "lo": 0.00018679082797962406,
+    "hi": 0.000247638512245065,
+    "feasible": true,
+    "critical_layer": 6,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532103/acefit_vgg16_OS_PE32.json"
+   },
+   "WS": {
+    "n_run": 1337872,
+    "fit_sa": 0.0006310384429835619,
+    "fit_f": 8.44248663791304e-05,
+    "lo": 6.728318067867283e-05,
+    "hi": 0.00010295475259662563,
+    "feasible": true,
+    "critical_layer": 6,
+    "src": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532103/acefit_vgg16_WS_PE32.json"
+   }
+  }
+ }
+}

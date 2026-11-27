@@ -1,0 +1,10 @@
+slurmstepd: error: _get_joules_task: can't get info from slurmd
+slurmstepd: error: _get_joules_task: can't get info from slurmd
+slurmstepd: error: _get_joules_task: can't get info from slurmd
+slurmstepd: error: _get_joules_task: can't get info from slurmd
+slurmstepd: error: _get_joules_task: can't get info from slurmd
+slurmstepd: error: _get_joules_task: can't get info from slurmd
+slurmstepd: error: _get_joules_task: can't get info from slurmd
+slurmstepd: error: _get_joules_task: can't get info from slurmd
+{"pkg": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-30/mc_pkg_1552111/resnet8/board_resnet8.npz", "df": "IS", "pe": 8, "acc_bits": 19, "mode": "sched", "seed": 20261112, "task": 0, "ntasks": 4, "n": 6001, "failures": 0, "changed": 0, "space_bitcycles": 319567360, "hset": "", "schedule": "0:1,3:1,5:1,6:1,8:1,9:2", "passes": 7816, "image_pool": 8762, "seconds": 237.6122703552246, "rtl_seconds": 222.95017457008362, "chain_seconds": 8.55120038986206, "rtl_passes": 17990}
+slurmstepd: error: _get_joules_task: can't get info from slurmd

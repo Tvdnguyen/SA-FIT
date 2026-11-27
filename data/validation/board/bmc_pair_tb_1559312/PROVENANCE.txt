@@ -1,0 +1,4 @@
+run_date=2026-11-03 job=1559312 node=nemhauser
+18a7ddec4f5c1175c3712953fcaaa14c  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_bmc.py
+6d980497f1a7d36fb37683798026cb77  /speed-scratch/n_trinh2/mc_campaign/xfer/pair_in/runs/2026-10-28/board_sfi_pynqz2/sfi_lenet5_WS_acc19_all.json
+26ffcb4444863a6eaa840131c9a0e0a8  /speed-scratch/n_trinh2/mc_campaign/xfer/pair_in/runs/2026-10-28/board_sfi_pynqz2/sfi_traffic_sign_net_IS_acc19_all.json

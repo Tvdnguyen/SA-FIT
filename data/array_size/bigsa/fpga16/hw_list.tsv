@@ -1,0 +1,14 @@
+WS16_base	WS	16	0	0
+WS16_tmr_all	WS	16	1	256
+WS16_dmr_all	WS	16	2	256
+WS16_icecs_all	WS	16	3	256
+IS16_base	IS	16	0	0
+IS16_tmr_all	IS	16	1	256
+IS16_dmr_all	IS	16	2	256
+IS16_icecs_all	IS	16	3	256
+lenet5_WS_tmr_top5	WS	16	1	5
+cifar_colt_IS_tmr_top5	IS	16	1	5
+resnet8_WS_tmr_top5	WS	16	1	5
+alexnet_IS_tmr_top5	IS	16	1	5
+traffic_sign_net_WS_tmr_top5	WS	16	1	5
+kws_cnn_WS_tmr_top5	WS	16	1	5

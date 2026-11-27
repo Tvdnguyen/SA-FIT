@@ -1,0 +1,38 @@
+{
+ "df": "WS",
+ "layer": 1,
+ "node": "speed-34.encs.concordia.ca",
+ "n_images": 11394,
+ "setup_s": 0.4799276270205155,
+ "run": {
+  "samples": 400,
+  "bits": 6752,
+  "changed": 6592,
+  "fail_rtl": 16,
+  "fail_stage2": 16,
+  "mismatch": 0,
+  "n_forward": 394,
+  "s_forward": 1.2369512317236513,
+  "s_prep": 0.0520236260490492,
+  "s_run": 5.480345459771343,
+  "s_post": 0.2612525714794174,
+  "s_resume": 9.343272447702475,
+  "s_sim": 1.8152737617492676
+ },
+ "gate": {
+  "samples": 400,
+  "bits": 3200,
+  "changed": 3056,
+  "fail_rtl": 5,
+  "fail_stage2": 5,
+  "mismatch": 0,
+  "n_forward": 397,
+  "s_forward": 1.2009544647298753,
+  "s_prep": 0.04152094712480903,
+  "s_run": 2.5235225978540257,
+  "s_post": 0.12205186823848635,
+  "s_resume": 4.274350690189749,
+  "s_sim": 0.8260595798492432
+ },
+ "total_s": 25.25186727300752
+}

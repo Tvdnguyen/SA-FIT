@@ -1,0 +1,130 @@
+{
+  "schema": "phase2-calib-v1",
+  "model": "cifar_colt",
+  "model_module": "phase2.models.cifar_colt_float:CifarColtFloat",
+  "checkpoint": "ckpts/CifarColtFloat_cifar2020.pt",
+  "checkpoint_sha256": "9d7e509adfd37c1ea4ad480119e63f81144005a739b4e8d20879140bf1c6c958",
+  "input_shape": [
+    3,
+    32,
+    32
+  ],
+  "n_calib": 512,
+  "dataset": "/speed-scratch/n_trinh2/Framework_thesis/data",
+  "dataset_split": "train",
+  "int8_max": 127,
+  "sat_target": 0.001,
+  "n_requantize_stripped": 0,
+  "layers": {
+    "0": {
+      "type": "Conv2d",
+      "A": 2.7537312507629395,
+      "W": 0.6215284466743469,
+      "has_downstream_requant": true,
+      "in_shape": [
+        3,
+        32,
+        32
+      ],
+      "out_pre_shape": [
+        32,
+        32,
+        32
+      ],
+      "shift": 9,
+      "z_sat": 6.899995441770013,
+      "sat_frac": 2.25e-06,
+      "p999_pre_act": 5.26299620819092
+    },
+    "1": {
+      "type": "Conv2d",
+      "A": 2.2425730228424072,
+      "W": 0.7995466589927673,
+      "has_downstream_requant": true,
+      "in_shape": [
+        32,
+        32,
+        32
+      ],
+      "out_pre_shape": [
+        32,
+        16,
+        16
+      ],
+      "shift": 8,
+      "z_sat": 3.614320414157521,
+      "sat_frac": 4.5e-06,
+      "p999_pre_act": 2.572148828268056
+    },
+    "2": {
+      "type": "Conv2d",
+      "A": 4.158663272857666,
+      "W": 0.4750016927719116,
+      "has_downstream_requant": true,
+      "in_shape": [
+        32,
+        16,
+        16
+      ],
+      "out_pre_shape": [
+        128,
+        8,
+        8
+      ],
+      "shift": 8,
+      "z_sat": 3.9818524105086377,
+      "sat_frac": 0.000786,
+      "p999_pre_act": 3.791124994039603
+    },
+    "3": {
+      "type": "Linear",
+      "A": 5.3000688552856445,
+      "W": 0.8040801286697388,
+      "has_downstream_requant": true,
+      "in_shape": [
+        8192
+      ],
+      "out_pre_shape": [
+        250
+      ],
+      "shift": 7,
+      "z_sat": 4.295236582920624,
+      "sat_frac": 0.000625,
+      "p999_pre_act": 3.9794010114670217
+    },
+    "4": {
+      "type": "Linear",
+      "A": 7.812902927398682,
+      "W": 1.5497472286224365,
+      "has_downstream_requant": false,
+      "in_shape": [
+        250
+      ],
+      "out_pre_shape": [
+        10
+      ],
+      "shift": null,
+      "z_sat": 0.0,
+      "sat_frac": null,
+      "p999_pre_act": null
+    }
+  },
+  "fidelity": {
+    "status": "ok",
+    "n_eval": 512,
+    "argmax_agreement": 0.921875,
+    "per_layer_sqnr_db": {
+      "0": 41.79622639897035,
+      "1": 24.092013290657107,
+      "2": 20.606934805763608,
+      "3": 14.549915890529729,
+      "4": 15.015997803464693
+    },
+    "min_layer_sqnr_db": 14.549915890529729
+  },
+  "provenance": {
+    "created_by": "phase2.calibrate",
+    "seed": 20260625,
+    "git_sha": "eee0f27a4014419d8660b383a0a3e2bdcfb0d55b"
+  }
+}

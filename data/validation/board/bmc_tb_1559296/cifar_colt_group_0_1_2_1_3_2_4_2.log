@@ -1,0 +1,40 @@
+{
+ "mode": "group",
+ "df": "IS",
+ "pe": 8,
+ "pkg": "/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/board_1515306/cifar_colt/board_cifar_colt.npz",
+ "bit": "tb",
+ "acc_bits": 19,
+ "schedule": "0:1,2:1,3:2,4:2",
+ "hset": "",
+ "seed": 7,
+ "n_target": 8,
+ "passes": 7712,
+ "image_pool": 7842,
+ "space_bitcycles": 961730560,
+ "full_space_bitcycles": 1177344000,
+ "samples": 8,
+ "failures": 0,
+ "changed": 5,
+ "F": 0.0,
+ "F_cp95": [
+  0.0,
+  355279279.3242956
+ ],
+ "per_register": {
+  "input": {
+   "samples": 2,
+   "failures": 0
+  },
+  "weight": {
+   "samples": 3,
+   "failures": 0
+  },
+  "partial_sum": {
+   "samples": 3,
+   "failures": 0
+  }
+ },
+ "board_passes": 8,
+ "seconds": 0.4484090805053711
+}

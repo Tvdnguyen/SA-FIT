@@ -1,0 +1,8 @@
+network,cycles_k_IS,cycles_k_OS,cycles_k_WS,fit10_e-6_IS,fit10_e-6_OS,fit10_e-6_WS,selected,fit_sa_e-4,critical_layer
+LeNet-5,5.4,5.4,4.8,0.0756*,0.286,0.113,IS,1.41,1 (conv)
+COLT,155.2,150.9,152.1,40.9+,86.8,40.6*,WS,26.70,3 (fc)
+ResNet-8,47.0,44.0,37.5,13.2,22.2,12*,WS,31.89,2 (conv)
+AlexNet,156.5,156.4,169.6,61.4+,128,58.9*,IS,39.23,1 (conv)
+VGG-16,1217.7,1219.3,1337.9,47.1,94.2,36.4*,WS,2.72,1 (conv)
+Traffic-sign CNN,17.3,17.2,15.8,3.71+,9.05,3.55*,WS,22.52,2 (conv)
+Keyword-spotting CNN,13.6,10.0,10.2,8.06*,19,8.25+,WS,81.01,1 (conv)

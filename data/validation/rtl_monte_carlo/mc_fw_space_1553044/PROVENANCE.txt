@@ -1,0 +1,75 @@
+run_date=2026-10-30 job=1553044 node=speed-20 start=2026-10-30T15:11:02-04:00
+script=/speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/mc/host/fw_space.py md5=0c319758c358cdb151c3713923375f5d
+sbatch=/speed-scratch/n_trinh2/mc_campaign/code_v3/fpga_validation/mc/speed/fw_space.sbatch md5=0b833c3e019049fb25fd00d67ce680d2
+framework_repo=/speed-scratch/n_trinh2/Framework_thesis commit=60321e0982fb578c0ef5c77e1860ff8f251b1b08
+arguments: --accw /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth --boot 1000 --seed 20261030 (default configurations: lenet5 WS, cifar_colt IS,
+  resnet8 IS, alexnet WS, vgg16 IS, traffic_sign_net IS, kws_cnn WS; W = 19)
+estimator: tools_local/seuline/acefit.py, aceschedule.py, schedule.py and phase2/seuline/acepop.py at
+  SEULine commit b2f5dc8d28; per-PE split /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/tools/pe_fit.py md5=dea23da03b3be8ea3d2c402045c55bd6
+inputs: W-bit populations of /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/accwidth.py md5=289627bd27a3755cc2d8ecf7e0f97774
+  accwidth post date 2026-10-28T18:17:39-04:00 job 1534074 node speed-43 repo b2f5dc8d28
+6d2a2f44fc633590db0525e105f02cfb  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_alexnet/acefit_alexnet_IS_PE8.json
+11e2586afca6f9f8a21cabe00bd5c8f6  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_alexnet/acefit_alexnet_OS_PE8.json
+72071e14aa3e3864a18e18755c56b351  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_alexnet/acefit_alexnet_WS_PE8.json
+62caa886841c0996b1df093139e824d0  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_cifar_colt/acefit_cifar_colt_IS_PE8.json
+f8dc527c3ef00575254c0bc2c265f97e  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_cifar_colt/acefit_cifar_colt_OS_PE8.json
+c7683870d0dd9a22108a7891a3cffcb4  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_cifar_colt/acefit_cifar_colt_WS_PE8.json
+eb791917f23ef0f88317d6262baf836f  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_kws_cnn/acefit_kws_cnn_IS_PE8.json
+a8d45d1da6078ddd4380fcba0e6dc678  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_kws_cnn/acefit_kws_cnn_OS_PE8.json
+15dedd5b2071fff911e19991d80c1ccd  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_kws_cnn/acefit_kws_cnn_WS_PE8.json
+a307c294d85a715f6608dae41232cb5e  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_lenet5/acefit_lenet5_IS_PE8.json
+abb4116b7b925f25242bb8bf46243e9f  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_lenet5/acefit_lenet5_OS_PE8.json
+8d6e3a5e82816f9f68cf9a3445c8f90c  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_lenet5/acefit_lenet5_WS_PE8.json
+7d8321b7944ff669ce5ce150922e5bb5  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_resnet8/acefit_resnet8_IS_PE8.json
+95d502d6cea7957a84c8fd5929b0bd4a  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_resnet8/acefit_resnet8_OS_PE8.json
+1b515a89351aed92c2078e45d9c1bda8  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_resnet8/acefit_resnet8_WS_PE8.json
+1aef4f50921978bce018ad67e586a674  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_traffic_sign_net/acefit_traffic_sign_net_IS_PE8.json
+6bb8cbbabd88e4de76ff8596e6bc22fd  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_traffic_sign_net/acefit_traffic_sign_net_OS_PE8.json
+bb9aea0c95ed960b719416ef8edbe974  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_traffic_sign_net/acefit_traffic_sign_net_WS_PE8.json
+a46df4e0cefa9f5bf5db6344924ece01  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_vgg16/acefit_vgg16_IS_PE8.json
+d4cb52f04703fb6fdb31229f3de7875e  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_vgg16/acefit_vgg16_OS_PE8.json
+cda8e0910a82285f431747c16e33e0b6  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_vgg16/acefit_vgg16_WS_PE8.json
+1e95f5426cf45143b0b683dec524d53b  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_alexnet/schedule/acebudget_alexnet_IS_PE8.csv
+87d222a01f2a5b6b01481be9d123ec7b  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_alexnet/schedule/acebudget_alexnet_OS_PE8.csv
+162911441773c8e2babe4624e2b33b39  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_alexnet/schedule/acebudget_alexnet_WS_PE8.csv
+5686c757211e842caaa934103f018525  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_cifar_colt/schedule/acebudget_cifar_colt_IS_PE8.csv
+d36c0682022be1f0fe093dc8cee40cbe  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_cifar_colt/schedule/acebudget_cifar_colt_OS_PE8.csv
+b3eea142041ef127f029a9ac2ffe488a  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_cifar_colt/schedule/acebudget_cifar_colt_WS_PE8.csv
+11ebde3af4ffefeb72bc992cde37c97a  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_kws_cnn/schedule/acebudget_kws_cnn_IS_PE8.csv
+fa7d03aaa6646dbe4ec2670aae7e950c  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_kws_cnn/schedule/acebudget_kws_cnn_OS_PE8.csv
+391284e03103239058dea811761af2e4  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_kws_cnn/schedule/acebudget_kws_cnn_WS_PE8.csv
+bc56ac6b7c16b42cfdc3fae2cb111795  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_lenet5/schedule/acebudget_lenet5_IS_PE8.csv
+dddaf4db49e131462f56e0ae9d7f0095  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_lenet5/schedule/acebudget_lenet5_OS_PE8.csv
+9f61a6813e03eccedd392393414dd91d  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_lenet5/schedule/acebudget_lenet5_WS_PE8.csv
+9d48c8107843a302693bc5b2ca0a3ad4  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_resnet8/schedule/acebudget_resnet8_IS_PE8.csv
+4b4cad0d033ddf2b290afc59d11972eb  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_resnet8/schedule/acebudget_resnet8_OS_PE8.csv
+503834de258f0fd893e77fe32badd3d5  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_resnet8/schedule/acebudget_resnet8_WS_PE8.csv
+4f319db37ff3e323dee51d8ceb56ed44  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_traffic_sign_net/schedule/acebudget_traffic_sign_net_IS_PE8.csv
+e3219f4e820315b041605600f847a13a  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_traffic_sign_net/schedule/acebudget_traffic_sign_net_OS_PE8.csv
+1f5120254e6ab20fc498a30fd0a2058b  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_traffic_sign_net/schedule/acebudget_traffic_sign_net_WS_PE8.csv
+80526e22b117d88e98bf62c71b4760c1  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_vgg16/schedule/acebudget_vgg16_IS_PE8.csv
+f1e5c602b2f559cf3b68f4ca81145344  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_vgg16/schedule/acebudget_vgg16_OS_PE8.csv
+d3b5a9ea3c6e4f99d7fab3d0f6208e9a  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/acefit_w_vgg16/schedule/acebudget_vgg16_WS_PE8.csv
+2cd07f24f50d249ace9ef012aa666441  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_alexnet_IS_PE8.json
+0483f76565ea4648ab577998f3cd5551  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_alexnet_OS_PE8.json
+5e5d869402f14aac4dfbfd7b5ba3d3dc  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_alexnet_WS_PE8.json
+85ec18e0d93aae4c5d9eb26fc679c7d1  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_cifar_colt_IS_PE8.json
+465562bd6cdb2f933033e3bfa48da2d2  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_cifar_colt_OS_PE8.json
+c5e69baa7b782a0a3003558d036b8fae  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_cifar_colt_WS_PE8.json
+593fed682707ba64de73272f07568151  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_kws_cnn_IS_PE8.json
+f02c7f1e0815aeded399efdc3730b58c  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_kws_cnn_OS_PE8.json
+70637b4ddb9324aafd50bd65a6f5eb03  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_kws_cnn_WS_PE8.json
+a3f1ee60e77601445005de7ec350c6b8  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_lenet5_IS_PE8.json
+8fff978b82669e9fc60d28412609a6fd  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_lenet5_OS_PE8.json
+6438b5e5dd75e7268b80c1fc130c7f07  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_lenet5_WS_PE8.json
+d1e1983991e5db587178f3c25e6d8959  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_resnet8_IS_PE8.json
+4f120d6b11c8ddecd9e0d21a7b9ad53f  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_resnet8_OS_PE8.json
+93277c02af4ab4195ff3477430f5d0f5  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_resnet8_WS_PE8.json
+f156599efc67100681c9efb4ede82d42  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_traffic_sign_net_IS_PE8.json
+fc0d58cb81d9888e1d4592699b3fca4a  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_traffic_sign_net_OS_PE8.json
+5c1f056112b437d09f3478025458a313  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_traffic_sign_net_WS_PE8.json
+73cd91eb610c7b3288a2402859c3fd63  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_vgg16_IS_PE8.json
+8e4fe62d0a22afa9170419b33503ada1  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_vgg16_OS_PE8.json
+40a846314743062cb259e2fedfb9d913  /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-28/accwidth/pefit_w/pefit_vgg16_WS_PE8.json
+npz blocks: <roots of each acefit json>/<map>/{acepop8,acegate8}/L*_b*.npz (count per map in fw_space_<map>.json)
+end=2026-10-30T15:11:41-04:00 exit=0

@@ -1,0 +1,97 @@
+{
+ "model": "resnet8",
+ "stages": {
+  "gate8": {
+   "job": "1521313",
+   "cpu_seconds": {
+    "IS": 404.0,
+    "OS": 343.0,
+    "WS": 240.0
+   },
+   "states": {
+    "COMPLETED": 3
+   },
+   "nodes": {
+    "speed-20": 1,
+    "speed-21": 1,
+    "speed-22": 1
+   }
+  },
+  "analytical": {
+   "job": "1521314",
+   "cpu_seconds": {
+    "IS": 651.0,
+    "OS": 522.0,
+    "WS": 738.0
+   },
+   "states": {
+    "COMPLETED": 30
+   },
+   "nodes": {
+    "speed-21": 5,
+    "speed-31": 4,
+    "speed-22": 3,
+    "speed-29": 3,
+    "speed-12": 3,
+    "speed-15": 3,
+    "speed-16": 2,
+    "speed-20": 2,
+    "speed-23": 2,
+    "speed-35": 2,
+    "speed-08": 1
+   }
+  },
+  "lib4": {
+   "job": "1521315",
+   "cpu_seconds": {
+    "IS": 121.0,
+    "OS": 115.0,
+    "WS": 115.0
+   },
+   "states": {
+    "COMPLETED": 30
+   },
+   "nodes": {
+    "speed-21": 5,
+    "speed-20": 4,
+    "speed-12": 3,
+    "speed-16": 3,
+    "speed-22": 3,
+    "speed-23": 3,
+    "speed-29": 3,
+    "speed-31": 3,
+    "speed-15": 2,
+    "speed-35": 1
+   }
+  },
+  "routing": {
+   "job": "1521316",
+   "cpu_seconds": {
+    "IS": 226.0,
+    "OS": 202.0,
+    "WS": 329.0
+   },
+   "states": {
+    "COMPLETED": 30
+   },
+   "nodes": {
+    "speed-21": 5,
+    "speed-20": 4,
+    "speed-12": 3,
+    "speed-16": 3,
+    "speed-22": 3,
+    "speed-23": 3,
+    "speed-29": 2,
+    "speed-31": 2,
+    "speed-35": 2,
+    "speed-15": 2,
+    "speed-08": 1
+   }
+  }
+ },
+ "per_dataflow": {
+  "IS": 1402.0,
+  "OS": 1182.0,
+  "WS": 1422.0
+ }
+}

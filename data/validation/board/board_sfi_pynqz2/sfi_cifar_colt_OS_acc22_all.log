@@ -1,0 +1,46 @@
+{
+ "df": "OS",
+ "pe": 8,
+ "pkg": "pkg/board_cifar_colt.npz",
+ "bit": "fv_os_acc22.bit",
+ "seed": 20261028,
+ "n_target": 16519,
+ "backend": "board",
+ "pl_layers": "pass",
+ "acc_bits": 22,
+ "passes": 6664,
+ "edges_per_inference": 507512,
+ "image_pool": 7842,
+ "image_pool_kind": "all",
+ "summary": {
+  "samples": 16519,
+  "failures": 79,
+  "p": 0.004782371814274472,
+  "p_cp95": [
+   0.0037880227236209117,
+   0.005956749243346911
+  ],
+  "space_bitcycles": 1234269184,
+  "fail_bitcycles_per_inference": 5902734.156789152,
+  "fail_bitcycles_per_inference_cp95": [
+   4675439.71605704,
+   7352232.027878409
+  ],
+  "per_register": {
+   "input": {
+    "samples": 3411,
+    "failures": 0
+   },
+   "weight": {
+    "samples": 3478,
+    "failures": 0
+   },
+   "partial_sum": {
+    "samples": 9630,
+    "failures": 79
+   }
+  },
+  "seconds": 45017.97359728813,
+  "seconds_per_sample": 2.7252238995876343
+ }
+}

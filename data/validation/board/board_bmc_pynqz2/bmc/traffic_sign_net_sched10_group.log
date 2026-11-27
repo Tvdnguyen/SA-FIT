@@ -1,0 +1,41 @@
+{
+ "mode": "group",
+ "df": "IS",
+ "pe": 8,
+ "pkg": "pkg/board_traffic_sign_net.npz",
+ "bit": "fv_is_acc19.bit",
+ "acc_bits": 19,
+ "schedule": "3:2,4:2",
+ "hset": "",
+ "seed": 101,
+ "n_target": 8000,
+ "passes": 1648,
+ "image_pool": 11394,
+ "space_bitcycles": 47380480,
+ "full_space_bitcycles": 194539520,
+ "rows_from": "",
+ "samples": 8000,
+ "failures": 6,
+ "changed": 5046,
+ "F": 35535.36,
+ "F_cp95": [
+  13043.132142965045,
+  77311.39654194366
+ ],
+ "per_register": {
+  "input": {
+   "samples": 1805,
+   "failures": 1
+  },
+  "weight": {
+   "samples": 1816,
+   "failures": 0
+  },
+  "partial_sum": {
+   "samples": 4379,
+   "failures": 5
+  }
+ },
+ "board_passes": 8000,
+ "seconds": 804.4740281105042
+}

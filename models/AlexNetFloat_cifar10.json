@@ -1,0 +1,41 @@
+{
+ "model_module": "phase2.models.alexnet_float:AlexNetFloat",
+ "dataset": "cifar10",
+ "test_acc": 0.7758,
+ "test_images": 10000,
+ "normalize": true,
+ "mean": [
+  0.4914,
+  0.4822,
+  0.4465
+ ],
+ "std": [
+  0.247,
+  0.2435,
+  0.2616
+ ],
+ "input_shape": [
+  3,
+  32,
+  32
+ ],
+ "num_classes": 10,
+ "source": "https://github.com/bearpaw/pytorch-classification/blob/master/models/cifar/alexnet.py",
+ "recipe": {
+  "arch": "alexnet",
+  "epochs": 164,
+  "batch": 128,
+  "optimizer": "SGD(lr 0.1, momentum 0.9, weight decay 0.0005)",
+  "milestones": [
+   81,
+   122
+  ],
+  "gamma": 0.1,
+  "diverged_at_lr": [],
+  "augmentation": "RandomCrop(32, padding 4) + horizontal flip",
+  "inputs": "cifar10 normalization",
+  "seed": 0
+ },
+ "ckpt_path": "/speed-scratch/n_trinh2/SEULine/ckpts/AlexNetFloat_cifar10.pt",
+ "sha256": "237638135bc21008b53b5b9e9c012f24137d54c7eff591354862cbd65401776d"
+}

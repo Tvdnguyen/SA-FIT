@@ -1,0 +1,41 @@
+{
+ "mode": "tmr",
+ "df": "IS",
+ "pe": 8,
+ "pkg": "pkg/board_cifar_colt.npz",
+ "bit": "fv_is_acc19_tmr_cifar_colt.bit",
+ "acc_bits": 19,
+ "schedule": "",
+ "hset": "0,1;0,2;0,0;0,4;0,7",
+ "seed": 113,
+ "n_target": 1000,
+ "passes": 7712,
+ "image_pool": 7842,
+ "space_bitcycles": 275940000,
+ "full_space_bitcycles": 1177344000,
+ "rows_from": "",
+ "samples": 1000,
+ "failures": 0,
+ "changed": 0,
+ "F": 0.0,
+ "F_cp95": [
+  0.0,
+  1016034.2305011136
+ ],
+ "per_register": {
+  "input": {
+   "samples": 231,
+   "failures": 0
+  },
+  "weight": {
+   "samples": 213,
+   "failures": 0
+  },
+  "partial_sum": {
+   "samples": 556,
+   "failures": 0
+  }
+ },
+ "board_passes": 1000,
+ "seconds": 190.78983569145203
+}

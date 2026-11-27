@@ -1,0 +1,4 @@
+slurmstepd: error: _get_joules_task: can't get info from slurmd
+slurmstepd: error: _get_joules_task: can't get info from slurmd
+{"pkg": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-30/mc_pkg_1552111/alexnet/board_alexnet.npz", "df": "WS", "pe": 8, "acc_bits": 19, "mode": "tmr", "seed": 20261110, "task": 2, "ntasks": 4, "n": 5998, "failures": 0, "changed": 0, "space_bitcycles": 427165200, "hset": "2,6;0,2;3,2;0,7;0,3", "schedule": "", "passes": 38640, "image_pool": 7758, "seconds": 33.69336199760437, "rtl_seconds": 24.658733367919922, "chain_seconds": 7.730334997177124, "rtl_passes": 5998}
+slurmstepd: error: _get_joules_task: can't get info from slurmd

@@ -1,0 +1,13 @@
+run_date=2026-11-03 job=1559296_1 node=speed-31 net=traffic_sign_net df=IS
+phase1_commit=60321e0982fb578c0ef5c77e1860ff8f251b1b08 code=/speed-scratch/n_trinh2/mc_campaign/code_v4
+de36ab50f6c636feff72e1196b21b2a0  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/board_chain.py
+bede95f1971d09249de0450caf26cb76  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_bmc.py
+836152a7b0b247e4cf0f9f0b6eed38fa  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_gemm.py
+08599447480db8371bd8c3ed5d02056e  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_pack.py
+24ebcd076d473835b35aaa27fe7a1ffd  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_replay.py
+449fbf09cb0ef9727adebd1463d0c231  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_sfi.py
+55959fbb8f0f4ed0dd033584c7544a49  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/fv_tb.py
+70a2633d42cbfa6ad3b1ec19e97e6f52  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/make_check_program.py
+b8a039f7da23ad60f8550f96044dff58  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/host/make_replay_set.py
+8fa18e49018c4dfc49f510718c3caca5  /speed-scratch/n_trinh2/mc_campaign/code_v4/fpga_validation/mc/fv_mc.py
+83f8a757bee348cefc0a9c389a82bec1  /speed-scratch/n_trinh2/SEULine/runs/2026-10-23/board_1515306/traffic_sign_net/board_traffic_sign_net.npz

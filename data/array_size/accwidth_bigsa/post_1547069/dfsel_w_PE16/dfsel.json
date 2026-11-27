@@ -1,0 +1,239 @@
+{
+ "rate": 10.0,
+ "fclk": 100000000.0,
+ "selected": {
+  "alexnet": "IS",
+  "cifar_colt": "IS",
+  "kws_cnn": "WS",
+  "lenet5": "WS",
+  "resnet8": "WS",
+  "traffic_sign_net": "WS",
+  "vgg16": "IS"
+ },
+ "maps": {
+  "lenet5": {
+   "IS": {
+    "n_run": 9516,
+    "fit_sa": 8.469992841368166e-05,
+    "fit_f": 8.060045187845947e-08,
+    "lo": 6.865974062187472e-08,
+    "hi": 9.305120287654945e-08,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_lenet5_pe16/acefit_lenet5_IS_PE16.json"
+   },
+   "OS": {
+    "n_run": 7620,
+    "fit_sa": 0.00026972606061716333,
+    "fit_f": 2.0553125819027846e-07,
+    "lo": 1.7836877142229457e-07,
+    "hi": 2.3412888120047344e-07,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_lenet5_pe16/acefit_lenet5_OS_PE16.json"
+   },
+   "WS": {
+    "n_run": 8694,
+    "fit_sa": 9.817911687338447e-05,
+    "fit_f": 8.535692420972046e-08,
+    "lo": 7.083097503037304e-08,
+    "hi": 1.0077271106220816e-07,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_lenet5_pe16/acefit_lenet5_WS_PE16.json"
+   }
+  },
+  "kws_cnn": {
+   "IS": {
+    "n_run": 26904,
+    "fit_sa": 0.002752669933636419,
+    "fit_f": 7.405783189455422e-06,
+    "lo": 6.823191653008722e-06,
+    "hi": 8.0290553392819e-06,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_kws_cnn_pe16/acefit_kws_cnn_IS_PE16.json"
+   },
+   "OS": {
+    "n_run": 19872,
+    "fit_sa": 0.006682047185392989,
+    "fit_f": 1.327856416681295e-05,
+    "lo": 1.234207506207848e-05,
+    "hi": 1.4273742795576812e-05,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_kws_cnn_pe16/acefit_kws_cnn_OS_PE16.json"
+   },
+   "WS": {
+    "n_run": 20808,
+    "fit_sa": 0.003368227097671885,
+    "fit_f": 7.008606944835658e-06,
+    "lo": 6.46151773544351e-06,
+    "hi": 7.573271401682471e-06,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_kws_cnn_pe16/acefit_kws_cnn_WS_PE16.json"
+   }
+  },
+  "cifar_colt": {
+   "IS": {
+    "n_run": 262816,
+    "fit_sa": 0.0013459520959882565,
+    "fit_f": 3.537377460592496e-05,
+    "lo": 3.412922178646092e-05,
+    "hi": 3.6608258553418495e-05,
+    "feasible": true,
+    "critical_layer": 3,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_cifar_colt_pe16/acefit_cifar_colt_IS_PE16.json"
+   },
+   "OS": {
+    "n_run": 253696,
+    "fit_sa": 0.002498049299699572,
+    "fit_f": 6.337451151365826e-05,
+    "lo": 6.13179231224767e-05,
+    "hi": 6.539824096355515e-05,
+    "feasible": true,
+    "critical_layer": 3,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_cifar_colt_pe16/acefit_cifar_colt_OS_PE16.json"
+   },
+   "WS": {
+    "n_run": 326160,
+    "fit_sa": 0.0011812559423955433,
+    "fit_f": 3.852784381717304e-05,
+    "lo": 3.5505275303909416e-05,
+    "hi": 4.152336196476173e-05,
+    "feasible": true,
+    "critical_layer": 3,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_cifar_colt_pe16/acefit_cifar_colt_WS_PE16.json"
+   }
+  },
+  "traffic_sign_net": {
+   "IS": {
+    "n_run": 35160,
+    "fit_sa": 0.0008301279443864433,
+    "fit_f": 2.918729852462735e-06,
+    "lo": 2.6849781481057716e-06,
+    "hi": 3.1679483763387496e-06,
+    "feasible": true,
+    "critical_layer": 2,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_traffic_sign_net_pe16/acefit_traffic_sign_net_IS_PE16.json"
+   },
+   "OS": {
+    "n_run": 33536,
+    "fit_sa": 0.001986933713677997,
+    "fit_f": 6.663380902190531e-06,
+    "lo": 6.128488926562456e-06,
+    "hi": 7.218486340427162e-06,
+    "feasible": true,
+    "critical_layer": 2,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_traffic_sign_net_pe16/acefit_traffic_sign_net_OS_PE16.json"
+   },
+   "WS": {
+    "n_run": 34584,
+    "fit_sa": 0.000815700161286309,
+    "fit_f": 2.821017437792571e-06,
+    "lo": 2.5671377066750765e-06,
+    "hi": 3.063231582310582e-06,
+    "feasible": true,
+    "critical_layer": 2,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_traffic_sign_net_pe16/acefit_traffic_sign_net_WS_PE16.json"
+   }
+  },
+  "alexnet": {
+   "IS": {
+    "n_run": 238752,
+    "fit_sa": 0.0022646184615620567,
+    "fit_f": 5.4068218693486414e-05,
+    "lo": 5.1768132016475466e-05,
+    "hi": 5.6398586633931303e-05,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_alexnet_pe16/acefit_alexnet_IS_PE16.json"
+   },
+   "OS": {
+    "n_run": 238848,
+    "fit_sa": 0.004113493596611665,
+    "fit_f": 9.824997185635029e-05,
+    "lo": 9.449672341915039e-05,
+    "hi": 0.00010221754706430648,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_alexnet_pe16/acefit_alexnet_OS_PE16.json"
+   },
+   "WS": {
+    "n_run": 367632,
+    "fit_sa": 0.0014276845421913552,
+    "fit_f": 5.2486252361489235e-05,
+    "lo": 4.943886303287858e-05,
+    "hi": 5.534779670859793e-05,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_alexnet_pe16/acefit_alexnet_WS_PE16.json"
+   }
+  },
+  "resnet8": {
+   "IS": {
+    "n_run": 111784,
+    "fit_sa": 0.000962066491732954,
+    "fit_f": 1.0754364071187652e-05,
+    "lo": 9.86251980020225e-06,
+    "hi": 1.1667881412229311e-05,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_resnet8_pe16/acefit_resnet8_IS_PE16.json"
+   },
+   "OS": {
+    "n_run": 89376,
+    "fit_sa": 0.0018319275193422375,
+    "fit_f": 1.6373035396873184e-05,
+    "lo": 1.4932051281526597e-05,
+    "hi": 1.7783282673313334e-05,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_resnet8_pe16/acefit_resnet8_OS_PE16.json"
+   },
+   "WS": {
+    "n_run": 73860,
+    "fit_sa": 0.0013820982512076582,
+    "fit_f": 1.0208177683419764e-05,
+    "lo": 9.378454305117965e-06,
+    "hi": 1.1040873094324672e-05,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_resnet8_pe16/acefit_resnet8_WS_PE16.json"
+   }
+  },
+  "vgg16": {
+   "IS": {
+    "n_run": 2385216,
+    "fit_sa": 0.00017635261683365033,
+    "fit_f": 4.206390833134921e-05,
+    "lo": 3.55913820204629e-05,
+    "hi": 4.876371919744153e-05,
+    "feasible": true,
+    "critical_layer": 6,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_vgg16_pe16/acefit_vgg16_IS_PE16.json"
+   },
+   "OS": {
+    "n_run": 2387456,
+    "fit_sa": 0.00025698258319429255,
+    "fit_f": 6.13534610142713e-05,
+    "lo": 5.324397553236738e-05,
+    "hi": 7.06510493350415e-05,
+    "feasible": true,
+    "critical_layer": 3,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_vgg16_pe16/acefit_vgg16_OS_PE16.json"
+   },
+   "WS": {
+    "n_run": 3288096,
+    "fit_sa": 0.00011374990918570312,
+    "fit_f": 3.7402062139387364e-05,
+    "lo": 3.185942445504965e-05,
+    "hi": 4.3612648612453686e-05,
+    "feasible": true,
+    "critical_layer": 6,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/post_1547069/acefit_w_vgg16_pe16/acefit_vgg16_WS_PE16.json"
+   }
+  }
+ }
+}

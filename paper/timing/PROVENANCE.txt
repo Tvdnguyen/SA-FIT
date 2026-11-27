@@ -1,0 +1,32 @@
+Timing frame for Table VIII of the paper, run on 2026-11-06 (Speed, partition ps, --constraint=speed1 for every timed job).
+CPU: Intel Xeon Gold 6130 @ 2.10GHz, one Slurm CPU, one thread (OMP/MKL/OpenBLAS = 1; ENFOR-SA --th_inter 1 --th_intra 1; ONNX Runtime intra/inter = 1).
+
+Source trees (read only; no __pycache__ written, PYTHONDONTWRITEBYTECODE=1):
+  SEULine repo_dev30 commit bc501609ad6dcc970410c50324cf8cf02fea8f9a
+  Framework_thesis commit 60321e0982fb578c0ef5c77e1860ff8f251b1b08
+  RTL Monte Carlo code /speed-scratch/n_trinh2/mc_campaign/code_v4 (fv_mc.py), PE RTL Framework_thesis/phase1_fault_library/rtl/pe
+Downloaded code, each in its own directory under code/:
+  code/enfor/ENFOR-SA 65a670c1c8fa75a27f315da35cc0d006a6831bea 2026-05-28
+  code/sfi4nn/sfi4nn 08171a08df161d30b7013351ad593e1b53b66f9e 2026-03-10
+  code/scalesim/scale-sim-v2 9f98c4371055a54c75209c2e02b640b897550532 2025-12-17
+Envs: envs/enfor (python 3.10, torch 2.5.1+cpu, torchvision 0.20.1), envs/sfi (python 3.11, torch 2.4.0+cpu, onnxruntime 1.19.0, onnx 1.16.2, brevitas 0.10.2, scalesim), envs/vlt (Verilator 5.054 conda-forge, compiled output built with /usr/bin/g++ 11.5).
+ENFOR-SA: prebuilt objects of the repository moved aside, VMesh rebuilt from the repository's verilated C++ with -O3 -fPIC (scripts/enfor_build.sh).
+
+Jobs:
+  1565707 cancelled setup (wrong pins); 1565709 setup; 1565798 ENFOR-SA build and test_gemmini
+  1565715 Stage 2 n=400 LeNet-5; 1565884 Stage 2 n=400 AlexNet (T-maps path fixed; first attempt of AlexNet in 1565715/1565716 failed)
+  1565716 Stage 2 n=16,500 LeNet-5 OS; 1565885 Stage 2 n=16,500 AlexNet OS
+  1565995 Stage 2 n=400 LeNet-5 and AlexNet at 16x16 and 32x32
+  1566138, 1566194 Stage 2 n=400 COLT, TSN, KWS, ResNet-8, VGG-16 at 8x8
+  1565761 RTL reference, Icarus 12.0, 7 nets x 3 dataflows, 32-bit, about 4,000 upsets each
+  1565922/1565950/1565952/1565956 Verilator builds; 1565957 same upsets on Verilator; 1565988 builds 16x16, 32x32; 1566029 Verilator at 16x16, 32x32
+  1566103 builds W=19; 1566104 Monte Carlo replication on Verilator, W=19, six networks
+  1565807 ENFOR-SA one thread: native ResNet18 (nine layers), adapter LeNet-5 and AlexNet; 1565846 native ResNet18, 16 threads
+  1565854 first adapter campaign (superseded: tasks raced on one fault-list file, tags collided); 1566088 adapter campaign, published design and batch size 1
+  1565808 SFI4NN failed (pkg_resources); 1565834 fix; 1565835 SFI4NN LeNet weights, activations, AlexNet weights
+  1565838 SCALE-Sim v2 LeNet-5, AlexNet x OS WS IS; 1565947 software inference floor
+Analysis outputs: results/*.json, logs/an*-*.out
+  1566215 RTL Icarus, the five OS configurations that the 4,000-upset runs of 1565761 could not finish (about 400 upsets each; 1565761 tasks 9, 12, 15, 18 cancelled); 1566313 same upsets on Verilator
+  1566088 replaces 1565854 (fault list written atomically, tags per batch size); 1566228/1566229 ENFOR-SA 16x16; 1566213 mesh builds 16x16, 32x32; 1566263/1566264 ENFOR-SA 32x32; 1566298/1566299 ENFOR-SA VGG-16
+  1566418 first aggregation; 1566661 final aggregation: logs/final-1566661.out, results/stage2_summary.json, stage2all.json, stage2big_1565995.json, rtl_summary_*.json, mcv_summary_1566104.json, enfor_summary_1566088.json, frameb.json
+Frame numbers use: Stage 2 CPU of tonight (n = 400 per layer, projected as paper_timing.py), Stage 1 and sizing of the paper (papertiming_1521331, w_time.py), bootstrap standard errors of runs/2026-10-30/mc_fw_space_1553044, Monte Carlo counts of runs/2026-10-30/mc_agg_final/mc.md.

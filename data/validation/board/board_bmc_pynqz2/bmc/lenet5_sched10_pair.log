@@ -1,0 +1,41 @@
+{
+ "mode": "pair",
+ "df": "WS",
+ "pe": 8,
+ "pkg": "pkg/board_lenet5.npz",
+ "bit": "fv_ws_acc19.bit",
+ "acc_bits": 19,
+ "schedule": "4:1",
+ "hset": "",
+ "seed": 0,
+ "n_target": 20,
+ "passes": 741,
+ "image_pool": 9901,
+ "space_bitcycles": 0,
+ "full_space_bitcycles": 37000320,
+ "rows_from": "out/sfi_lenet5_WS_acc19_all.json,out/bmc/lenet5_sched10_group.json",
+ "samples": 20,
+ "failures": 0,
+ "changed": 0,
+ "F": 0.0,
+ "F_cp95": [
+  0.0,
+  0.0
+ ],
+ "per_register": {
+  "input": {
+   "samples": 0,
+   "failures": 0
+  },
+  "weight": {
+   "samples": 0,
+   "failures": 0
+  },
+  "partial_sum": {
+   "samples": 20,
+   "failures": 0
+  }
+ },
+ "board_passes": 60,
+ "seconds": 0.9348795413970947
+}

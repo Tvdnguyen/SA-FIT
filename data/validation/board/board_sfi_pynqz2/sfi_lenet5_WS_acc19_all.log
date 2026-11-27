@@ -1,0 +1,46 @@
+{
+ "df": "WS",
+ "pe": 8,
+ "pkg": "pkg/board_lenet5.npz",
+ "bit": "fv_ws_acc19.bit",
+ "seed": 20261028,
+ "n_target": 16519,
+ "backend": "board",
+ "pl_layers": "pass",
+ "acc_bits": 19,
+ "passes": 741,
+ "edges_per_inference": 16518,
+ "image_pool": 9901,
+ "image_pool_kind": "all",
+ "summary": {
+  "samples": 16519,
+  "failures": 3,
+  "p": 0.0001816090562382711,
+  "p_cp95": [
+   3.7453719454572654e-05,
+   0.0005306460880693858
+  ],
+  "space_bitcycles": 37000320,
+  "fail_bitcycles_per_inference": 6719.5931957140265,
+  "fail_bitcycles_per_inference_cp95": [
+   1385.7996050094137,
+   19634.075065315457
+  ],
+  "per_register": {
+   "input": {
+    "samples": 3712,
+    "failures": 0
+   },
+   "weight": {
+    "samples": 3762,
+    "failures": 0
+   },
+   "partial_sum": {
+    "samples": 9045,
+    "failures": 3
+   }
+  },
+  "seconds": 2980.8535616397858,
+  "seconds_per_sample": 0.18045000070463016
+ }
+}

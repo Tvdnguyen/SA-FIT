@@ -1,0 +1,125 @@
+{
+ "model": "vgg16",
+ "stages": {
+  "gate8": {
+   "job": "1521323",
+   "cpu_seconds": {
+    "IS": 7673.0,
+    "OS": 11078.0,
+    "WS": 17455.0
+   },
+   "states": {
+    "COMPLETED": 3
+   },
+   "nodes": {
+    "speed-22": 1,
+    "speed-23": 1,
+    "speed-29": 1
+   }
+  },
+  "analytical": {
+   "job": "1521324",
+   "cpu_seconds": {
+    "IS": 45838.0,
+    "OS": 24569.0,
+    "WS": 34062.0
+   },
+   "states": {
+    "COMPLETED": 48
+   },
+   "nodes": {
+    "speed-29": 3,
+    "speed-21": 3,
+    "speed-22": 3,
+    "speed-23": 3,
+    "speed-34": 2,
+    "speed-08": 3,
+    "speed-12": 2,
+    "speed-15": 3,
+    "speed-16": 3,
+    "speed-20": 2,
+    "speed-32": 3,
+    "speed-33": 3,
+    "speed-35": 1,
+    "speed-31": 3,
+    "speed-09": 2,
+    "speed-10": 2,
+    "speed-11": 2,
+    "speed-24": 2,
+    "speed-30": 2,
+    "speed-36": 1
+   }
+  },
+  "lib4": {
+   "job": "1521325",
+   "cpu_seconds": {
+    "IS": 2314.0,
+    "OS": 1956.0,
+    "WS": 2082.0
+   },
+   "states": {
+    "COMPLETED": 48
+   },
+   "nodes": {
+    "speed-15": 3,
+    "speed-23": 2,
+    "speed-29": 2,
+    "speed-32": 3,
+    "speed-34": 2,
+    "speed-08": 3,
+    "speed-16": 3,
+    "speed-20": 2,
+    "speed-22": 3,
+    "speed-33": 3,
+    "speed-35": 1,
+    "speed-12": 2,
+    "speed-31": 4,
+    "speed-09": 3,
+    "speed-10": 2,
+    "speed-11": 2,
+    "speed-24": 2,
+    "speed-30": 2,
+    "speed-36": 2,
+    "speed-21": 2
+   }
+  },
+  "routing": {
+   "job": "1521326",
+   "cpu_seconds": {
+    "IS": 8661.0,
+    "OS": 5435.0,
+    "WS": 8798.0
+   },
+   "states": {
+    "COMPLETED": 48
+   },
+   "nodes": {
+    "speed-15": 3,
+    "speed-32": 3,
+    "speed-08": 3,
+    "speed-12": 2,
+    "speed-16": 3,
+    "speed-20": 2,
+    "speed-22": 3,
+    "speed-23": 2,
+    "speed-29": 2,
+    "speed-33": 3,
+    "speed-34": 2,
+    "speed-35": 1,
+    "speed-31": 3,
+    "speed-09": 3,
+    "speed-10": 2,
+    "speed-11": 2,
+    "speed-24": 2,
+    "speed-30": 2,
+    "speed-36": 2,
+    "speed-21": 3
+   }
+  }
+ },
+ "per_dataflow": {
+  "IS": 64486.0,
+  "OS": 43038.0,
+  "WS": 62397.0
+ }
+}

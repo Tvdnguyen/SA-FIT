@@ -1,0 +1,46 @@
+{
+ "df": "OS",
+ "pe": 8,
+ "pkg": "pkg/board_kws_cnn.npz",
+ "bit": "fv_os.bit",
+ "seed": 20261028,
+ "n_target": 16519,
+ "backend": "board",
+ "pl_layers": "pass",
+ "acc_bits": 32,
+ "passes": 796,
+ "edges_per_inference": 58756,
+ "image_pool": 4365,
+ "image_pool_kind": "all",
+ "summary": {
+  "samples": 16519,
+  "failures": 265,
+  "p": 0.016042133301047277,
+  "p_cp95": [
+   0.014181531337699976,
+   0.018075832608862835
+  ],
+  "space_bitcycles": 180498432,
+  "fail_bitcycles_per_inference": 2895579.9067740175,
+  "fail_bitcycles_per_inference_cp95": [
+   2559744.1698137084,
+   3262659.442994211
+  ],
+  "per_register": {
+   "input": {
+    "samples": 2721,
+    "failures": 1
+   },
+   "weight": {
+    "samples": 2716,
+    "failures": 0
+   },
+   "partial_sum": {
+    "samples": 11082,
+    "failures": 264
+   }
+  },
+  "seconds": 5878.067385673523,
+  "seconds_per_sample": 0.35583675680571
+ }
+}

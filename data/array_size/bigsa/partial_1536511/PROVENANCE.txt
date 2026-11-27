@@ -1,0 +1,28 @@
+job=1536511 node=magic date=2026-10-28T17:15:03-04:00
+acefit PE8:
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515059
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515065
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515071
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515077
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515176
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515182
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515286
+acefit PE16:
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515289
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515292
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515295
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532013
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532029
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532057
+acefit PE32:
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515298
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515301
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-23/acefit_1515304
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532090
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532094
+/speed-scratch/n_trinh2/SEULine/runs/2026-10-28/acefit_1532098
+pefit PE8: /speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-27/pefit_1530735
+timing: none
+f0933091d8393af5878f5ba428714c19  /speed-scratch/n_trinh2/paper_build/bigsa/dfsel_pe.py
+dea23da03b3be8ea3d2c402045c55bd6  /speed-scratch/n_trinh2/paper_build/pe_fit.py
+a2c3afd655c2b6b7f3e6fca86c537a32  /speed-scratch/n_trinh2/paper_build/bigsa/bigsa_tables.py

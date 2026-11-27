@@ -1,0 +1,88 @@
+{
+ "df": "IS",
+ "pe": 8,
+ "length": 64,
+ "seed": 203,
+ "upsets": [
+  null,
+  {
+   "pe_r": 2,
+   "pe_c": 6,
+   "reg": 1,
+   "bit": 1,
+   "cycle": 9
+  },
+  null,
+  {
+   "pe_r": 3,
+   "pe_c": 7,
+   "reg": 2,
+   "bit": 11,
+   "cycle": 49
+  },
+  null,
+  {
+   "pe_r": 6,
+   "pe_c": 5,
+   "reg": 2,
+   "bit": 17,
+   "cycle": 24
+  },
+  null,
+  {
+   "pe_r": 2,
+   "pe_c": 4,
+   "reg": 2,
+   "bit": 5,
+   "cycle": 34
+  },
+  null,
+  {
+   "pe_r": 0,
+   "pe_c": 3,
+   "reg": 0,
+   "bit": 4,
+   "cycle": 48
+  },
+  null,
+  {
+   "pe_r": 2,
+   "pe_c": 1,
+   "reg": 0,
+   "bit": 0,
+   "cycle": 75
+  },
+  null,
+  {
+   "pe_r": 1,
+   "pe_c": 3,
+   "reg": 2,
+   "bit": 0,
+   "cycle": 75
+  },
+  null,
+  {
+   "pe_r": 0,
+   "pe_c": 4,
+   "reg": 1,
+   "bit": 7,
+   "cycle": 29
+  },
+  null,
+  {
+   "pe_r": 2,
+   "pe_c": 1,
+   "reg": 2,
+   "bit": 13,
+   "cycle": 63
+  },
+  null,
+  {
+   "pe_r": 5,
+   "pe_c": 6,
+   "reg": 2,
+   "bit": 16,
+   "cycle": 33
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "map": "alexnet_OS",
+ "pe": 32,
+ "n_run": 156416,
+ "fit_bit": 9.09e-05,
+ "roots": [
+  "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/pop/acepop_1532092",
+  "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/pop/acepop_1532093"
+ ],
+ "fit_rel_total": 90.3225184058132,
+ "fit_rel_total_ci95": [
+  87.08129590082643,
+  93.70766235201472
+ ],
+ "fit_abs_total": 0.00821031692308842,
+ "fit_abs_total_ci95": [
+  0.007915689797385123,
+  0.008518026507798138
+ ],
+ "fit_rel_total_library": 64.11043798624269,
+ "fail_bitcycles_per_inference": 14127887.038963677,
+ "register_totals": {
+  "input": 1.0132240731588322,
+  "weight": 0.34758882024859594,
+  "partial_sum": 88.96170551240577
+ },
+ "layer_ranking": [
+  1,
+  2,
+  3,
+  0,
+  4,
+  5
+ ],
+ "layers": [
+  {
+   "layer": 0,
+   "cycles": 3072,
+   "tiles": 24,
+   "gemm_M": 64,
+   "gemm_N": 64,
+   "samples": 16500,
+   "n_ace": 6144000,
+   "n_gate": 24576,
+   "fit_rel_gate": 0.07219639934533552,
+   "ace_bitcycles": 124256256,
+   "fit_rel": 6.763295193614381,
+   "fit_rel_ci95": [
+    6.361723851341467,
+    7.203051740517106
+   ],
+   "fit_abs": 0.0006147835330995472,
+   "fit_abs_ci95": [
+    0.0005782806980869394,
+    0.0006547574032130049
+   ],
+   "ur": 0.07296969696969698,
+   "ur_cp95": [
+    0.06904644393794265,
+    0.07704426153740476
+   ],
+   "fit_rel_unstratified": 6.754535337003421,
+   "fit_rel_library": 5.148748735551118,
+   "share_lib_in_ace": 0.7499393939393939,
+   "fail_bitcycles_per_inference": 1057887.581004387,
+   "registers": {
+    "input": {
+     "n_ace": 1523712,
+     "ace_bitcycles": 12189696,
+     "samples": 4120,
+     "mean_k": 0.007524271844660194,
+     "fit_rel": 0.07329699839511862,
+     "fit_rel_ci95": [
+      0.03783070884909348,
+      0.11585654585034878
+     ],
+     "ur": 0.00412621359223301,
+     "share_lib": 0.795873786407767
+    },
+    "weight": {
+     "n_ace": 1523712,
+     "ace_bitcycles": 12189696,
+     "samples": 4075,
+     "mean_k": 0.018404907975460124,
+     "fit_rel": 0.17928970911610256,
+     "fit_rel_ci95": [
+      0.10996435492454289,
+      0.2629582400369504
+     ],
+     "ur": 0.008098159509202453,
+     "share_lib": 0.7803680981595092
+    },
+    "partial_sum": {
+     "n_ace": 3096576,
+     "ace_bitcycles": 99876864,
+     "samples": 8305,
+     "mean_k": 0.3252257676098736,
+     "fit_rel": 6.51070848610316,
+     "fit_rel_ci95": [
+      6.106088897209596,
+      6.948982117333138
+     ],
+     "ur": 0.13895243829018664,
+     "share_lib": 0.7122215532811559,
+     "n_gate": 24576,
+     "gate_samples": 2000,
+     "gate_mean_k": 0.4595,
+     "gate_fit_rel": 0.07219639934533552,
+     "gate_ur": 0.146
+    }
+   },
+   "second_judge": {
+    "judge": "f2_float_twin_rails",
+    "fit_rel": 23.795118042900956,
+    "samples": 16500,
+    "failing_int8": 1204,
+    "failing_f2": 994,
+    "samples_disagree": 1314,
+    "bits_int8_only": 921,
+    "bits_f2_only": 7974,
+    "gate_samples": 2000,
+    "gate_failing_int8": 292,
+    "gate_failing_f2": 288,
+    "gate_samples_disagree": 317,
+    "gate_bits_int8_only": 179,
+    "gate_bits_f2_only": 2969
+   }
+  },
+  {
+   "layer": 1,
+   "cycles": 19200,
+   "tiles": 150,
+   "gemm_M": 16,
+   "gemm_N": 192,
+   "samples": 16500,
+   "n_ace": 19046400,
+   "n_gate": 76800,
+   "fit_rel_gate": 0.7185761047463175,
+   "ace_bitcycles": 387072000,
+   "fit_rel": 51.24045988452503,
+   "fit_rel_ci95": [
+    48.4030251788223,
+    54.0561088020982
+   ],
+   "fit_abs": 0.004657757803503326,
+   "fit_abs_ci95": [
+    0.004399834988754947,
+    0.004913700290110726
+   ],
+   "ur": 0.09612121212121212,
+   "ur_cp95": [
+    0.09166488603215053,
+    0.10072047886052432
+   ],
+   "fit_rel_unstratified": 51.16725933640827,
+   "fit_rel_library": 37.09236683507676,
+   "share_lib_in_ace": 0.5712727272727273,
+   "fail_bitcycles_per_inference": 8014827.773297867,
+   "registers": {
+    "input": {
+     "n_ace": 4761600,
+     "ace_bitcycles": 38092800,
+     "samples": 4096,
+     "mean_k": 0.012451171875,
+     "fit_rel": 0.37903731076104746,
+     "fit_rel_ci95": [
+      0.21553101984451717,
+      0.572272018207856
+     ],
+     "ur": 0.006103515625,
+     "share_lib": 0.470947265625
+    },
+    "weight": {
+     "n_ace": 4608000,
+     "ace_bitcycles": 36864000,
+     "samples": 4033,
+     "mean_k": 0.004711133151500124,
+     "fit_rel": 0.1387895200114603,
+     "fit_rel_ci95": [
+      0.05113298105685379,
+      0.24836019370471843
+     ],
+     "ur": 0.0029754525167369206,
+     "share_lib": 0.4681378626332755
+    },
+    "partial_sum": {
+     "n_ace": 9676800,
+     "ace_bitcycles": 312115200,
+     "samples": 8371,
+     "mean_k": 0.8082666348106559,
+     "fit_rel": 50.722633053752524,
+     "fit_rel_ci95": [
+      47.84875668858918,
+      53.51488358340432
+     ],
+     "ur": 0.185043602914825,
+     "share_lib": 0.6700513678174651,
+     "n_gate": 76800,
+     "gate_samples": 2000,
+     "gate_mean_k": 1.4635,
+     "gate_fit_rel": 0.7185761047463175,
+     "gate_ur": 0.211
+    }
+   },
+   "second_judge": {
+    "judge": "f2_float_twin_rails",
+    "fit_rel": 119.57728724758358,
+    "samples": 16500,
+    "failing_int8": 1586,
+    "failing_f2": 1522,
+    "samples_disagree": 1725,
+    "bits_int8_only": 1102,
+    "bits_f2_only": 10210,
+    "gate_samples": 2000,
+    "gate_failing_int8": 422,
+    "gate_failing_f2": 420,
+    "gate_samples_disagree": 443,
+    "gate_bits_int8_only": 212,
+    "gate_bits_f2_only": 4386
+   }
+  },
+  {
+   "layer": 2,
+   "cycles": 41472,
+   "tiles": 324,
+   "gemm_M": 4,
+   "gemm_N": 384,
+   "samples": 16500,
+   "n_ace": 9787392,
+   "n_gate": 41472,
+   "fit_rel_gate": 0.28171031096563015,
+   "ace_bitcycles": 205037568,
+   "fit_rel": 18.291920280712436,
+   "fit_rel_ci95": [
+    17.03336297958253,
+    19.561462472857606
+   ],
+   "fit_abs": 0.0016627355535167605,
+   "fit_abs_ci95": [
+    0.001548332694844052,
+    0.0017781369387827564
+   ],
+   "ur": 0.06884848484848485,
+   "ur_cp95": [
+    0.06503109157748199,
+    0.0728186912847526
+   ],
+   "fit_rel_unstratified": 18.3102703466746,
+   "fit_rel_library": 12.417718008169153,
+   "share_lib_in_ace": 0.4964848484848485,
+   "fail_bitcycles_per_inference": 2861149.002627916,
+   "registers": {
+    "input": {
+     "n_ace": 2571264,
+     "ace_bitcycles": 20570112,
+     "samples": 4267,
+     "mean_k": 0.014061401453011484,
+     "fit_rel": 0.2311501083372297,
+     "fit_rel_ci95": [
+      0.1541000722248198,
+      0.3160014606060206
+     ],
+     "ur": 0.009374267635340989,
+     "share_lib": 0.33981720178111086
+    },
+    "weight": {
+     "n_ace": 1990656,
+     "ace_bitcycles": 15925248,
+     "samples": 3413,
+     "mean_k": 0.0020509815411661296,
+     "fit_rel": 0.026102180792320497,
+     "fit_rel_ci95": [
+      0.0037288829703314994,
+      0.06339101049563549
+     ],
+     "ur": 0.0011719894520949312,
+     "share_lib": 0.3316730149428655
+    },
+    "partial_sum": {
+     "n_ace": 5225472,
+     "ace_bitcycles": 168542208,
+     "samples": 8820,
+     "mean_k": 0.53140589569161,
+     "fit_rel": 18.034667991582886,
+     "fit_rel_ci95": [
+      16.761614835164835,
+      19.289833253448677
+     ],
+     "ur": 0.12380952380952381,
+     "share_lib": 0.6360544217687075,
+     "n_gate": 41472,
+     "gate_samples": 2000,
+     "gate_mean_k": 1.0625,
+     "gate_fit_rel": 0.28171031096563015,
+     "gate_ur": 0.139
+    }
+   },
+   "second_judge": {
+    "judge": "f2_float_twin_rails",
+    "fit_rel": 40.8406513265399,
+    "samples": 16500,
+    "failing_int8": 1136,
+    "failing_f2": 1118,
+    "samples_disagree": 1278,
+    "bits_int8_only": 1074,
+    "bits_f2_only": 6931,
+    "gate_samples": 2000,
+    "gate_failing_int8": 278,
+    "gate_failing_f2": 272,
+    "gate_samples_disagree": 301,
+    "gate_bits_int8_only": 266,
+    "gate_bits_f2_only": 3021
+   }
+  },
+  {
+   "layer": 3,
+   "cycles": 55296,
+   "tiles": 432,
+   "gemm_M": 4,
+   "gemm_N": 256,
+   "samples": 16500,
+   "n_ace": 13049856,
+   "n_gate": 55296,
+   "fit_rel_gate": 0.137518821603928,
+   "ace_bitcycles": 273383424,
+   "fit_rel": 10.309676473235827,
+   "fit_rel_ci95": [
+    9.216887063215422,
+    11.44616262015803
+   ],
+   "fit_abs": 0.0009371495914171367,
+   "fit_abs_ci95": [
+    0.0008378150340462819,
+    0.001040456182172365
+   ],
+   "ur": 0.027575757575757576,
+   "ur_cp95": [
+    0.025130406118952245,
+    0.030189481861089162
+   ],
+   "fit_rel_unstratified": 10.31097634280613,
+   "fit_rel_library": 6.885581709615188,
+   "share_lib_in_ace": 0.4289090909090909,
+   "fail_bitcycles_per_inference": 1612598.355237655,
+   "registers": {
+    "input": {
+     "n_ace": 3428352,
+     "ace_bitcycles": 27426816,
+     "samples": 4326,
+     "mean_k": 0.013176144244105409,
+     "fit_rel": 0.2887969291604904,
+     "fit_rel_ci95": [
+      0.16213160935325777,
+      0.45092853851374815
+     ],
+     "ur": 0.0062413314840499305,
+     "share_lib": 0.20827554322699954
+    },
+    "weight": {
+     "n_ace": 2654208,
+     "ace_bitcycles": 21233664,
+     "samples": 3363,
+     "mean_k": 0.0,
+     "fit_rel": 0.0,
+     "fit_rel_ci95": [
+      0.0,
+      0.0
+     ],
+     "ur": 0.0,
+     "share_lib": 0.21171573000297353
+    },
+    "partial_sum": {
+     "n_ace": 6967296,
+     "ace_bitcycles": 224722944,
+     "samples": 8811,
+     "mean_k": 0.22188173873567132,
+     "fit_rel": 10.020879544075337,
+     "fit_rel_ci95": [
+      8.943513169020797,
+      11.139570603792574
+     ],
+     "ur": 0.04857564408126206,
+     "share_lib": 0.62013392350471,
+     "n_gate": 55296,
+     "gate_samples": 2000,
+     "gate_mean_k": 0.389,
+     "gate_fit_rel": 0.137518821603928,
+     "gate_ur": 0.058
+    }
+   },
+   "second_judge": {
+    "judge": "f2_float_twin_rails",
+    "fit_rel": 25.79101272570702,
+    "samples": 16500,
+    "failing_int8": 455,
+    "failing_f2": 450,
+    "samples_disagree": 565,
+    "bits_int8_only": 638,
+    "bits_f2_only": 3655,
+    "gate_samples": 2000,
+    "gate_failing_int8": 116,
+    "gate_failing_f2": 126,
+    "gate_samples_disagree": 144,
+    "gate_bits_int8_only": 159,
+    "gate_bits_f2_only": 1456
+   }
+  },
+  {
+   "layer": 4,
+   "cycles": 36864,
+   "tiles": 288,
+   "gemm_M": 4,
+   "gemm_N": 256,
+   "samples": 16500,
+   "n_ace": 8699904,
+   "n_gate": 36864,
+   "fit_rel_gate": 0.04890343698854337,
+   "ace_bitcycles": 182255616,
+   "fit_rel": 3.629980736877007,
+   "fit_rel_ci95": [
+    3.1172992423961903,
+    4.130064290162171
+   ],
+   "fit_abs": 0.00032996524898211996,
+   "fit_abs_ci95": [
+    0.0002833625011338137,
+    0.00037542284397574133
+   ],
+   "ur": 0.01818181818181818,
+   "ur_cp95": [
+    0.016198151226479975,
+    0.02033780995731832
+   ],
+   "fit_rel_unstratified": 3.642311560779646,
+   "fit_rel_library": 2.516092706754111,
+   "share_lib_in_ace": 0.43387878787878786,
+   "fail_bitcycles_per_inference": 567787.066939354,
+   "registers": {
+    "input": {
+     "n_ace": 2285568,
+     "ace_bitcycles": 18284544,
+     "samples": 4340,
+     "mean_k": 0.0027649769585253456,
+     "fit_rel": 0.04040215104044891,
+     "fit_rel_ci95": [
+      0.01683422960018705,
+      0.07070376432078561
+     ],
+     "ur": 0.002304147465437788,
+     "share_lib": 0.22327188940092166
+    },
+    "weight": {
+     "n_ace": 1769472,
+     "ace_bitcycles": 14155776,
+     "samples": 3320,
+     "mean_k": 0.00030120481927710846,
+     "fit_rel": 0.0034074103287125594,
+     "fit_rel_ci95": [
+      0.0,
+      0.010222230986137677
+     ],
+     "ur": 0.00030120481927710846,
+     "share_lib": 0.2177710843373494
+    },
+    "partial_sum": {
+     "n_ace": 4644864,
+     "ace_bitcycles": 149815296,
+     "samples": 8840,
+     "mean_k": 0.11911764705882352,
+     "fit_rel": 3.586171175507846,
+     "fit_rel_ci95": [
+      3.0735998370744495,
+      4.0866408528411995
+     ],
+     "ur": 0.032692307692307694,
+     "share_lib": 0.6184389140271493,
+     "n_gate": 36864,
+     "gate_samples": 2000,
+     "gate_mean_k": 0.2075,
+     "gate_fit_rel": 0.04890343698854337,
+     "gate_ur": 0.033
+    }
+   },
+   "second_judge": {
+    "judge": "f2_float_twin_rails",
+    "fit_rel": 8.674149643944194,
+    "samples": 16500,
+    "failing_int8": 300,
+    "failing_f2": 264,
+    "samples_disagree": 385,
+    "bits_int8_only": 500,
+    "bits_f2_only": 1980,
+    "gate_samples": 2000,
+    "gate_failing_int8": 66,
+    "gate_failing_f2": 66,
+    "gate_samples_disagree": 86,
+    "gate_bits_int8_only": 151,
+    "gate_bits_f2_only": 767
+   }
+  },
+  {
+   "layer": 5,
+   "cycles": 512,
+   "tiles": 4,
+   "gemm_M": 1,
+   "gemm_N": 10,
+   "samples": 16500,
+   "n_ace": 7344,
+   "n_gate": 40,
+   "fit_rel_gate": 0.0012445018412438626,
+   "ace_bitcycles": 180992,
+   "fit_rel": 0.08718583684851569,
+   "fit_rel_ci95": [
+    0.0858513987745525,
+    0.0884541796656331
+   ],
+   "fit_abs": 7.925192569530076e-06,
+   "fit_abs_ci95": [
+    7.803892148606823e-06,
+    8.040484931606048e-06
+   ],
+   "ur": 0.6781818181818182,
+   "ur_cp95": [
+    0.6709922984829766,
+    0.6853084808179617
+   ],
+   "fit_rel_unstratified": 0.08819339337524178,
+   "fit_rel_library": 0.04992999107635423,
+   "share_lib_in_ace": 0.6384242424242424,
+   "fail_bitcycles_per_inference": 13637.25985649743,
+   "registers": {
+    "input": {
+     "n_ace": 2304,
+     "ace_bitcycles": 18432,
+     "samples": 5041,
+     "mean_k": 0.03669906764530847,
+     "fit_rel": 0.0005405754644971787,
+     "fit_rel_ci95": [
+      0.0004441484897490334,
+      0.0006399244687831468
+     ],
+     "ur": 0.02876413410037691,
+     "share_lib": 0.8561793294981155
+    },
+    "weight": {
+     "n_ace": 0,
+     "ace_bitcycles": 0,
+     "samples": 0,
+     "mean_k": 0.0,
+     "fit_rel": 0.0,
+     "fit_rel_ci95": [
+      0.0,
+      0.0
+     ],
+     "ur": 0.0,
+     "share_lib": 0.0
+    },
+    "partial_sum": {
+     "n_ace": 5040,
+     "ace_bitcycles": 162560,
+     "samples": 11459,
+     "mean_k": 2.6504057945719524,
+     "fit_rel": 0.08664526138401851,
+     "fit_rel_ci95": [
+      0.08530425577881942,
+      0.08789019824263564
+     ],
+     "ur": 0.9638711929487739,
+     "share_lib": 0.5426302469674492,
+     "n_gate": 40,
+     "gate_samples": 2000,
+     "gate_mean_k": 4.8665,
+     "gate_fit_rel": 0.0012445018412438626,
+     "gate_ur": 0.9995
+    }
+   },
+   "second_judge": {
+    "judge": "f2_float_twin_rails",
+    "fit_rel": 0.2134351323789682,
+    "samples": 16500,
+    "failing_int8": 11190,
+    "failing_f2": 10795,
+    "samples_disagree": 11270,
+    "bits_int8_only": 7131,
+    "bits_f2_only": 51211,
+    "gate_samples": 2000,
+    "gate_failing_int8": 1999,
+    "gate_failing_f2": 2000,
+    "gate_samples_disagree": 2000,
+    "gate_bits_int8_only": 282,
+    "gate_bits_f2_only": 18260
+   }
+  }
+ ],
+ "fit_rel_total_second_judge": 218.89165411905464
+}

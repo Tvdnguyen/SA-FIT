@@ -1,0 +1,3 @@
+date 2026-10-30T15:12:44 protected designs, code /speed-scratch/n_trinh2/mc_campaign/code_v3, 57f60c43164eca4801cc5d45d651af78  prot_sched.txt e5e81c374ebbbeef3f94800c0374b52d  prot_tmr.txt 
+2026-10-30T15:27:57 resnet8 shards of this root moved to resnet8_SUPERSEDED_consumer_rail: package exported with avgpool-rail consumer, whereas Stage 2 judged resnet8 with avgpool-rail input range 24.77621841430664 (fix_campaign2.sh, accwidth.sbatch)
+2026-10-30T15:28:35 resnet8 rerun with the input-rail package (job 1553197): r8_sched.txt f379238067a802fdd093982693280820

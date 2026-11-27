@@ -1,0 +1,26 @@
+{
+ "model": "resnet8",
+ "seed": 20260625,
+ "n_calib": 512,
+ "dataset_split": "train",
+ "dataset_name": "cifar10",
+ "pool_input_range": {
+  "pool": 24.77621841430664
+ },
+ "layers_through_pool": {
+  "7": {
+   "pool": "pool",
+   "consumer_A": [
+    4.91498327255249
+   ]
+  },
+  "8": {
+   "pool": "pool",
+   "consumer_A": [
+    4.91498327255249
+   ]
+  }
+ },
+ "A_max_rel_err": 2.017487175338398e-07,
+ "calib": "/speed-scratch/n_trinh2/Framework_thesis/runs/calib/resnet8.calib.json"
+}

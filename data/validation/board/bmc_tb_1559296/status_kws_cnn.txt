@@ -1,0 +1,6 @@
+kws_cnn_group_3_1_4_1 exit=0
+kws_cnn_group_2_1_3_1_4_1 exit=0
+kws_cnn_group_4_1_3_2_4_4_2_2_1_4 exit=0
+kws_cnn_sched_3_1_4_1 exit=0
+kws_cnn_sched_2_1_3_1_4_1 exit=0
+kws_cnn_tmr_4_1_3_2_4_4_2_2_1_4 exit=0

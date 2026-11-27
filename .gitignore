@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.vcd
+a.out
+tmp_workers/
+data/stage2_samples/pop/
+models/checkpoints/

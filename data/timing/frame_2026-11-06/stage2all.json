@@ -1,0 +1,233 @@
+{
+ "lenet5_WS": {
+  "layers": 5,
+  "s": 1240.85,
+  "s_no_setup": 1127.7499999999998,
+  "paper_s": 1484.3,
+  "ratio": 0.8359832917873745,
+  "bits": 1133840,
+  "ms_per_bit": 1.094378395540817,
+  "ms_per_bit_no_setup": 0.9946288717984899,
+  "paper_ms_per_bit": 1.3090912298031467
+ },
+ "lenet5_IS": {
+  "layers": 5,
+  "s": 1278.5500000000002,
+  "s_no_setup": 1198.75,
+  "paper_s": 1630.6,
+  "ratio": 0.7840978780816878,
+  "bits": 1503800,
+  "ms_per_bit": 0.8502127942545553,
+  "ms_per_bit_no_setup": 0.7971472270248703,
+  "paper_ms_per_bit": 1.084319723367469
+ },
+ "lenet5_OS": {
+  "layers": 5,
+  "s": 1695.3999999999996,
+  "s_no_setup": 1583.0,
+  "paper_s": 2031.4,
+  "ratio": 0.8345968297725704,
+  "bits": 2028824,
+  "ms_per_bit": 0.8356565182588531,
+  "ms_per_bit_no_setup": 0.780254965438106,
+  "paper_ms_per_bit": 1.001269701068205
+ },
+ "cifar_colt_WS": {
+  "layers": 5,
+  "s": 3158.9000000000005,
+  "s_no_setup": 2964.0,
+  "paper_s": 3519.0,
+  "ratio": 0.8976697925547032,
+  "bits": 1221104,
+  "ms_per_bit": 2.586921343309006,
+  "ms_per_bit_no_setup": 2.427311678612141,
+  "paper_ms_per_bit": 2.8818184200526735
+ },
+ "cifar_colt_IS": {
+  "layers": 5,
+  "s": 3311.2250000000004,
+  "s_no_setup": 3113.125,
+  "paper_s": 3508.6,
+  "ratio": 0.9437453685230578,
+  "bits": 1485512,
+  "ms_per_bit": 2.2290126232571668,
+  "ms_per_bit_no_setup": 2.0956579280409717,
+  "paper_ms_per_bit": 2.3618792712546246
+ },
+ "cifar_colt_OS": {
+  "layers": 5,
+  "s": 3791.7749999999996,
+  "s_no_setup": 3598.875,
+  "paper_s": 4161.6,
+  "ratio": 0.9111339388696653,
+  "bits": 1956920,
+  "ms_per_bit": 1.9376239192199984,
+  "ms_per_bit_no_setup": 1.8390506510230362,
+  "paper_ms_per_bit": 2.1266071173067886
+ },
+ "traffic_sign_net_WS": {
+  "layers": 5,
+  "s": 2644.3,
+  "s_no_setup": 2104.0,
+  "paper_s": 2712.4,
+  "ratio": 0.9748930836159859,
+  "bits": 1219040,
+  "ms_per_bit": 2.1691659010368816,
+  "ms_per_bit_no_setup": 1.7259482871767948,
+  "paper_ms_per_bit": 2.2250295314345716
+ },
+ "traffic_sign_net_IS": {
+  "layers": 5,
+  "s": 2880.5000000000005,
+  "s_no_setup": 2396.5,
+  "paper_s": 2838.4,
+  "ratio": 1.0148322998872605,
+  "bits": 1502552,
+  "ms_per_bit": 1.9170717552537286,
+  "ms_per_bit_no_setup": 1.5949531197589168,
+  "paper_ms_per_bit": 1.8890527582406467
+ },
+ "traffic_sign_net_OS": {
+  "layers": 5,
+  "s": 2916.0249999999996,
+  "s_no_setup": 2392.125,
+  "paper_s": 3141.3,
+  "ratio": 0.9282860599115015,
+  "bits": 1950056,
+  "ms_per_bit": 1.4953544923838082,
+  "ms_per_bit_no_setup": 1.2266955410511289,
+  "paper_ms_per_bit": 1.6108768158452886
+ },
+ "kws_cnn_WS": {
+  "layers": 5,
+  "s": 1494.4250000000002,
+  "s_no_setup": 1462.625,
+  "paper_s": 1659.8,
+  "ratio": 0.9003645017471986,
+  "bits": 1130672,
+  "ms_per_bit": 1.3217139895566532,
+  "ms_per_bit_no_setup": 1.2935891222211215,
+  "paper_ms_per_bit": 1.4679765661482729
+ },
+ "kws_cnn_IS": {
+  "layers": 5,
+  "s": 1635.95,
+  "s_no_setup": 1602.25,
+  "paper_s": 1753.9,
+  "ratio": 0.9327498717144649,
+  "bits": 1536104,
+  "ms_per_bit": 1.0649995052418326,
+  "ms_per_bit_no_setup": 1.0430608865024764,
+  "paper_ms_per_bit": 1.1417846708295794
+ },
+ "kws_cnn_OS": {
+  "layers": 5,
+  "s": 1737.875,
+  "s_no_setup": 1706.375,
+  "paper_s": 2100.9,
+  "ratio": 0.8272050073777905,
+  "bits": 2051048,
+  "ms_per_bit": 0.8473107406555088,
+  "ms_per_bit_no_setup": 0.8319527383074409,
+  "paper_ms_per_bit": 1.0243056232716152
+ },
+ "resnet8_WS": {
+  "layers": 10,
+  "s": 10025.775000000001,
+  "s_no_setup": 9572.375,
+  "paper_s": 10617.1,
+  "ratio": 0.9443044710890922,
+  "bits": 2713576,
+  "ms_per_bit": 3.6946726386141395,
+  "ms_per_bit_no_setup": 3.5275868448128964,
+  "paper_ms_per_bit": 3.912586196222254
+ },
+ "resnet8_IS": {
+  "layers": 10,
+  "s": 8339.15,
+  "s_no_setup": 7890.75,
+  "paper_s": 9089.9,
+  "ratio": 0.917408332324888,
+  "bits": 2781544,
+  "ms_per_bit": 2.998029152154343,
+  "ms_per_bit_no_setup": 2.8368237209262195,
+  "paper_ms_per_bit": 3.2679332054427324
+ },
+ "resnet8_OS": {
+  "layers": 10,
+  "s": 9900.275000000001,
+  "s_no_setup": 9452.875,
+  "paper_s": 10561.3,
+  "ratio": 0.9374106407355157,
+  "bits": 3734344,
+  "ms_per_bit": 2.6511416730756463,
+  "ms_per_bit_no_setup": 2.531334820787801,
+  "paper_ms_per_bit": 2.828154021161414
+ },
+ "alexnet_WS": {
+  "layers": 6,
+  "s": 2885.975,
+  "s_no_setup": 2668.375,
+  "paper_s": 3334.6,
+  "ratio": 0.8654636238229473,
+  "bits": 1439304,
+  "ms_per_bit": 2.0051184461378555,
+  "ms_per_bit_no_setup": 1.8539342626714024,
+  "paper_ms_per_bit": 2.3168142379928076
+ },
+ "alexnet_IS": {
+  "layers": 6,
+  "s": 4211.549999999999,
+  "s_no_setup": 3984.25,
+  "paper_s": 4897.8,
+  "ratio": 0.859886071297317,
+  "bits": 1738296,
+  "ms_per_bit": 2.4228037112206433,
+  "ms_per_bit_no_setup": 2.2920434724580856,
+  "paper_ms_per_bit": 2.817586878184153
+ },
+ "alexnet_OS": {
+  "layers": 6,
+  "s": 4490.05,
+  "s_no_setup": 4270.75,
+  "paper_s": 5182.4,
+  "ratio": 0.8664035967891326,
+  "bits": 2242392,
+  "ms_per_bit": 2.002348385117321,
+  "ms_per_bit_no_setup": 1.904551033004042,
+  "paper_ms_per_bit": 2.3111035001908675
+ },
+ "vgg16_WS": {
+  "layers": 16,
+  "s": 75956.5,
+  "s_no_setup": 70178.0,
+  "paper_s": 55114.7,
+  "ratio": 1.37815319687851,
+  "bits": 4030672,
+  "ms_per_bit": 18.84462441994784,
+  "ms_per_bit_no_setup": 17.410992509437634,
+  "paper_ms_per_bit": 13.673824116673348
+ },
+ "vgg16_IS": {
+  "layers": 16,
+  "s": 75806.325,
+  "s_no_setup": 70110.625,
+  "paper_s": 69397.3,
+  "ratio": 1.0923526563713573,
+  "bits": 4660168,
+  "ms_per_bit": 16.266865271809944,
+  "ms_per_bit_no_setup": 15.044656115401848,
+  "paper_ms_per_bit": 14.891587599417017
+ },
+ "vgg16_OS": {
+  "layers": 16,
+  "s": 87929.65000000001,
+  "s_no_setup": 82459.75,
+  "paper_s": 73612.8,
+  "ratio": 1.1944885943748913,
+  "bits": 5999584,
+  "ms_per_bit": 14.655957813075043,
+  "ms_per_bit_no_setup": 13.744244600959,
+  "paper_ms_per_bit": 12.269650695781575
+ }
+}

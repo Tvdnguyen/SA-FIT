@@ -1,0 +1,41 @@
+{
+ "rate": 10.0,
+ "fclk": 100000000.0,
+ "selected": {
+  "lenet5": "WS"
+ },
+ "maps": {
+  "lenet5": {
+   "IS": {
+    "n_run": 9516,
+    "fit_sa": 8.469992841368166e-05,
+    "fit_f": 8.060045187845947e-08,
+    "lo": 6.865974062187472e-08,
+    "hi": 9.305120287654945e-08,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/acefit_w_lenet5_pe16/acefit_lenet5_IS_PE16.json"
+   },
+   "OS": {
+    "n_run": 7620,
+    "fit_sa": 0.00026972606061716333,
+    "fit_f": 2.0553125819027846e-07,
+    "lo": 1.7836877142229457e-07,
+    "hi": 2.3412888120047344e-07,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/acefit_w_lenet5_pe16/acefit_lenet5_OS_PE16.json"
+   },
+   "WS": {
+    "n_run": 8694,
+    "fit_sa": 9.817911687338447e-05,
+    "fit_f": 8.535692420972046e-08,
+    "lo": 7.083097503037304e-08,
+    "hi": 1.0077271106220816e-07,
+    "feasible": true,
+    "critical_layer": 1,
+    "src": "/speed-scratch/n_trinh2/Framework_thesis/runs/2026-10-29/accwidth_bigsa/acefit_w_lenet5_pe16/acefit_lenet5_WS_PE16.json"
+   }
+  }
+ }
+}

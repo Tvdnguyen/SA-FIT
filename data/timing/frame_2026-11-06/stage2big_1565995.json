@@ -1,0 +1,98 @@
+{
+ "lenet5_PE16_WS": {
+  "layers": 5,
+  "projected_s": 2373.8,
+  "projected_s_no_setup": 2286.5,
+  "bits_est": 1085510.0,
+  "ms_per_bit": 2.1868062016932135,
+  "ms_per_bit_no_setup": 2.106383174728929
+ },
+ "lenet5_PE16_IS": {
+  "layers": 5,
+  "projected_s": 2130.05,
+  "projected_s_no_setup": 2051.25,
+  "bits_est": 1426070.0,
+  "ms_per_bit": 1.4936503818185642,
+  "ms_per_bit_no_setup": 1.4383936272412996
+ },
+ "lenet5_PE16_OS": {
+  "layers": 5,
+  "projected_s": 2472.8500000000004,
+  "projected_s_no_setup": 2393.25,
+  "bits_est": 2100680.0,
+  "ms_per_bit": 1.1771664413428036,
+  "ms_per_bit_no_setup": 1.1392739493878172
+ },
+ "alexnet_PE16_WS": {
+  "layers": 6,
+  "projected_s": 3686.5,
+  "projected_s_no_setup": 3469.5,
+  "bits_est": 1343400.0,
+  "ms_per_bit": 2.744156617537591,
+  "ms_per_bit_no_setup": 2.5826261723983923
+ },
+ "alexnet_PE16_IS": {
+  "layers": 6,
+  "projected_s": 5540.525,
+  "projected_s_no_setup": 5327.625,
+  "bits_est": 1721580.0,
+  "ms_per_bit": 3.218279138930517,
+  "ms_per_bit_no_setup": 3.0946136688390897
+ },
+ "alexnet_PE16_OS": {
+  "layers": 6,
+  "projected_s": 5768.85,
+  "projected_s_no_setup": 5551.25,
+  "bits_est": 2300640.0,
+  "ms_per_bit": 2.507497913624035,
+  "ms_per_bit_no_setup": 2.412915536546352
+ },
+ "lenet5_PE32_WS": {
+  "layers": 5,
+  "projected_s": 5900.525,
+  "projected_s_no_setup": 5794.625,
+  "bits_est": 1015220.0,
+  "ms_per_bit": 5.812065365142531,
+  "ms_per_bit_no_setup": 5.7077529993498946
+ },
+ "lenet5_PE32_IS": {
+  "layers": 5,
+  "projected_s": 5189.125,
+  "projected_s_no_setup": 5091.125,
+  "bits_est": 1333010.0,
+  "ms_per_bit": 3.8927877510296245,
+  "ms_per_bit_no_setup": 3.819269922956317
+ },
+ "lenet5_PE32_OS": {
+  "layers": 5,
+  "projected_s": 4895.049999999999,
+  "projected_s_no_setup": 4812.25,
+  "bits_est": 2264030.0,
+  "ms_per_bit": 2.1620959086231184,
+  "ms_per_bit_no_setup": 2.125523955071267
+ },
+ "alexnet_PE32_WS": {
+  "layers": 6,
+  "projected_s": 7543.749999999999,
+  "projected_s_no_setup": 7318.75,
+  "bits_est": 1223610.0,
+  "ms_per_bit": 6.165158833288384,
+  "ms_per_bit_no_setup": 5.9812767139856655
+ },
+ "alexnet_PE32_IS": {
+  "layers": 6,
+  "projected_s": 10375.774999999998,
+  "projected_s_no_setup": 10161.875,
+  "bits_est": 1653270.0,
+  "ms_per_bit": 6.275910770775492,
+  "ms_per_bit_no_setup": 6.146530814688466
+ },
+ "alexnet_PE32_OS": {
+  "layers": 6,
+  "projected_s": 9326.125,
+  "projected_s_no_setup": 9104.625,
+  "bits_est": 2485770.0,
+  "ms_per_bit": 3.7518052756288798,
+  "ms_per_bit_no_setup": 3.6626980774568847
+ }
+}

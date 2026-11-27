@@ -1,0 +1,7 @@
+Layer name, IFMAP Height, IFMAP Width, Filter Height, Filter Width, Channels, Num Filter, Strides,
+Conv1 ,42 ,42 ,11 ,11 ,3 ,64 ,4 ,
+Conv2 ,8 ,8 ,5 ,5 ,64 ,192 ,1 ,
+Conv3 ,4 ,4 ,3 ,3 ,192 ,384 ,1 ,
+Conv4 ,4 ,4 ,3 ,3 ,384 ,256 ,1 ,
+Conv5 ,4 ,4 ,3 ,3 ,256 ,256 ,1 ,
+FC ,1 ,1 ,1 ,1 ,256 ,10 ,1 ,

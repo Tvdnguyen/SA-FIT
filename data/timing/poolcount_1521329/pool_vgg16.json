@@ -1,0 +1,6 @@
+{
+ "model": "vgg16",
+ "test_images": 10000,
+ "pool_float_twin_correct": 9416,
+ "pool_int8_chain_correct": 9392
+}
