@@ -1,13 +1,13 @@
-# ProFIT
+# SA-FIT
 
-**Propagation-based FIT assessment.** ProFIT is a design-time framework that computes the failure-in-time
+**Systolic-Array FIT Assessment.** SA-FIT is a design-time framework that computes the failure-in-time
 (FIT) rate of every layer and of every processing element (PE) of an INT8 systolic-array DNN accelerator under
 single-event upsets. From these rates, an adaptive mitigation method selects the dataflow and the accumulator width
 for each application and sizes two selective mitigations: temporal redundancy, which executes the most vulnerable
 layers twice, and triple modular redundancy (TMR) of the few PEs that carry the most FIT.
 
-This repository holds the RTL, the code and the campaign data of the paper *ProFIT: Reliability Assessment and
-Selective Mitigation of Single-Event Upsets in FPGA-Based Systolic-Array DNN Accelerators*.
+This repository holds the RTL, the code and the campaign data of the paper *SA-FIT: Systolic-Array FIT Assessment and
+Selective Mitigation of Single-Event Upsets in FPGA-Based DNN Accelerators*.
 
 ## How it works
 
